@@ -434,3 +434,52 @@ Implementa el adaptador del puerto LlmClient con el SDK oficial de Anthropic: un
 - `make fresh` fallaba con la base ya usada por el worker: pg-boss crea su propio esquema con tipos que
   `migration:fresh` no conoce, así que se elimina ese esquema antes y el worker lo recrea al arrancar.
 - La aprobación simultánea del mismo candidato se probó sin transacción global para verificar el bloqueo real.
+
+---
+
+## 10. Rediseño de la interfaz (T7)
+
+Después de la segunda entrega, y antes de las pruebas de punta a punta (T6), quise mejorar el diseño de la tienda.
+El cambio no estaba en el backlog, así que se creó el ticket T7 y se trabajó con OpenSpec (change `t7-diseno-ui`).
+
+**Prompt 1 — Pedido del rediseño**
+
+```text
+Herramienta: Claude Code · Modelo: Claude Opus 5.5
+
+Me gustaría meterle más cariño al diseño. ¿Solo estamos usando Tailwind o algo encima? ¿Y si le metemos shadcn? Antes de seguir con T6 quiero mejorar la UI.
+```
+
+**Resultado:** la IA confirmó que el frontend usaba Tailwind sin tema ni componentes compartidos y propuso usar
+shadcn-vue. Elegí entre sus opciones una dirección cálida y editorial (crema, terracota, titulares en serif) con
+alcance en tienda y panel, y añadí el modo oscuro.
+
+**Prompt 2 — Cambio de camino: de delegación directa a OpenSpec**
+
+```text
+Herramienta: Claude Code + OpenSpec · Modelo: Claude Opus 5.5
+
+Antes de seguir: ¿estamos usando SDD para esta parte, con lo que tiene el proyecto, o aquí no aplica? [...] Sí, vamos por OpenSpec.
+```
+
+**Resultado:** el change `t7-diseno-ui`, con la capacidad nueva `interfaz` en la spec (tema según el sistema,
+elección recordada sin parpadeo, fuentes servidas por la tienda, contraste y señales accesibles, enlaces de
+compra), su design y 28 tareas en TDD. Lo revisé y lo aprobé antes de aplicarlo.
+
+**Ajuste humano:**
+
+- La IA propuso hacer el cambio por delegación directa ("ajuste visual") y en un primer momento lo acepté. Al
+  empezar la instalación la detuve y pregunté si correspondía SDD: aplicando la regla de `CLAUDE.md`, el cambio va
+  por OpenSpec, porque introduce un sistema de diseño que perdura, toca toda la capa de frontend y añade una
+  funcionalidad visible (modo oscuro).
+- Las restricciones del change las propuso la IA y yo las revisé antes de aprobar: los "Ver en Amazon" siguen
+  siendo enlaces patrocinados a `/go`, no se toca la lógica ni la API, los tests existentes pasan sin cambios y las
+  fuentes no se cargan desde Google.
+
+**Hallazgos durante la implementación:**
+
+- El instalador de shadcn-vue añadió un `@import` de Google Fonts, lo que incumplía la spec. Se quitó y las fuentes
+  se sirven desde la propia tienda con `@nuxt/fonts`.
+- El `Checkbox` de shadcn renderiza un `<button>`, así que las casillas siguen siendo nativas con el color del tema.
+  De lo contrario se rompían los tests y el envío del formulario.
+- Al medir el contraste, el rojo del botón "Rechazar" en oscuro quedaba en 4,07:1. Se aclaró hasta 4,97:1.

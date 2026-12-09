@@ -142,6 +142,14 @@ Pantallas previstas (los mockups y el video se agregarán con la implementación
 **Ampliación:** el **asistente (chat)**, un botón flotante en todas las páginas que responde con hasta 3 tarjetas
 de productos del catálogo, y la pantalla de **rúbricas por categoría** del panel.
 
+**Dirección visual (T7):** la tienda se presenta como una guía de compras curada, no como un marketplace. El tema
+es cálido y editorial: fondo crema, acento terracota, titulares en serif (Fraunces) y texto en Inter, con las
+fuentes servidas por la propia tienda (sin llamadas a Google Fonts). Hay **modo claro y oscuro**: sigue la
+preferencia del sistema, se cambia con el botón de sol/luna de la cabecera (tienda y panel) y la elección se
+recuerda en el navegador, sin parpadeo al cargar. Las fotos de producto se muestran siempre sobre blanco, porque
+las imágenes de Amazon traen ese fondo. Lo que se indica con color (mejor por criterio, pros y contras, estados de
+una búsqueda) lleva también texto o icono, y el contraste del texto es de al menos 4,5:1 en ambos temas.
+
 Las imágenes de producto se obtienen del proveedor de datos (Canopy) y se muestran en tarjetas, detalle y
 comparador. El MVP es una demo académica, no un lanzamiento comercial; el prototipo de viabilidad ya mostró el flujo
 agente → tarjetas con imágenes y datos reales (`docs/viabilidad/02-amazon-canopy.md`).
@@ -260,7 +268,7 @@ Aceptables para el volumen del MVP.
 
 | Componente | Tecnología | Responsabilidad |
 |---|---|---|
-| Sitio público | Nuxt (Vue) con SSR + Tailwind CSS, componentes propios | Inicio, categorías, ficha de recomendación, comparador y aviso de afiliado |
+| Sitio público | Nuxt (Vue) con SSR + Tailwind CSS v4, sistema de diseño shadcn-vue (Reka UI) con tema propio, `@nuxtjs/color-mode` (claro/oscuro) y `@nuxt/fonts` (fuentes autoalojadas) | Inicio, categorías, ficha de recomendación, comparador y aviso de afiliado |
 | Panel de administración | Mismo proyecto Nuxt, rutas protegidas por middleware | Login, lanzar búsquedas y ver su estado, cola de revisión con editor de la ficha |
 | Proxy de Nuxt | `routeRules` de Nitro (`/api/**` y `/go/**` → `http://localhost:3333`) | Que el navegador hable con un solo origen; reenvía la cookie de sesión al backend |
 | API REST | AdonisJS 7: controladores, validación con VineJS, auth por sesión, Shield, OpenAPI con `@foadonis/openapi` | Entrada HTTP, sesiones del administrador, orquestación de servicios |
@@ -274,7 +282,7 @@ Aceptables para el volumen del MVP.
 | *Ampliación:* servicio chat | pgvector + `EmbeddingProvider` (`nomic-embed-text` vía Ollama) + `LlmClient` (`claude-haiku-5-5`) | Ver 3.3 |
 
 **Stack tecnológico:** TypeScript · AdonisJS 7 (Lucid, VineJS, Auth, Shield) · PostgreSQL 16 · pg-boss ·
-Nuxt (Vue) + Tailwind CSS · Claude API (Anthropic SDK) · Canopy MCP · Japa · Vitest + `@nuxt/test-utils` ·
+Nuxt (Vue) + Tailwind CSS + shadcn-vue (Reka UI) · Claude API (Anthropic SDK) · Canopy MCP · Japa · Vitest + `@nuxt/test-utils` ·
 Playwright · Docker Compose · Makefile · GitHub Actions · OpenSpec · Claude Code. Ampliación: pgvector + Ollama
 (`nomic-embed-text`).
 
@@ -307,10 +315,15 @@ ai-shopping-advisor/
 │       ├── unit/                 # Reglas puras: link, filtros, rango de precio, validaciones
 │       ├── functional/           # API por HTTP contra la base de pruebas
 │       └── fixtures/             # Respuestas grabadas de Canopy y Claude
-├── frontend/                     # Nuxt
-│   ├── pages/                    # index, categoria/[slug], producto/[slug], comparar, admin/…
-│   ├── components/               # ProductCard, RecommendationSheet, CompareTable, SheetEditor…
-│   ├── composables/              # Acceso a la API
+├── frontend/                     # Nuxt (srcDir app/)
+│   ├── components.json           # Configuración de shadcn-vue
+│   ├── app/
+│   │   ├── assets/css/main.css   # Tema: tokens claro/oscuro (variables CSS) y tipografía
+│   │   ├── pages/                # index, categoria/[slug], producto/[slug], comparar, admin/…
+│   │   ├── components/           # ProductCard, RecommendationSheet, CompareTable, SheetEditor, ThemeToggle…
+│   │   │   └── ui/               # Componentes de shadcn-vue copiados al repo (Button, Card, Badge, Table…)
+│   │   ├── composables/          # Selección del comparador
+│   │   └── lib/utils.ts          # Utilidad `cn` para combinar clases
 │   └── tests/                    # Tests de componentes (Vitest + @nuxt/test-utils)
 └── e2e/                          # Playwright: flujo de curaduría y de compra
 ```
@@ -1117,6 +1130,7 @@ F1 Agente buscador
 
 Base (habilita a todas las historias)
  ├─ T0 Preparar el proyecto
+ ├─ T7 Diseño de la interfaz y modo oscuro
  └─ T6 Pruebas de punta a punta e integración continua
 ```
 
@@ -1134,7 +1148,11 @@ candidatos nuevos, va al final para no bloquear al resto.
 | T3 | Acceso del administrador al panel | HU4 | T0 | OpenSpec | 3 puntos | 2 |
 | T4 | Revisión y publicación de candidatos | HU2 | T1, T3 | OpenSpec | 5 puntos | 2 |
 | T5 | Búsqueda de productos con el agente | HU1 | T3, T4 | OpenSpec | 8 puntos | 2 |
-| T6 | Pruebas de punta a punta e integración continua | Todas | T1–T5 | Delegación directa | 3 puntos | Final |
+| T6 | Pruebas de punta a punta e integración continua | Todas | T1–T5, T7 | Delegación directa | 3 puntos | Final |
+| T7 | Diseño de la interfaz y modo oscuro | Todas (presentación) | T1–T5 | OpenSpec | 5 puntos | Final |
+
+T7 se añadió después de la segunda entrega y se hace antes que T6, para que las pruebas de punta a punta recorran
+la interfaz definitiva.
 
 ### 6.3. Detalle de los tickets
 
@@ -1210,9 +1228,22 @@ candidatos nuevos, va al final para no bloquear al resto.
   - Ningún test llama a Canopy ni a Claude reales: se usan respuestas grabadas.
   - Se respeta el límite diario de búsquedas.
 
+**T7 — Diseño de la interfaz y modo oscuro** *(entrega final)*
+
+- **Historia:** todas (solo presentación) · **Depende de:** T1–T5 · **Camino:** OpenSpec (`t7-diseno-ui`)
+- **Qué se logra:** la tienda y el panel comparten un sistema de diseño (shadcn-vue sobre Tailwind) con una
+  identidad cálida y editorial, y el visitante puede usar un tema claro u oscuro. Ninguna funcionalidad cambia.
+- **Criterios de aceptación:**
+  - El tema sigue la preferencia del sistema, se puede alternar desde la cabecera y la elección se recuerda.
+  - La página se pinta con el tema correcto desde el primer momento, sin parpadeo.
+  - Las fuentes se sirven desde la propia tienda: el navegador no llama a servicios de fuentes externos.
+  - Contraste mínimo de 4,5:1 en ambos temas. Lo que se indica con color lleva también texto o icono.
+  - Los botones "Ver en Amazon" siguen siendo enlaces patrocinados hacia `/go/{id}`.
+  - Se puede usar desde 360 px de ancho, y los tests de componentes existentes pasan sin cambios.
+
 **T6 — Pruebas de punta a punta e integración continua** *(entrega final)*
 
-- **Historia:** todas · **Depende de:** T1–T5 · **Camino:** delegación directa
+- **Historia:** todas · **Depende de:** T1–T5, T7 · **Camino:** delegación directa
 - **Qué se logra:** los dos flujos del producto quedan verificados de punta a punta y cada cambio en el
   repositorio se comprueba automáticamente.
 - **Criterios de aceptación:**
