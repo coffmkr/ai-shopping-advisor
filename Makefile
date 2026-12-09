@@ -1,7 +1,7 @@
 # Atajos del proyecto. Requisitos: Docker y Node 24.
 # Las variables se leen del archivo de entorno de la raíz (copia de .env.example).
 
-.PHONY: setup env install db-up db-down migrate seed fresh start test test-backend test-frontend typecheck lint
+.PHONY: setup env install db-up db-down migrate seed fresh start test test-backend test-frontend test-e2e typecheck lint
 
 ## Primera vez: entorno, dependencias, base de datos, migraciones y semilla
 setup: env install db-up migrate seed
@@ -15,6 +15,7 @@ env:
 install:
 	cd backend && npm install
 	cd frontend && npm install
+	cd e2e && npm install
 
 db-up:
 	docker compose up -d --wait
@@ -50,6 +51,12 @@ test-backend: db-up
 
 test-frontend:
 	cd frontend && npm test
+
+## Pruebas de punta a punta (Playwright): compilan Nuxt y arrancan su propia API y worker en :3100/:3334
+## sobre la base advisor_e2e, que se recrea con la semilla en cada ejecución. Canopy y Claude con
+## respuestas grabadas; ninguna petición sale de localhost.
+test-e2e: db-up
+	cd e2e && npx playwright install chromium && npx playwright test
 
 typecheck:
 	cd backend && npm run typecheck
