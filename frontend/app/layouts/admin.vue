@@ -10,19 +10,25 @@ async function logout() {
 
 <template>
   <div class="flex min-h-screen flex-col">
-    <header class="border-b border-stone-800 bg-stone-900 text-stone-100">
-      <div class="mx-auto flex max-w-6xl items-center gap-6 px-4 py-3">
-        <NuxtLink to="/admin" class="font-semibold">Panel · AI Shopping Advisor</NuxtLink>
-        <nav v-if="admin" class="flex gap-4 text-sm text-stone-300">
-          <NuxtLink to="/admin/busquedas" class="hover:text-white">Búsquedas</NuxtLink>
-          <NuxtLink to="/admin/revision" class="hover:text-white">Revisión</NuxtLink>
-          <NuxtLink to="/" class="hover:text-white">Ver tienda</NuxtLink>
+    <header class="border-b border-border bg-card">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
+        <NuxtLink to="/admin" class="flex items-baseline gap-2">
+          <span class="font-serif text-lg font-semibold">AI Shopping Advisor</span>
+          <span class="rounded-full bg-accent px-2 py-0.5 text-xs font-medium text-accent-foreground">Panel</span>
+        </NuxtLink>
+        <nav v-if="admin" class="flex gap-4 text-sm text-muted-foreground">
+          <NuxtLink to="/admin/busquedas" class="hover:text-foreground" active-class="text-foreground font-medium"
+            >Búsquedas</NuxtLink
+          >
+          <NuxtLink to="/admin/revision" class="hover:text-foreground" active-class="text-foreground font-medium"
+            >Revisión</NuxtLink
+          >
+          <NuxtLink to="/" class="hover:text-foreground">Ver tienda</NuxtLink>
         </nav>
-        <div v-if="admin" class="ml-auto flex items-center gap-3 text-sm">
-          <span class="text-stone-400">{{ admin.email }}</span>
-          <button type="button" class="rounded border border-stone-600 px-3 py-1 hover:bg-stone-800" @click="logout">
-            Cerrar sesión
-          </button>
+        <div class="ml-auto flex items-center gap-2 text-sm">
+          <span v-if="admin" class="hidden text-muted-foreground sm:inline">{{ admin.email }}</span>
+          <ThemeToggle />
+          <Button v-if="admin" type="button" variant="outline" size="sm" @click="logout">Cerrar sesión</Button>
         </div>
       </div>
     </header>
