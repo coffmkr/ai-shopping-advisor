@@ -1,25 +1,33 @@
 <script setup lang="ts">
+import { ClipboardCheck, Search } from '@lucide/vue'
+
 definePageMeta({ layout: 'admin', middleware: 'admin' })
 useSeoMeta({ title: 'Panel', robots: 'noindex' })
 </script>
 
 <template>
   <section class="space-y-6">
-    <h1 class="text-2xl font-semibold">Panel de curaduría</h1>
+    <h1 class="text-3xl font-semibold tracking-tight">Panel de curaduría</h1>
     <div class="grid gap-4 sm:grid-cols-2">
       <NuxtLink
         to="/admin/revision"
-        class="block rounded-lg border border-stone-200 bg-white p-5 hover:border-stone-400"
+        class="group flex items-start gap-4 rounded-xl border border-border bg-card p-5 transition hover:border-primary/40 hover:shadow-md hover:shadow-foreground/5"
       >
-        <span class="block font-semibold">Cola de revisión</span>
-        <span class="text-sm text-stone-500">Revisa, corrige y publica los candidatos del agente.</span>
+        <ClipboardCheck class="mt-0.5 size-6 shrink-0 text-primary" aria-hidden="true" />
+        <span>
+          <span class="block font-serif text-lg font-semibold">Cola de revisión</span>
+          <span class="text-sm text-muted-foreground">Revisa, corrige y publica los candidatos del agente.</span>
+        </span>
       </NuxtLink>
       <NuxtLink
         to="/admin/busquedas"
-        class="block rounded-lg border border-stone-200 bg-white p-5 hover:border-stone-400"
+        class="group flex items-start gap-4 rounded-xl border border-border bg-card p-5 transition hover:border-primary/40 hover:shadow-md hover:shadow-foreground/5"
       >
-        <span class="block font-semibold">Búsquedas del agente</span>
-        <span class="text-sm text-stone-500">Lanza una búsqueda en una categoría y sigue su estado.</span>
+        <Search class="mt-0.5 size-6 shrink-0 text-primary" aria-hidden="true" />
+        <span>
+          <span class="block font-serif text-lg font-semibold">Búsquedas del agente</span>
+          <span class="text-sm text-muted-foreground">Lanza una búsqueda en una categoría y sigue su estado.</span>
+        </span>
       </NuxtLink>
     </div>
   </section>

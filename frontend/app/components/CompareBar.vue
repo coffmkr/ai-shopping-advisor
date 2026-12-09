@@ -6,25 +6,21 @@ const count = computed(() => selection.ids.value.length)
 </script>
 
 <template>
-  <div
-    v-if="count > 0"
-    class="fixed inset-x-0 bottom-0 z-10 border-t border-stone-200 bg-white/95 backdrop-blur"
-    data-testid="compare-bar"
-  >
-    <div class="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3">
+  <div v-if="count > 0" class="fixed inset-x-0 bottom-4 z-10 px-4" data-testid="compare-bar">
+    <div
+      class="mx-auto flex max-w-2xl items-center gap-3 rounded-full border border-border bg-card/95 py-2 pr-2 pl-5 shadow-xl shadow-foreground/10 backdrop-blur"
+    >
       <p class="text-sm">
-        <strong>{{ count }}</strong> de {{ MAX_COMPARE }} productos para comparar
+        <strong class="tabular-nums">{{ count }}</strong> de {{ MAX_COMPARE }}
+        <span class="hidden sm:inline">productos para comparar</span>
       </p>
-      <button type="button" class="text-sm text-stone-500 underline" @click="selection.clear()">
+      <Button type="button" variant="link" size="sm" class="text-muted-foreground" @click="selection.clear()">
         Quitar todos
-      </button>
-      <NuxtLink
-        v-if="count >= 2"
-        :to="selection.compareUrl.value"
-        class="ml-auto rounded bg-stone-900 px-4 py-2 text-sm font-medium text-white hover:bg-stone-700"
-        >Comparar ahora</NuxtLink
-      >
-      <span v-else class="ml-auto text-sm text-stone-500">Elige al menos 2</span>
+      </Button>
+      <Button v-if="count >= 2" as-child class="ml-auto rounded-full px-4">
+        <NuxtLink :to="selection.compareUrl.value">Comparar ahora</NuxtLink>
+      </Button>
+      <span v-else class="ml-auto pr-3 text-sm text-muted-foreground">Elige al menos 2</span>
     </div>
   </div>
 </template>

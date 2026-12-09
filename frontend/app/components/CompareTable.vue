@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { Check, Star, X } from '@lucide/vue'
 import type { CompareResponse } from '~/types/catalog'
 
 const props = defineProps<{ comparison: CompareResponse }>()
@@ -14,109 +15,109 @@ const specNames = computed(() => {
   }
   return [...names]
 })
+
+// Celdas: texto que puede ocupar varias líneas y separación entre columnas de producto.
+const cell = 'border-l border-border p-3 align-top whitespace-normal'
+// Primera columna fija al desplazar la tabla en horizontal (móvil).
+const rowHead = 'sticky left-0 z-[1] w-40 bg-card p-3 align-top font-medium whitespace-normal text-muted-foreground'
 </script>
 
 <template>
-  <div class="overflow-x-auto rounded-lg border border-stone-200 bg-white">
-    <table class="w-full min-w-[640px] border-collapse text-sm">
+  <div class="overflow-hidden rounded-2xl border border-border bg-card">
+    <Table class="min-w-[640px] border-collapse">
       <caption class="sr-only">
         Comparación de {{ comparison.products.length }} productos de {{ comparison.category.name }}
       </caption>
-      <thead>
-        <tr>
-          <td class="sticky left-0 w-40 bg-white" />
-          <th
+      <TableHeader>
+        <TableRow class="hover:bg-transparent">
+          <TableCell class="sticky left-0 z-[1] w-40 bg-card" />
+          <TableHead
             v-for="product in comparison.products"
             :key="product.id"
             scope="col"
-            class="border-l border-stone-100 p-4 text-left align-top font-normal"
+            class="h-auto border-l border-border p-4 align-top font-normal whitespace-normal"
           >
-            <img
-              v-if="product.imageUrl"
-              :src="product.imageUrl"
-              :alt="product.title"
-              class="mb-3 h-28 w-full object-contain"
-            />
-            <NuxtLink :to="`/producto/${product.slug}`" class="block font-semibold hover:underline">{{
-              product.title
-            }}</NuxtLink>
+            <div class="mb-3 rounded-lg bg-photo p-2">
+              <img
+                v-if="product.imageUrl"
+                :src="product.imageUrl"
+                :alt="product.title"
+                class="h-28 w-full object-contain"
+              />
+            </div>
+            <NuxtLink
+              :to="`/producto/${product.slug}`"
+              class="block font-serif text-base leading-snug font-semibold hover:text-primary"
+              >{{ product.title }}</NuxtLink
+            >
             <div class="mt-2 flex flex-wrap gap-1">
               <PriceTierTag :tier="product.priceTier" />
               <BadgeList :badges="product.badges" />
             </div>
-          </th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr v-for="criterion in comparison.criteria" :key="criterion.key" class="border-t border-stone-100">
-          <th scope="row" class="sticky left-0 bg-white p-3 text-left font-medium text-stone-600">
-            {{ criterion.label }}
-          </th>
-          <td
+          </TableHead>
+        </TableRow>
+      </TableHeader>
+      <TableBody>
+        <TableRow v-for="criterion in comparison.criteria" :key="criterion.key" class="hover:bg-transparent">
+          <TableHead scope="row" :class="rowHead">{{ criterion.label }}</TableHead>
+          <TableCell
             v-for="product in comparison.products"
             :key="product.id"
             :data-criterion="criterion.key"
             :data-product="product.id"
             :data-best="isBest(criterion.key, product.id) ? 'true' : undefined"
-            class="border-l border-stone-100 p-3"
-            :class="isBest(criterion.key, product.id) ? 'bg-emerald-50' : ''"
+            :class="[cell, isBest(criterion.key, product.id) ? 'bg-success/10' : '']"
           >
             <span class="font-semibold tabular-nums">{{ product.scores[criterion.key] ?? '–' }}</span
-            ><span class="text-stone-400">/10</span>
-            <span
+            ><span class="text-muted-foreground">/10</span>
+            <Badge
               v-if="isBest(criterion.key, product.id)"
-              class="ml-2 rounded bg-emerald-700 px-1.5 py-0.5 text-xs font-medium text-white"
-              >★ Mejor</span
+              class="ml-2 bg-success text-success-foreground"
+              ><Star class="fill-current" aria-hidden="true" /> Mejor</Badge
             >
-          </td>
-        </tr>
-        <tr class="border-t border-stone-100">
-          <th scope="row" class="sticky left-0 bg-white p-3 text-left font-medium text-stone-600">
-            Ideal para
-          </th>
-          <td v-for="product in comparison.products" :key="product.id" class="border-l border-stone-100 p-3">
+          </TableCell>
+        </TableRow>
+        <TableRow class="hover:bg-transparent">
+          <TableHead scope="row" :class="rowHead">Ideal para</TableHead>
+          <TableCell v-for="product in comparison.products" :key="product.id" :class="cell">
             {{ product.idealFor }}
-          </td>
-        </tr>
-        <tr class="border-t border-stone-100">
-          <th scope="row" class="sticky left-0 bg-white p-3 text-left font-medium text-stone-600">Pros</th>
-          <td v-for="product in comparison.products" :key="product.id" class="border-l border-stone-100 p-3">
-            <ul class="space-y-1">
-              <li v-for="pro in product.pros" :key="pro">✔ {{ pro }}</li>
+          </TableCell>
+        </TableRow>
+        <TableRow class="hover:bg-transparent">
+          <TableHead scope="row" :class="rowHead">Pros</TableHead>
+          <TableCell v-for="product in comparison.products" :key="product.id" :class="cell">
+            <ul class="space-y-1.5">
+              <li v-for="pro in product.pros" :key="pro" class="flex gap-1.5">
+                <Check class="mt-0.5 size-4 shrink-0 text-success" aria-label="Pro" />{{ pro }}
+              </li>
             </ul>
-          </td>
-        </tr>
-        <tr class="border-t border-stone-100">
-          <th scope="row" class="sticky left-0 bg-white p-3 text-left font-medium text-stone-600">
-            Contras
-          </th>
-          <td v-for="product in comparison.products" :key="product.id" class="border-l border-stone-100 p-3">
-            <ul class="space-y-1">
-              <li v-for="con in product.cons" :key="con">✘ {{ con }}</li>
+          </TableCell>
+        </TableRow>
+        <TableRow class="hover:bg-transparent">
+          <TableHead scope="row" :class="rowHead">Contras</TableHead>
+          <TableCell v-for="product in comparison.products" :key="product.id" :class="cell">
+            <ul class="space-y-1.5">
+              <li v-for="con in product.cons" :key="con" class="flex gap-1.5">
+                <X class="mt-0.5 size-4 shrink-0 text-destructive" aria-label="Contra" />{{ con }}
+              </li>
             </ul>
-          </td>
-        </tr>
-        <tr v-for="name in specNames" :key="name" class="border-t border-stone-100">
-          <th scope="row" class="sticky left-0 bg-white p-3 text-left font-medium text-stone-600">
-            {{ name }}
-          </th>
-          <td v-for="product in comparison.products" :key="product.id" class="border-l border-stone-100 p-3">
+          </TableCell>
+        </TableRow>
+        <TableRow v-for="name in specNames" :key="name" class="hover:bg-transparent">
+          <TableHead scope="row" :class="rowHead">{{ name }}</TableHead>
+          <TableCell v-for="product in comparison.products" :key="product.id" :class="cell">
             {{ product.keySpecs[name] ?? '–' }}
-          </td>
-        </tr>
-        <tr class="border-t border-stone-100">
-          <td class="sticky left-0 bg-white" />
-          <td v-for="product in comparison.products" :key="product.id" class="border-l border-stone-100 p-3">
-            <a
-              :href="product.goUrl"
-              rel="sponsored nofollow noopener"
-              target="_blank"
-              class="inline-block rounded bg-stone-900 px-3 py-2 font-medium text-white hover:bg-stone-700"
-              >Ver en Amazon</a
-            >
-          </td>
-        </tr>
-      </tbody>
-    </table>
+          </TableCell>
+        </TableRow>
+        <TableRow class="border-b-0 hover:bg-transparent">
+          <TableCell class="sticky left-0 z-[1] bg-card" />
+          <TableCell v-for="product in comparison.products" :key="product.id" :class="cell">
+            <Button as-child>
+              <a :href="product.goUrl" rel="sponsored nofollow noopener" target="_blank">Ver en Amazon</a>
+            </Button>
+          </TableCell>
+        </TableRow>
+      </TableBody>
+    </Table>
   </div>
 </template>

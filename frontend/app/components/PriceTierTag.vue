@@ -6,12 +6,8 @@ const info = computed(() => (props.tier ? PRICE_TIER_LABELS[props.tier] : null))
 </script>
 
 <template>
-  <span
-    v-if="info"
-    class="inline-flex items-center gap-1 rounded bg-stone-100 px-2 py-0.5 text-xs font-medium text-stone-700"
-    :title="info.label"
-  >
-    <span aria-hidden="true">{{ info.symbol }}</span>
+  <Badge v-if="info" variant="secondary" :title="info.label">
+    <span aria-hidden="true" class="font-semibold tracking-tight">{{ info.symbol }}</span>
     <span>{{ info.label }}</span>
-  </span>
+  </Badge>
 </template>

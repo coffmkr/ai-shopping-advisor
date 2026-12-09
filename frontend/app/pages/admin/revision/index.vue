@@ -21,38 +21,54 @@ const { data, error, refresh } = await useAsyncData(
 <template>
   <section class="space-y-6">
     <header class="flex flex-wrap items-center gap-3">
-      <h1 class="text-2xl font-semibold">Cola de revisión</h1>
-      <span v-if="data" class="rounded bg-stone-200 px-2 py-0.5 text-sm">{{ data.data.length }} pendientes</span>
-      <NuxtLink v-if="agentRunId" to="/admin/revision" class="text-sm underline">Ver todas las búsquedas</NuxtLink>
-      <button type="button" class="ml-auto text-sm underline" @click="refresh()">Actualizar</button>
+      <h1 class="text-3xl font-semibold tracking-tight">Cola de revisión</h1>
+      <Badge v-if="data" variant="secondary">{{ data.data.length }} pendientes</Badge>
+      <NuxtLink v-if="agentRunId" to="/admin/revision" class="text-sm text-primary hover:underline"
+        >Ver todas las búsquedas</NuxtLink
+      >
+      <Button type="button" variant="outline" size="sm" class="ml-auto" @click="refresh()">Actualizar</Button>
     </header>
 
-    <p v-if="route.query.hecho" role="status" class="rounded bg-emerald-50 p-3 text-sm text-emerald-900">
+    <p
+      v-if="route.query.hecho"
+      role="status"
+      class="rounded-lg border border-success/30 bg-success/10 p-3 text-sm text-success"
+    >
       Candidato {{ route.query.hecho }}.
     </p>
-    <p v-if="error" class="rounded bg-rose-50 p-4 text-rose-900">No pudimos cargar la cola de revisión.</p>
-    <p v-else-if="data && !data.data.length" class="rounded bg-stone-100 p-4 text-stone-700">
+    <Alert v-if="error" variant="destructive">
+      <AlertDescription>No pudimos cargar la cola de revisión.</AlertDescription>
+    </Alert>
+    <p
+      v-else-if="data && !data.data.length"
+      class="rounded-xl border border-dashed border-border p-6 text-muted-foreground"
+    >
       No hay candidatos pendientes. Lanza una búsqueda del agente para proponer productos nuevos.
     </p>
 
-    <ul v-if="data?.data.length" class="divide-y divide-stone-200 rounded-lg border border-stone-200 bg-white">
+    <ul v-if="data?.data.length" class="divide-y divide-border overflow-hidden rounded-xl border border-border bg-card">
       <li v-for="candidate in data.data" :key="candidate.id">
-        <NuxtLink :to="`/admin/revision/${candidate.id}`" class="flex items-center gap-4 p-4 hover:bg-stone-50">
-          <img
-            v-if="candidate.imageUrl"
-            :src="candidate.imageUrl"
-            :alt="candidate.title"
-            class="h-16 w-16 shrink-0 object-contain"
-            loading="lazy"
-          />
+        <NuxtLink
+          :to="`/admin/revision/${candidate.id}`"
+          class="group flex items-center gap-4 p-4 transition-colors hover:bg-muted/60"
+        >
+          <span class="shrink-0 rounded-lg bg-photo p-1.5">
+            <img
+              v-if="candidate.imageUrl"
+              :src="candidate.imageUrl"
+              :alt="candidate.title"
+              class="size-14 object-contain"
+              loading="lazy"
+            />
+          </span>
           <div class="min-w-0 flex-1">
             <p class="truncate font-medium">{{ candidate.title }}</p>
-            <p class="text-sm text-stone-500">
+            <p class="text-sm text-muted-foreground">
               {{ candidate.category.name }} · {{ candidate.rating.toFixed(1) }}★ ·
               {{ candidate.reviewsCount.toLocaleString('es-PE') }} valoraciones · {{ candidate.asin }}
             </p>
           </div>
-          <span class="text-sm text-stone-500">Revisar →</span>
+          <span class="text-sm text-muted-foreground group-hover:text-primary">Revisar →</span>
         </NuxtLink>
       </li>
     </ul>

@@ -30,27 +30,34 @@ useSeoMeta({
 </script>
 
 <template>
-  <div class="space-y-6">
-    <nav class="text-sm text-stone-500">
-      <NuxtLink to="/" class="hover:underline">Inicio</NuxtLink>
+  <div class="space-y-8">
+    <nav class="text-sm text-muted-foreground" aria-label="Ruta de navegación">
+      <NuxtLink to="/" class="hover:text-foreground">Inicio</NuxtLink>
       <template v-if="data">
-        /
-        <NuxtLink :to="`/categoria/${data.category.slug}`" class="hover:underline">{{
+        <span class="mx-1.5" aria-hidden="true">/</span>
+        <NuxtLink :to="`/categoria/${data.category.slug}`" class="hover:text-foreground">{{
           data.category.name
         }}</NuxtLink>
       </template>
-      / Comparar
+      <span class="mx-1.5" aria-hidden="true">/</span>
+      <span class="text-foreground">Comparar</span>
     </nav>
 
-    <h1 class="text-3xl font-semibold tracking-tight">
+    <h1 class="text-4xl font-semibold tracking-tight">
       Comparar{{ data ? ` ${data.category.name.toLowerCase()}` : ' productos' }}
     </h1>
 
-    <p v-if="!enough" class="rounded bg-amber-50 p-4 text-amber-900" data-testid="compare-empty">
+    <p
+      v-if="!enough"
+      class="rounded-xl border border-border bg-accent p-4 text-accent-foreground"
+      data-testid="compare-empty"
+    >
       Elige al menos 2 productos para comparar. Márcalos con la casilla "Comparar" en el listado de una
       categoría.
     </p>
-    <p v-else-if="errorMessage" class="rounded bg-rose-50 p-4 text-rose-900">{{ errorMessage }}</p>
+    <Alert v-else-if="errorMessage" variant="destructive">
+      <AlertDescription>{{ errorMessage }}</AlertDescription>
+    </Alert>
     <CompareTable v-else-if="data" :comparison="data" />
   </div>
 </template>

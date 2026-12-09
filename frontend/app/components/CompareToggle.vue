@@ -15,17 +15,17 @@ function onChange() {
 
 <template>
   <label
-    class="inline-flex items-center gap-2 text-sm"
-    :class="disabled ? 'cursor-not-allowed text-stone-400' : 'cursor-pointer text-stone-700'"
+    class="inline-flex items-center gap-2 rounded-lg px-2 py-1.5 text-sm transition-colors"
+    :class="
+      disabled
+        ? 'cursor-not-allowed text-muted-foreground/60'
+        : checked
+          ? 'cursor-pointer bg-accent text-accent-foreground'
+          : 'cursor-pointer text-muted-foreground hover:bg-muted hover:text-foreground'
+    "
     :title="disabled ? 'Puedes comparar hasta 4 productos' : undefined"
   >
-    <input
-      type="checkbox"
-      class="h-4 w-4 accent-stone-900"
-      :checked="checked"
-      :disabled="disabled"
-      @change="onChange"
-    />
+    <input type="checkbox" :checked="checked" :disabled="disabled" @change="onChange" />
     Comparar
   </label>
 </template>
