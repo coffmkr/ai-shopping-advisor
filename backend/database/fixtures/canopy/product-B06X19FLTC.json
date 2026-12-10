@@ -1,0 +1,166 @@
+{
+  "data": {
+    "amazonProduct": {
+      "title": "Amazon Basics Large Extended Computer Rectangular Mouse Pad, 16.7 x 35.7 inch, Black 16.7L x 35.7W inches Single",
+      "subtitle": "Visit the Amazon Basics Store",
+      "brand": "Amazon Basics",
+      "url": "https://www.amazon.com/AmazonBasics-Large-Extended-Gaming-Computer/dp/B06X19FLTC?tag=superlink092-20",
+      "asin": "B06X19FLTC",
+      "isPrime": true,
+      "isNew": true,
+      "isInStock": true,
+      "price": {
+        "symbol": "$",
+        "value": 13.23,
+        "currency": "USD",
+        "display": "$13.23"
+      },
+      "mainImageUrl": "https://m.media-amazon.com/images/I/51XGotAiYYL.jpg",
+      "imageUrls": [
+        "https://m.media-amazon.com/images/I/81mTNBumRIL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/A1NRcCTVKRL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/91fkOTvv4OL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81P9VCFu9bL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/61IV-qlOaLL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81rDBkL7aGL._AC_SL1500_.jpg"
+      ],
+      "rating": 4.6,
+      "ratingsTotal": 65818,
+      "ratingsBreakdown": {
+        "oneStarRatingsCount": 1316,
+        "twoStarRatingsCount": 658,
+        "threeStarRatingsCount": 3949,
+        "fourStarRatingsCount": 8556,
+        "fiveStarRatingsCount": 51338
+      },
+      "featureBullets": [
+        "CLOTH SURFACE: High-quality cloth surface layered over rubber construction promotes smooth mouse gliding & enhanced precision for accurate cursor control",
+        "NON-SLIP BASE: Thick rubberized base firmly grips your desktop, keeping the pad securely in place during intense gaming & extended work sessions",
+        "EXTENDED SIZE: Rectangular design measures 35.5 x 16.88 x 0.13 inches (90.17 x 42.88 x 0.33 cm), accommodating both a keyboard & mouse on one surface",
+        "MACHINE WASHABLE: Machine washable construction allows for easy cleaning & maintenance, keeping the surface fresh & ready for daily use",
+        "VERSATILE USE: Amazon Basics extended mouse pad is ideal for gamers, graphic designers, or anyone who uses a mouse for long sessions at home or in the office"
+      ],
+      "technicalSpecifications": [
+        {
+          "name": "Brand",
+          "value": "Amazon Basics"
+        },
+        {
+          "name": "Color",
+          "value": "Black"
+        },
+        {
+          "name": "Special Feature",
+          "value": "Extended, Machine washable, Non-slip"
+        },
+        {
+          "name": "Recommended Uses For Product",
+          "value": "Gaming"
+        },
+        {
+          "name": "Material",
+          "value": "Rubber"
+        },
+        {
+          "name": "UPC",
+          "value": "841710166538"
+        },
+        {
+          "name": "Number of Items",
+          "value": "1"
+        },
+        {
+          "name": "Global Trade Identification Number",
+          "value": "00841710166538, 08417101665380"
+        },
+        {
+          "name": "Unit Count",
+          "value": "1 Count"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "Amazon"
+        },
+        {
+          "name": "Model Number",
+          "value": "SBD88WD"
+        },
+        {
+          "name": "Mfr Part Number",
+          "value": "Resourced_SBD88WD"
+        },
+        {
+          "name": "Best Sellers Rank",
+          "value": "#1,370 in Our Brands (See Top 100 in Our Brands) #26 in Mouse Pads"
+        },
+        {
+          "name": "ASIN",
+          "value": "B06X19FLTC"
+        },
+        {
+          "name": "Customer Reviews",
+          "value": "4.6    4.6 out of 5 stars         (65,818)           4.6 out of 5 stars"
+        },
+        {
+          "name": "Shape",
+          "value": "Rectangular"
+        },
+        {
+          "name": "Size",
+          "value": "16.7L x 35.7W inches"
+        },
+        {
+          "name": "Item Weight",
+          "value": "0.65 kg"
+        },
+        {
+          "name": "Additional Features",
+          "value": "Extended, Machine washable, Non-slip"
+        },
+        {
+          "name": "Enclosure Material",
+          "value": "Rubber"
+        },
+        {
+          "name": "Antenna Location",
+          "value": "Gaming"
+        },
+        {
+          "name": "GTIN",
+          "value": "841710166538"
+        }
+      ],
+      "categories": [
+        {
+          "name": "Electronics",
+          "url": "https://www.amazon.com/b?node=undefined"
+        },
+        {
+          "id": "1064954",
+          "name": "Office Products",
+          "url": "https://www.amazon.com/Office-Products/b/ref=dp_bc_1?ie=UTF8&node=1064954"
+        },
+        {
+          "id": "1069242",
+          "name": "Office & School Supplies",
+          "url": "https://www.amazon.com/Office-Supplies/b/ref=dp_bc_2?ie=UTF8&node=1069242"
+        },
+        {
+          "id": "1069514",
+          "name": "Desk Accessories & Workspace Organizers",
+          "url": "https://www.amazon.com/Desk-Accessories-Workspace-Organizers/b/ref=dp_bc_3?ie=UTF8&node=1069514"
+        },
+        {
+          "id": "490596011",
+          "name": "Mouse Pads & Wrist Rests",
+          "url": "https://www.amazon.com/Mouse-Pads-Wrist-Rests/b/ref=dp_bc_4?ie=UTF8&node=490596011"
+        },
+        {
+          "id": "705323011",
+          "name": "Mouse Pads",
+          "url": "https://www.amazon.com/Mouse-Pads/b/ref=dp_bc_5?ie=UTF8&node=705323011"
+        }
+      ]
+    }
+  }
+}

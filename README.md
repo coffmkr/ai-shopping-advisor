@@ -445,9 +445,15 @@ de las historias de usuario se convierte en al menos un test):
     `ANTHROPIC_API_KEY`; `--category=<slug>` graba una sola categoría y `--force` repite una existente).
     `node ace test --suites=evals` los puntúa sin red y también corre dentro de `make test`. El evaluador tiene
     sus propios tests unitarios con respuestas buenas y malas.
-  - **Resultado actual:** 40/40, con un 100 % en reglas duras y un 100 % en calidad. La primera grabación
-    destapó que el adaptador de Claude de T5 nunca había funcionado con una clave real: la API rechazaba el
-    esquema de `keySpecs`, y los tests no podían verlo porque usaban respuestas simuladas. Ver T8 en 6.3.
+  - **Resultado actual:** 40/40, con un 100 % en reglas duras y un 100 % en calidad, con el detalle completo de
+    cada producto (título, viñetas y especificaciones) como en producción. La primera grabación destapó que el
+    adaptador de Claude de T5 nunca había funcionado con una clave real: la API rechazaba el esquema de
+    `keySpecs`, y los tests no podían verlo porque usaban respuestas simuladas. Al grabar con el detalle
+    completo, 2 de 40 borradores superaban los límites de la ficha (6 pros, un contra de 132 caracteres), y el
+    agente descartaba esos productos. Se arregló diciéndole los límites al modelo en sus instrucciones. Ver T8
+    en 6.3.
+  - **Mejora pendiente:** hoy un borrador que solo excede un límite de tamaño descarta el producto entero. Sería
+    mejor llevarlo al panel con un aviso para que el administrador lo recorte (cambio de spec, vía OpenSpec).
   - "Sin patrocinados" y "precio respetado" son reglas deterministas del filtro previo al LLM, así que las
     cubren tests unitarios, no la eval.
   - **Ampliación, chat:** 15 preguntas (solo productos aprobados, 1 a 3 resultados, pregunta fuera del tema →
