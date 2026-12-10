@@ -120,7 +120,7 @@ El agente redacta un borrador de cada bloque y el administrador lo revisa:
 
 ### **1.3. Diseño y experiencia de usuario:**
 
-Pantallas previstas (los mockups y el video se agregarán con la implementación):
+Pantallas:
 
 **Sitio público (cliente):**
 1. **Inicio:** las categorías de la tienda (soportes para laptop, soportes para celular, teclados mecánicos,
@@ -448,13 +448,8 @@ de las historias de usuario se convierte en al menos un test):
     `ANTHROPIC_API_KEY`; `--category=<slug>` graba una sola categoría y `--force` repite una existente).
     `node ace test --suites=evals` los puntúa sin red y también corre dentro de `make test`. El evaluador tiene
     sus propios tests unitarios con respuestas buenas y malas.
-  - **Resultado actual:** 40/40, con un 100 % en reglas duras y un 100 % en calidad, con el detalle completo de
-    cada producto (título, viñetas y especificaciones) como en producción. La primera grabación destapó que el
-    adaptador de Claude de T5 nunca había funcionado con una clave real: la API rechazaba el esquema de
-    `keySpecs`, y los tests no podían verlo porque usaban respuestas simuladas. Al grabar con el detalle
-    completo, 2 de 40 borradores superaban los límites de la ficha (6 pros, un contra de 132 caracteres), y el
-    agente descartaba esos productos. Se arregló diciéndole los límites al modelo en sus instrucciones; que ese
-    caso descarte el producto en vez de llevarlo al panel queda como deuda técnica n.º 1. Ver T8 en 6.3.
+  - **Al cambiar el prompt, el esquema de salida o el modelo, hay que volver a grabar:** los tests usan
+    respuestas grabadas y no detectan si la API real rechaza la petición.
   - "Sin patrocinados" y "precio respetado" son reglas deterministas del filtro previo al LLM, así que las
     cubren tests unitarios, no la eval.
   - **Ampliación, chat:** 15 preguntas (solo productos aprobados, 1 a 3 resultados, pregunta fuera del tema →
@@ -1319,9 +1314,6 @@ la interfaz definitiva. T8 separa en un ticket propio las evals del agente que T
   - El evaluador rechaza respuestas malas conocidas (ASIN cambiado, nota fuera de rango, criterio ajeno, texto
     copiado, texto en inglés, contras vacíos, notas iguales).
   - La clave de la API nunca aparece en las grabaciones, los logs ni los mensajes de error.
-- **Hallazgo:** la primera grabación devolvió un 400 en los 40 casos. El esquema de salida estructurada declaraba
-  `keySpecs` como objeto abierto, y la API solo acepta `additionalProperties: false`. Ahora el modelo devuelve
-  pares nombre–valor y el adaptador los convierte en objeto, así que el puerto y el validador no cambian.
 
 ---
 
