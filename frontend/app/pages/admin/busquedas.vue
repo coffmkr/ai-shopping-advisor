@@ -58,49 +58,57 @@ async function launch() {
 
 <template>
   <section class="space-y-6">
-    <h1 class="text-2xl font-semibold">Búsquedas del agente</h1>
+    <h1 class="text-3xl font-semibold tracking-tight">Búsquedas del agente</h1>
 
-    <form class="flex flex-wrap items-end gap-4 rounded-lg border border-stone-200 bg-white p-5" @submit.prevent="launch">
-      <label class="block space-y-1 text-sm">
-        <span class="font-medium">Categoría</span>
-        <select v-model="categoryId" required class="block w-56 rounded border border-stone-300 p-2">
-          <option value="" disabled>Elige una categoría</option>
-          <option v-for="category in catalog?.categories ?? []" :key="category.id" :value="category.id">
-            {{ category.name }}
-          </option>
-        </select>
-      </label>
-      <label class="block space-y-1 text-sm">
-        <span class="font-medium">Precio máximo (US$, opcional)</span>
-        <input
-          v-model.number="maxPriceUsd"
-          type="number"
-          min="1"
-          max="1000"
-          step="1"
-          class="block w-40 rounded border border-stone-300 p-2"
-        />
-      </label>
-      <button
-        type="submit"
-        :disabled="submitting || !categoryId"
-        class="rounded bg-stone-900 px-5 py-2 font-medium text-white hover:bg-stone-700 disabled:opacity-60"
-      >
-        {{ submitting ? 'Lanzando…' : 'Lanzar búsqueda' }}
-      </button>
-    </form>
+    <Card class="px-5 py-5">
+      <form class="flex flex-wrap items-end gap-4" @submit.prevent="launch">
+        <div class="space-y-1.5">
+          <Label for="run-category">Categoría</Label>
+          <select
+            id="run-category"
+            v-model="categoryId"
+            required
+            class="block h-9 w-56 rounded-lg border border-input bg-transparent px-2.5 text-sm outline-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 dark:bg-input/30"
+          >
+            <option value="" disabled>Elige una categoría</option>
+            <option v-for="category in catalog?.categories ?? []" :key="category.id" :value="category.id">
+              {{ category.name }}
+            </option>
+          </select>
+        </div>
+        <div class="space-y-1.5">
+          <Label for="run-max-price">Precio máximo (US$, opcional)</Label>
+          <Input
+            id="run-max-price"
+            v-model.number="maxPriceUsd"
+            type="number"
+            min="1"
+            max="1000"
+            step="1"
+            class="h-9 w-40"
+          />
+        </div>
+        <Button type="submit" :disabled="submitting || !categoryId" class="h-9 px-5">
+          {{ submitting ? 'Lanzando…' : 'Lanzar búsqueda' }}
+        </Button>
+      </form>
+    </Card>
 
     <p
       v-if="message"
       role="status"
-      class="rounded p-3 text-sm"
-      :class="message.kind === 'ok' ? 'bg-emerald-50 text-emerald-900' : 'bg-rose-50 text-rose-900'"
+      class="rounded-lg border p-3 text-sm"
+      :class="
+        message.kind === 'ok'
+          ? 'border-success/30 bg-success/10 text-success'
+          : 'border-destructive/30 bg-destructive/10 text-destructive'
+      "
     >
       {{ message.text }}
     </p>
 
-    <p v-if="hasActive" class="text-sm text-stone-500">Actualizando el estado cada 3 segundos…</p>
+    <p v-if="hasActive" class="text-sm text-muted-foreground">Actualizando el estado cada 3 segundos…</p>
     <AgentRunList v-if="runs?.data.length" :runs="runs.data" />
-    <p v-else class="text-stone-600">Todavía no hay búsquedas.</p>
+    <p v-else class="text-muted-foreground">Todavía no hay búsquedas.</p>
   </section>
 </template>

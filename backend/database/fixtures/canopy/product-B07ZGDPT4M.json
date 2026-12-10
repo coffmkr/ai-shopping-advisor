@@ -1,0 +1,266 @@
+{
+  "data": {
+    "amazonProduct": {
+      "title": "SteelSeries Apex 3 Gaming Keyboard - Black",
+      "itemHighlights": "10-Zone RGB Illumination – IP32 Water Resistant – Premium Magnetic Wrist Rest (Whisper Quiet Gaming Switch)",
+      "subtitle": "Visit the SteelSeries Store",
+      "brand": "SteelSeries",
+      "url": "https://www.amazon.com/SteelSeries-Apex-RGB-Gaming-Keyboard/dp/B07ZGDPT4M?tag=superlink092-20",
+      "asin": "B07ZGDPT4M",
+      "isPrime": true,
+      "isNew": true,
+      "isInStock": true,
+      "price": {
+        "symbol": "$",
+        "value": 44.99,
+        "currency": "USD",
+        "display": "$44.99"
+      },
+      "recommendedRetailPrice": {
+        "symbol": "$",
+        "value": 54.99,
+        "currency": "USD",
+        "display": "$54.99"
+      },
+      "mainImageUrl": "https://m.media-amazon.com/images/I/61is2ZwnHEL.jpg",
+      "imageUrls": [
+        "https://m.media-amazon.com/images/I/71a8pGyb2AL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/61tJpEU3y1L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71p0mLpx2ZL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71yvyDpHscL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/61Owt6QHalL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/714V0xATmnL._AC_SL1500_.jpg"
+      ],
+      "rating": 4.6,
+      "ratingsTotal": 8165,
+      "ratingsBreakdown": {
+        "oneStarRatingsCount": 245,
+        "twoStarRatingsCount": 163,
+        "threeStarRatingsCount": 327,
+        "fourStarRatingsCount": 817,
+        "fiveStarRatingsCount": 6614
+      },
+      "featureBullets": [
+        "Ip32 water resistant – Prevents accidental damage from liquid spills",
+        "10-zone RGB illumination – Gorgeous color schemes and reactive effects",
+        "Whisper quiet gaming switches – Nearly silent use for 20 million low friction keypresses",
+        "Premium magnetic wrist rest – Provides full palm support and comfort",
+        "Dedicated multimedia controls – Adjust volume and settings on the fly",
+        "Compatible with Windows, Mac OS X, Xbox Series S, Xbox Series X, PS4, PS5"
+      ],
+      "technicalSpecifications": [
+        {
+          "name": "Brand",
+          "value": "SteelSeries"
+        },
+        {
+          "name": "Compatible Devices",
+          "value": "Windows, Mac OS X, Xbox Series S, Xbox Series X, PS4, PS5"
+        },
+        {
+          "name": "Connectivity Technology",
+          "value": "wired"
+        },
+        {
+          "name": "Keyboard Description",
+          "value": "Gaming"
+        },
+        {
+          "name": "Recommended Uses For Product",
+          "value": "Gaming"
+        },
+        {
+          "name": "Special Feature",
+          "value": "Water Resistant, Wrist Rest"
+        },
+        {
+          "name": "Color",
+          "value": "Black"
+        },
+        {
+          "name": "Keyboard backlighting color support",
+          "value": "RGB"
+        },
+        {
+          "name": "Style",
+          "value": "Whisper Quiet – Tactile & Silent"
+        },
+        {
+          "name": "Product Dimensions",
+          "value": "17.52\"L x 5.94\"W x 1.57\"H"
+        },
+        {
+          "name": "Additional Features",
+          "value": "Water Resistant, Wrist Rest"
+        },
+        {
+          "name": "Keyboard Backlighting Color Support",
+          "value": "RGB"
+        },
+        {
+          "name": "Power Source",
+          "value": "DC power supply"
+        },
+        {
+          "name": "Switch Type",
+          "value": "Whisper Quiet"
+        },
+        {
+          "name": "Keyboard Layout",
+          "value": "QWERTY"
+        },
+        {
+          "name": "Hand Orientation",
+          "value": "Ambidextrous"
+        },
+        {
+          "name": "Button Quantity",
+          "value": "104"
+        },
+        {
+          "name": "Mechanical Keyboard Switch Model",
+          "value": "steelseries_omnipoint"
+        },
+        {
+          "name": "Minimum Required Operating System Version",
+          "value": "Windows 10"
+        },
+        {
+          "name": "Compatible Operating System Family",
+          "value": "MacOS, Windows"
+        },
+        {
+          "name": "Compatible Tablet Computer Models",
+          "value": "AAUB P30"
+        },
+        {
+          "name": "Number of Keys",
+          "value": "104"
+        },
+        {
+          "name": "Number of Sections",
+          "value": "1"
+        },
+        {
+          "name": "Style Name",
+          "value": "Whisper Quiet – Tactile & Silent"
+        },
+        {
+          "name": "Theme",
+          "value": "Gaming"
+        },
+        {
+          "name": "Item Dimensions L x W x H",
+          "value": "17.52\"L x 5.94\"W x 1.57\"H"
+        },
+        {
+          "name": "Enclosure Material",
+          "value": "Acrylonitrile Butadiene Styrene"
+        },
+        {
+          "name": "Antenna Location",
+          "value": "Gaming"
+        },
+        {
+          "name": "Included Components",
+          "value": "Item"
+        },
+        {
+          "name": "Model Number",
+          "value": "64812"
+        },
+        {
+          "name": "Model Name",
+          "value": "Apex 3"
+        },
+        {
+          "name": "Series Number",
+          "value": "3"
+        },
+        {
+          "name": "Global Trade Identification Number",
+          "value": "00813682026561"
+        },
+        {
+          "name": "Item Highlight",
+          "value": "10-Zone RGB Illumination – IP32 Water Resistant – Premium Magnetic Wrist Rest (Whisper Quiet Gaming Switch)"
+        },
+        {
+          "name": "Unit Count",
+          "value": "1 Count"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "SteelSeries"
+        },
+        {
+          "name": "UPC",
+          "value": "813682026561 813682028435"
+        },
+        {
+          "name": "Number of Items",
+          "value": "1"
+        },
+        {
+          "name": "External Testing Certification",
+          "value": "não aplicavel"
+        },
+        {
+          "name": "Item Weight",
+          "value": "1.27 kg"
+        },
+        {
+          "name": "Mfr Part Number",
+          "value": "64812"
+        },
+        {
+          "name": "Warranty Description",
+          "value": "1 Year Warranty"
+        },
+        {
+          "name": "Best Sellers Rank",
+          "value": "#14 in Computer Keyboards"
+        },
+        {
+          "name": "ASIN",
+          "value": "B07ZGDPT4M"
+        },
+        {
+          "name": "Customer Reviews",
+          "value": "4.6    4.6 out of 5 stars         (8,165)           4.6 out of 5 stars"
+        },
+        {
+          "name": "GTIN",
+          "value": "813682026561 813682028435"
+        }
+      ],
+      "categories": [
+        {
+          "id": "172282",
+          "name": "Electronics",
+          "url": "https://www.amazon.com/electronics-store/b/ref=dp_bc_1?ie=UTF8&node=172282"
+        },
+        {
+          "id": "541966",
+          "name": "Computers & Accessories",
+          "url": "https://www.amazon.com/computer-pc-hardware-accessories-add-ons/b/ref=dp_bc_2?ie=UTF8&node=541966"
+        },
+        {
+          "id": "172456",
+          "name": "Computer Accessories & Peripherals",
+          "url": "https://www.amazon.com/Computer-Accessories-Supplies/b/ref=dp_bc_3?ie=UTF8&node=172456"
+        },
+        {
+          "id": "11548956011",
+          "name": "Keyboards, Mice & Accessories",
+          "url": "https://www.amazon.com/Computer-Keyboards-Mice-Accessories/b/ref=dp_bc_4?ie=UTF8&node=11548956011"
+        },
+        {
+          "id": "12879431",
+          "name": "Keyboards",
+          "url": "https://www.amazon.com/Keyboards-Mice-Computer-Add-Ons-Computers/b/ref=dp_bc_5?ie=UTF8&node=12879431"
+        }
+      ]
+    }
+  }
+}

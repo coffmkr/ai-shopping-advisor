@@ -17,31 +17,32 @@ useSeoMeta({
 </script>
 
 <template>
-  <div v-if="data" class="space-y-12">
-    <nav class="text-sm text-stone-500">
-      <NuxtLink to="/" class="hover:underline">Inicio</NuxtLink> /
-      <NuxtLink :to="`/categoria/${data.product.category.slug}`" class="hover:underline">{{
+  <div v-if="data" class="space-y-14">
+    <nav class="text-sm text-muted-foreground" aria-label="Ruta de navegación">
+      <NuxtLink to="/" class="hover:text-foreground">Inicio</NuxtLink>
+      <span class="mx-1.5" aria-hidden="true">/</span>
+      <NuxtLink :to="`/categoria/${data.product.category.slug}`" class="hover:text-foreground">{{
         data.product.category.name
       }}</NuxtLink>
     </nav>
 
     <RecommendationSheet :product="data.product" />
 
-    <section v-if="data.alternatives.length" class="space-y-4">
-      <h2 class="text-xl font-semibold">Alternativas en {{ data.product.category.name }}</h2>
+    <section v-if="data.alternatives.length" class="space-y-5">
+      <h2 class="text-2xl font-semibold tracking-tight">Alternativas en {{ data.product.category.name }}</h2>
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         <ProductCard v-for="product in data.alternatives" :key="product.id" :product="product" />
       </div>
     </section>
 
-    <section v-if="data.pairings.length" class="space-y-4">
-      <h2 class="text-xl font-semibold">Combina bien con</h2>
+    <section v-if="data.pairings.length" class="space-y-5">
+      <h2 class="text-2xl font-semibold tracking-tight">Combina bien con</h2>
       <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         <ProductCard v-for="product in data.pairings" :key="product.id" :product="product" />
       </div>
     </section>
   </div>
-  <p v-else-if="error" class="rounded bg-rose-50 p-4 text-rose-900">
-    No pudimos cargar el producto. Inténtalo de nuevo en unos minutos.
-  </p>
+  <Alert v-else-if="error" variant="destructive">
+    <AlertDescription>No pudimos cargar el producto. Inténtalo de nuevo en unos minutos.</AlertDescription>
+  </Alert>
 </template>

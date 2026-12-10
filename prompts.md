@@ -434,3 +434,67 @@ Implementa el adaptador del puerto LlmClient con el SDK oficial de Anthropic: un
 - `make fresh` fallaba con la base ya usada por el worker: pg-boss crea su propio esquema con tipos que
   `migration:fresh` no conoce, así que se elimina ese esquema antes y el worker lo recrea al arrancar.
 - La aprobación simultánea del mismo candidato se probó sin transacción global para verificar el bloqueo real.
+
+---
+
+## 10. Rediseño de la interfaz (T7)
+
+El rediseño no estaba en el backlog: se creó el ticket T7 y se trabajó con OpenSpec (change `t7-diseno-ui`).
+
+**Prompt 1 — Rediseño de la interfaz**
+
+```text
+Herramienta: Claude Code + OpenSpec · Modelo: Claude Opus 5.5
+
+Rediseña la tienda y el panel con un sistema de diseño propio: componentes de shadcn-vue sobre Tailwind, una dirección visual cálida y editorial y modo oscuro. Llévalo por OpenSpec, porque introduce un sistema de diseño que perdura y toca todo el frontend. Restricciones: los enlaces de compra siguen saliendo por /go, no se toca la lógica ni la API, los tests existentes pasan sin cambios y las fuentes no se cargan desde servicios externos.
+```
+
+**Resultado:** change `t7-diseno-ui` con la spec nueva `interfaz` y 28 tareas en TDD, aplicado en tienda y panel.
+**Ajuste humano:** la IA había clasificado el cambio como ajuste visual (delegación directa). Lo reconduje a
+OpenSpec aplicando la regla de `CLAUDE.md`.
+**Hallazgo:** el instalador de shadcn-vue añadió fuentes de Google, en contra de la spec. Se sirven desde la propia
+tienda.
+
+---
+
+## 11. Pruebas, evals y revisión (T6 y T8)
+
+Cierre de la iteración: pruebas de punta a punta (T6), evals del agente buscador (T8) y revisión de código de la
+rama.
+
+**Prompt 1 — Pruebas de punta a punta e integración continua (T6)**
+
+```text
+Herramienta: Claude Code · Modelo: Claude Opus 5.5
+
+Implementa T6 por delegación directa: una prueba E2E de la curaduría y otra de la compra, y un CI en GitHub Actions con lint, typecheck, tests y escaneo de secretos. Ninguna prueba llama a Canopy, Claude ni Amazon, ni usa la base de desarrollo.
+```
+
+**Resultado:** dos pruebas de Playwright sobre una base propia, con los servicios externos simulados, y el CI.
+**Ajuste humano:** el modo de pruebas se implementó antes de ver fallar el E2E. Se verificó el fallo sin ese modo.
+
+**Prompt 2 — Evals del agente buscador (T8)**
+
+```text
+Herramienta: Claude Code · Modelo: Claude Opus 5.5
+
+Implementa evals del agente buscador sobre la respuesta cruda del modelo: reglas duras al 100 % (formato, ASIN y criterios de la rúbrica) y calidad al 90 % (texto propio y en español, contras reales, notas que distinguen). Usa 40 borradores reales (4 categorías × 10 productos) grabados con la API, para que la eval corra sin red en make test.
+```
+
+**Resultado:** evaluador con tests unitarios y 40 borradores grabados.
+**Hallazgo:** la primera grabación devolvió un error 400. El esquema de salida del adaptador de Claude no era
+válido para la API real, y los tests con respuestas simuladas no podían detectarlo.
+
+**Prompt 3 — Revisión de código de la rama**
+
+```text
+Herramienta: Claude Code (/code-review) · Modelo: Claude Opus 5.5
+
+Revisa toda la rama antes de integrarla: bugs reales e incumplimientos de CLAUDE.md, con la evidencia de cada hallazgo. No apliques cambios hasta decidir qué hacer con cada uno.
+```
+
+**Resultado:** 7 hallazgos, corregidos en commits `fix(Tn)` según el ticket de origen. Lo no resuelto pasó a
+`docs/deuda-tecnica.md`.
+**Ajuste humano:** el hallazgo principal era que la eval no usaba el detalle completo del producto. Decidí volver a
+grabar con datos reales en lugar de documentar la limitación, y mantener el límite de la ficha indicándoselo al
+modelo en sus instrucciones.

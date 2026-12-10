@@ -1,0 +1,446 @@
+{
+  "model": "claude-sonnet-5-5",
+  "recordedAt": "2026-12-10",
+  "category": "soportes-laptop",
+  "rubricKeys": [
+    "ergonomia",
+    "construccion",
+    "portabilidad",
+    "calidad_precio"
+  ],
+  "cases": [
+    {
+      "asin": "B08BRCT4JH",
+      "title": "BESIGN LS03 Aluminum Laptop Stand, Ergonomic Detachable Computer Stand, Notebook Riser, Laptop Mount Compatible with Air, Pro, Dell, HP, Lenovo More 10-15.6\" Laptops, Silver B-Silver",
+      "featureBullets": [
+        "Broad Compatibility: Besign LS03 Laptop Mount is compatible with all laptops from 10''-15.6'', such as Air 13, Pro 13 / 15 / 2018 / 2017 / 2016, Lenovo ThinkPad, Dell, HP, ASUS, Chromebook, and other notebooks.",
+        "Ergonomic Design: This LS03 Laptop Stand could elevate your laptop by 6’’ to a perfect viewing level, help you improve your posture and reduce neck and shoulder pain. This laptop stand is super easy to detach and assemble.",
+        "Stable And Protective: This laptop stand is made of premium Aluminum alloy, it is sturdy, support up to 8.8 lbs(4kg), no worry any wobble at all; the rubber on the holder hands sticks tightly, ensure your laptop stable on the stand and prevent any scratches.",
+        "Keep Laptop Cool: the open aluminum design provides good ventilation and airflow to prevent your laptop from overheating. It folds flat if you need to store it, create extra space on your desk and keep your desk clean and organized.",
+        "Easy to Use: thanks to the detachable design, you could assemble it very easily it 3 steps.",
+        "Raise your Laptop: This Laptop Mount could rise your laptop height up to 14.5cm/5.7inch."
+      ],
+      "raw": {
+        "asin": "B08BRCT4JH",
+        "summary": "Un soporte de aluminio fijo y desmontable que sube la laptop hasta unos 14,5 cm para mejorar la postura. Aguanta hasta 4 kg, deja pasar el aire y se guarda plano. Por unos 15 USD y con una valoración de 4,8 sobre más de 24.000 opiniones, es una opción muy sensata.",
+        "idealFor": "Para quien trabaja con una laptop de 10 a 15,6 pulgadas y quiere subir la pantalla sin gastar mucho ni complicarse con ajustes.",
+        "notFor": "No es para ti si necesitas regular la altura o el ángulo con precisión, o si usas una laptop muy pesada, de más de 4 kg.",
+        "pros": [
+          "Aluminio rígido que soporta hasta 4 kg sin tambalearse",
+          "Eleva la laptop hasta unos 14,5 cm para mejorar la postura",
+          "El diseño abierto favorece la ventilación del equipo",
+          "Se desmonta y queda plano, fácil de guardar o llevar",
+          "Precio bajo y valoración de 4,8 con más de 24.000 reseñas"
+        ],
+        "cons": [
+          "Altura fija: no se puede regular a medida",
+          "Hay que montarlo y desmontarlo cada vez que se transporta",
+          "Solo admite laptops de 10 a 15,6 pulgadas",
+          "Garantía de solo 12 meses"
+        ],
+        "keySpecs": {
+          "Material": "Aluminio",
+          "Compatibilidad": "Laptops de 10 a 15,6 pulgadas",
+          "Capacidad de carga": "Hasta 4 kg",
+          "Peso": "700 g",
+          "Dimensiones": "10,24 x 9,45 x 5,71 pulgadas"
+        },
+        "scores": {
+          "ergonomia": 7,
+          "construccion": 8,
+          "portabilidad": 8,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B077B9W343",
+      "title": "Nulaxy Ergonomic Adjustable Laptop Stand for Desk, Dual Foldable Design A-Silver",
+      "featureBullets": [
+        "Ergonomic Posture Correction: Designed to elevate your laptop to the perfect eye level, this adjustable laptop stand significantly reduces neck, shoulder, and spinal fatigue. Transform your desk into a healthier workstation, ideal for long hours of typing, Zoom meetings, or gaming.",
+        "Unshakable Dual-Rod Stability: Unlike single-hinge models, our stand features a highly engineered dual-support rod mechanism. It perfectly distributes weight to ensure a 100% wobble-free typing experience, safely supporting heavy-duty devices up to 22 lbs (10kg).",
+        "Advanced Thermal Cooling Panel: Maximize your device's performance. The unique geometric heat-vent design on the upper panel provides superior airflow compared to standard solid stands. This continuous heat dissipation prevents your laptop from thermal throttling and hardware damage during intensive tasks.",
+        "Universal 10-16” Compatibility: A versatile computer riser that seamlessly fits all 10 to 16-inch laptops. Broadly compatible with MacBook Pro/Air, Dell XPS, HP, Lenovo, ASUS, Chromebook, and large gaming laptops. The anti-slip silicone pads firmly grip your device and protect it from scratches.",
+        "Foldable, Portable & Ready to Go: Maximize your productivity anywhere. The dual-foldable design allows the stand to collapse completely flat in seconds. Easily slip it into your backpack or briefcase, making it the ultimate portable office accessory for business trips, cafes, or hybrid work setups."
+      ],
+      "raw": {
+        "asin": "B077B9W343",
+        "summary": "Soporte plegable de aluminio con doble varilla, económico y muy bien valorado. Eleva el laptop para trabajar con la vista más alta, ventila la base y cabe en una mochila. Una opción sensata para quien alterna escritorio y viajes.",
+        "idealFor": "Para quien trabaja con un laptop de 10 a 16 pulgadas y quiere subir la pantalla y llevar el soporte a todas partes.",
+        "notFor": "No es para ti si necesitas regular la altura en muchos niveles o si no usarás teclado y mouse externos.",
+        "pros": [
+          "Se pliega plano y pesa solo unos 75 g, fácil de llevar",
+          "Cabe laptops de 10 a 16 pulgadas de muchas marcas",
+          "Soporta hasta 10 kg según el fabricante",
+          "Base calada que favorece la ventilación",
+          "Precio bajo y valoración de 4.7 con más de 17 000 reseñas"
+        ],
+        "cons": [
+          "Sin teclado externo, elevar el laptop incomoda al teclear",
+          "Los datos no detallan cuántos niveles de altura ofrece",
+          "Almohadillas de silicona: el agarre puede desgastarse con el uso",
+          "El efecto de enfriamiento real no está medido"
+        ],
+        "keySpecs": {
+          "Compatibilidad": "Laptops de 10 a 16 pulgadas",
+          "Material": "Panel compuesto de aluminio y silicona",
+          "Peso": "2.65 onzas (unos 75 g)",
+          "Dimensiones": "11.81 x 11.02 x 2.76 pulgadas",
+          "Garantía": "1 año del fabricante"
+        },
+        "scores": {
+          "ergonomia": 7,
+          "construccion": 7,
+          "portabilidad": 9,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B08G84P8ZX",
+      "title": "Laptop Stand for Desk, Adjustable Laptop Riser, Black",
+      "featureBullets": [
+        "【Adjustable & Ergonomic】：The laptop holder elevates your notebook from 2.78” to 6.5” height (7 level height) for a perfect eye level, letting you fix posture and reduce your neck fatigue, back pain and eye strain. Very comfortable for working in home, office and outdoor.",
+        "【Sturdy & Protective】：The triangle support design make the laptop stand more stable. The large anti-slip silicone pad on the stand can secure your laptop in place and maximum protect your device from scratches and sliding. Moreover, smooth edges will never hurt your hands.",
+        "【Heat Dissipation】： The forward-tilt angle and open design offers greater ventilation and more airflow to cool your laptop during operation other than it just lays flat on the table.",
+        "【Portable & Foldable】：This portable laptop stand only weighs 0.53 pounds and can be quickly folded into a small size of 10.5” x 1.96” x 0.68”. Easy to carry anywhere. Ideal for people who travel for business a lot.",
+        "【Broad Compatibility】：Our laptop mount is compatible with all laptops from 10-15.6 inches, such as Dell XPS, HP, ASUS, Google Pixelbook, Lenovo ThinkPad, Acer, Chromebook and Microsoft Surface, etc.Be your ideal companion in Home, Office & Outdoor."
+      ],
+      "raw": {
+        "asin": "B08G84P8ZX",
+        "summary": "Soporte plegable muy económico que sube la laptop hasta 6.5 pulgadas en 7 niveles. Es ligero, cabe en una mochila y tiene almohadillas antideslizantes. Con más de 18,000 reseñas y 4.5 estrellas, es una opción segura para trabajar en casa o viajar.",
+        "idealFor": "Personas que trabajan con laptop de 10 a 15.6 pulgadas y quieren mejorar su postura gastando poco y llevándolo a todas partes.",
+        "notFor": "Necesitas un soporte robusto para laptops muy pesadas o una base fija con ventilación activa y acabado premium.",
+        "pros": [
+          "Siete niveles de altura, de 2.78 a 6.5 pulgadas",
+          "Pesa solo 0.53 libras y se pliega a 10.5 x 1.96 pulgadas",
+          "Almohadilla de silicona que evita deslizamientos y rayones",
+          "Diseño abierto que mejora la ventilación del equipo",
+          "Precio muy bajo y valoración alta con miles de reseñas"
+        ],
+        "cons": [
+          "Con laptop sobre él necesitarás teclado y mouse externos",
+          "Mezcla de plástico ABS y aluminio, menos sólido que uno metálico",
+          "No incluye ventiladores ni almacenamiento para cables",
+          "Los datos no indican la capacidad máxima de peso"
+        ],
+        "keySpecs": {
+          "Altura ajustable": "2.78 a 6.5 pulgadas, 7 niveles",
+          "Compatibilidad": "Laptops de 10 a 15.6 pulgadas",
+          "Peso": "0.53 libras",
+          "Dimensiones plegado": "10.5 x 1.96 x 0.68 pulgadas",
+          "Materiales": "ABS, aluminio y silicona"
+        },
+        "scores": {
+          "ergonomia": 7,
+          "construccion": 6,
+          "portabilidad": 9,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B08M94BTYC",
+      "title": "Lamicall Aluminum Laptop Stand for Desk for MacBook Air Pro Neo 10-17.3'' 1-Silver",
+      "featureBullets": [
+        "Wide Compatibility: The laptop stand for desk is compatible with all laptops from 10\" up to 17.3\", including popular models like MacBook, MacBook Air, MacBook Pro, Surface Laptop, Dell XPS, Google Pixelbook, HP, ASUS, Acer, Chromebook, Alienware, etc.",
+        "Adjustable & Portable Design: The laptop riser can be easily adjusted to comfortable height and angle based on your actual need. Besides, you also can fold the laptop stand up to carry around for travel and business trips or store it in your laptop bag.",
+        "Upgrade Large Base: Made of high-quality aluminum alloy, the larger heavier base greatly improves the stability of the notebook stand. The laptop stand will never shaking, sliding and falling when you type on your laptop with this notebook holder.",
+        "Ergonomic Design: The MacBook air pro stand holder works as a raiser to elevate the laptop screen to your eye level. The office computer stand let you fix posture and relieves neck, shoulder and spinal pain, it's very comfortable for working at home, office and outdoor, make typing more easier.",
+        "Heat Dissipation: The multiple ventilation holes offers better ventilation and more airflow to cool your laptop and prevent from overheating and crashes. Anti-skid silicone and smooth edge can protects your laptop from sliding and scratches.",
+        "Bulk Purchasing: Equip your entire office or multiple workstations with a standardized, ergonomic laptop solution. Whether you're outfitting a growing startup, a corporate IT department, or even managing multi‑screen setups, Lamicall adjustable laptop stands enable consistent, comfortable, and professional setup across your organization. No complex assembly, no compatibility issues with different laptop brands or sizes. Just one reliable laptop stand designed for all‑day productivity."
+      ],
+      "raw": {
+        "asin": "B08M94BTYC",
+        "summary": "Soporte de aluminio plegable y ajustable que sube la pantalla a la altura de los ojos. Es muy ligero, cabe en la mochila y sirve para portátiles de 10 a 17.3 pulgadas. Por unos 30 dólares tiene muy buena valoración y garantía de 2 años.",
+        "idealFor": "Quien trabaja a diario con un portátil y necesita elevarlo y llevarlo fácilmente de casa a la oficina.",
+        "notFor": "No es para ti si buscas una base con ventilador activo o una altura fija y muy robusta para un uso pesado.",
+        "pros": [
+          "Compatible con portátiles de 10 a 17.3 pulgadas",
+          "Altura y ángulo ajustables para mejorar la postura",
+          "Plegable y pesa solo unos 60 g, fácil de transportar",
+          "Base de aluminio con silicona antideslizante",
+          "Garantía de 2 años y valoración de 4.7 con más de 10 000 reseñas"
+        ],
+        "cons": [
+          "No incluye teclado ni ratón: necesitarás accesorios externos",
+          "La ventilación es pasiva, sin ventilador",
+          "Los datos no indican la capacidad máxima de peso",
+          "Con portátiles grandes la sensación de estabilidad puede variar"
+        ],
+        "keySpecs": {
+          "Material": "Aluminio",
+          "Compatibilidad": "Portátiles de 10 a 17.3 pulgadas",
+          "Dimensiones": "12 x 10 x 2 pulgadas",
+          "Peso": "0.06 kg",
+          "Garantía": "2 años"
+        },
+        "scores": {
+          "ergonomia": 8,
+          "construccion": 8,
+          "portabilidad": 9,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B08BKVGY3S",
+      "title": "BESIGN LS10 Laptop Stand for Desk, Ergonomic Adjustable Notebook Tablet Stand, Foldable Laptop Riser, Portable Desktop Book Stands, Computer Holder Compatible with 10-14\" Laptops, Black A-Classic Black",
+      "featureBullets": [
+        "Broad Compatibility: Besign LS10 Laptop Stand for Desk is compatible with all laptops from 10''-14'', such as Air 13, Pro 13 / 15 / 2018 / 2017 / 2016, Lenovo ThinkPad, Dell, HP, ASUS, Chromebook, and other notebooks.",
+        "Ergonomic Design: This LS10 Laptop Stand could be adjustable in height and angle of your laptop for your better ergonomics to minimize neck fatigue, say goodbye to neck pains. No tools needed for adjustment, just a push or a pull depending upon if you want it to go up or down.",
+        "Stable And Protective: This adjustable laptop stand is made of premium Metal materials, it is sturdy, support up to 13 lbs(6kg), no worry any wobble at all; the rubber on the holder hands sticks tightly, ensure your laptop stable on the stand and prevent any scratches.",
+        "Keep Laptop Cool: the open Metal design provides good ventilation and airflow to prevent your laptop from overheating. Thanks to the open design, you could also keep your laptop peripherals under the stand, such as keyboard, mouse and other office items.",
+        "Adjustment: the laptop stand is made of sturdy Metal materials, you can incline at different angles and stand it up higher or lower depending on your needs."
+      ],
+      "raw": {
+        "asin": "B08BKVGY3S",
+        "summary": "Soporte plegable de metal para laptops de 10 a 14 pulgadas con altura y ángulo regulables sin herramientas. Eleva la pantalla para cuidar el cuello, deja pasar el aire y cuesta poco. Con valoración de 4.6 sobre 6,471 opiniones, es una opción económica y fiable.",
+        "idealFor": "Para quien trabaja con una laptop pequeña o mediana en casa o en la oficina y quiere mejorar su postura gastando poco.",
+        "notFor": "No es para ti si tu laptop supera las 14 pulgadas o si buscas una base fija y muy robusta de uso permanente.",
+        "pros": [
+          "Altura y ángulo ajustables sin necesidad de herramientas",
+          "Estructura de metal que soporta hasta 6 kg",
+          "Plegable, fácil de guardar y llevar en una mochila",
+          "Diseño abierto que favorece la ventilación del equipo",
+          "Precio bajo para su valoración de 4.6 estrellas"
+        ],
+        "cons": [
+          "Solo admite laptops de 10 a 14 pulgadas",
+          "Requiere teclado y mouse externos para trabajar cómodo",
+          "Parte del cuerpo es de plástico y silicón",
+          "Garantía de solo 12 meses"
+        ],
+        "keySpecs": {
+          "Compatibilidad": "Laptops de 10 a 14 pulgadas",
+          "Capacidad de carga": "Hasta 6 kg (13 lb)",
+          "Materiales": "Aluminio, metal, plástico y silicón",
+          "Características": "Ajustable, ergonómico y plegable",
+          "Garantía": "12 meses"
+        },
+        "scores": {
+          "ergonomia": 8,
+          "construccion": 7,
+          "portabilidad": 8,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B09Y8B81F7",
+      "title": "tounee Telescopic Laptop Stand for Desk with 360° Swivel Base, Sit to Stand, Height Adjustable, Portable Riser Holder for Good Posture, Compatible with MacBook Pro, All Laptops 10-17\"-Gray",
+      "featureBullets": [
+        "Create Instant Active Standing: Sitting too long is dangerous for your health, Tounee’s ergonomic laptop stand provides on-demand standing throughout the long work day, says goodbye to long hours of sitting, helps to relieve muscle tension, reduces stress, and increases productivity.",
+        "Promote Healthy Sit-Stand Working Posture: This sit-to-stand laptop riser can elevate your laptop screen to a comfortable angle and height while sitting or standing. You can easily switch sitting and standing posture by a simple telescoping button, which helps you develop healthy sit-stand working postures and relieve neck and shoulder pain",
+        "360°Rotating Base: This standing computer stand not only offers an adjustable height range of 2.1\" to 18\", but also can be rotated 360 degrees, the turntable at the base rotates smoothly, so you can freely move your laptop screen via a light force when you are doing chats with work, ideal for face-to-face use.",
+        "Large Base, Enhanced Stability: This solid-built laptop riser is constructed with high-quality aluminum alloy. The large heavier base makes it super sturdy to support up to 22lbs, and two pivot joints make the laptop stand for the desk two times stronger than other single pivot joint stands.",
+        "Space Saving&Widely Compatibility: This stand for laptop doesn’t take up a lot of desk space and can be folded up for easy storage. Widely Compatible with 10–17 Inch Laptops."
+      ],
+      "raw": {
+        "asin": "B09Y8B81F7",
+        "summary": "Soporte telescópico de aluminio que permite alternar entre trabajar sentado y de pie sin mover el escritorio. Tiene base giratoria y plegado para guardarlo. Muy bien valorado por los usuarios, aunque su precio es más alto que el de un soporte fijo.",
+        "idealFor": "Quien trabaja con laptop de 10 a 17 pulgadas y quiere alternar entre sentarse y estar de pie en el mismo escritorio.",
+        "notFor": "No es para ti si buscas un soporte barato y ligero para llevar a diario en la mochila.",
+        "pros": [
+          "Altura regulable de 2.1\" a 18\" para trabajar sentado o de pie",
+          "Base giratoria 360° para mover la pantalla con poco esfuerzo",
+          "Estructura de aluminio con base grande y doble articulación",
+          "Soporta hasta 22 lb (unos 10 kg) según el fabricante",
+          "Muy bien valorado: 4.7 sobre 5 con más de 4,000 reseñas"
+        ],
+        "cons": [
+          "Precio de 54.99 USD, alto frente a soportes fijos simples",
+          "La base grande ocupa espacio en el escritorio",
+          "Plegado, pero sigue siendo voluminoso y pesado para transportarlo",
+          "Al elevarlo, el teclado queda alto; conviene usar uno externo"
+        ],
+        "keySpecs": {
+          "Rango de altura": "2.1\" a 18\"",
+          "Compatibilidad": "Laptops de 10 a 17 pulgadas",
+          "Material": "Aluminio",
+          "Capacidad de carga": "Hasta 22 lb",
+          "Base": "Giratoria 360°"
+        },
+        "scores": {
+          "ergonomia": 9,
+          "construccion": 8,
+          "portabilidad": 4,
+          "calidad_precio": 7
+        }
+      }
+    },
+    {
+      "asin": "B08TBG3SPW",
+      "title": "SAIJI Height & Angle Adjustable Lap Desk Laptop Stand for Bed Black 20.5×11.8In",
+      "featureBullets": [
+        "Ergonomic Design Bed Desk - Soft wrist rest pad provides your wrist a comfortable place. The retractable blocker protects your computer from falling down. 5 adjustable heights（9.4\"-12.6\") and 4 adjustable angles (0-36°) provide you a more comfortable posture and avoid back & neck pain.",
+        "Multi-Usage Bed Desk – You can use it easily as a laptop workstation / study solution for college dorm and nursing school essentials for girls and guys /laptop table for bed/children's bed table/mini writing table/standing table for office work/laptop couch table/book/tablet table.",
+        "Stable and Sturdy Laptop Bed Desk: The SAIJI laptop table panel is made of durable wood, which is long lifespan and not easy to break. The table legs are made of high-quality metal which can hold up to 80 pounds of weight. It won’t collapse and break.",
+        "Foldable and Portable Laptop Desk for Bed: SAIJI Laptop desk for bed can be folds flat for space-saving storage. It’s only 1.8 inches thick after folded, so it’s easy to carry and storage. Great for using at home, office or on the road.",
+        "Satisfied customer service: Any question about our SAIJI lap desks bed trays,ss please feel free to contact us via e-mail at first time. SAIJI customer service team will give you a satisfied solution and professional customer service support.",
+        "IMPORTANT – SIZE SELECTION：You are viewing the 20.5\" x 11.8\" version. Please confirm your desktop space is sufficient before ordering. Need a larger size? Please select the 23.6\" x 13\" version from the size options above."
+      ],
+      "raw": {
+        "asin": "B08TBG3SPW",
+        "summary": "Mesa plegable para laptop con cinco alturas y cuatro ángulos de inclinación, pensada para cama o sofá. Incluye reposamuñecas y tope retráctil, pesa 3,8 libras y se pliega a menos de 2 pulgadas. Buena valoración de miles de usuarios y precio contenido.",
+        "idealFor": "Quien trabaja o estudia con laptop en la cama, el sofá o un dormitorio y quiere ajustar altura e inclinación.",
+        "notFor": "Necesitas una superficie amplia para laptop grande, mouse y accesorios, o un soporte de escritorio de uso intensivo.",
+        "pros": [
+          "Cinco alturas (9,4-12,6 pulgadas) y cuatro ángulos (0-36°) para adaptar la postura",
+          "Se pliega a unas 1,8 pulgadas de grosor y es fácil de guardar",
+          "Pesa solo 3,8 libras, cómoda de mover por la casa",
+          "Incluye reposamuñecas y tope retráctil contra deslizamientos",
+          "Valoración de 4,6 sobre 5 con más de 5.600 reseñas"
+        ],
+        "cons": [
+          "La superficie de 20,5 x 11,8 pulgadas es justa para laptops grandes",
+          "Plástico y aluminio: no es tan robusta como una mesa de madera maciza",
+          "Soporta unas 80 libras según el fabricante, suficiente solo para uso ligero",
+          "Para escribir en escritorio, el ajuste de altura es limitado"
+        ],
+        "keySpecs": {
+          "Dimensiones": "11,8\" prof. x 21,85\" ancho x 12,6\" alto",
+          "Peso": "3,8 libras",
+          "Material": "Aluminio y plástico",
+          "Ajustes": "5 alturas y 4 ángulos (0-36°)",
+          "Incluye": "Reposamuñecas y tope retráctil"
+        },
+        "scores": {
+          "ergonomia": 8,
+          "construccion": 6,
+          "portabilidad": 9,
+          "calidad_precio": 8
+        }
+      }
+    },
+    {
+      "asin": "B09T6KYSCX",
+      "title": "Projector Stand Tripod Laptop Stands Height Adjustable 23.5\"-46.5\" (Pack of 1)",
+      "featureBullets": [
+        "【𝑼𝒑𝒈𝒓𝒂𝒅𝒆𝒅 𝑷𝒓𝒐𝒕𝒆𝒄𝒕𝒊𝒐𝒏 𝑫𝒆𝒗𝒊𝒄𝒆】: Projector Stands add a safety latch, which avoids the danger of falling. Laptop tripod is made of thickened aluminum metal to ensure overall stability. Metal top tray prevents warping in the transportation process.",
+        "【𝑺𝒊𝒎𝒑𝒍𝒆 𝑰𝒏𝒔𝒕𝒂𝒍𝒍𝒂𝒕𝒊𝒐𝒏 & 𝑺𝒕𝒂𝒃𝒍𝒆】: It may take you 5-10 min to install according to attached accessories and instructions manual(No extra tool to set up). Before using the projector tripod, tighten the lock for each connection to ensure more stability.",
+        "【𝑴𝒖𝒍𝒕𝒊𝒇𝒖𝒏𝒄𝒕𝒊𝒐𝒏𝒂𝒍 𝑺𝒄𝒆𝒏𝒆𝒔】: The enlarged top tray(15\" x 11\") supports various sized devices, such as projectors, laptops, music players, and DJ equipment. This tripod stand is suitable for home party, conference, speech, report, DJ, office.",
+        "【𝑾𝒊𝒅𝒆𝒍𝒚 𝑨𝒅𝒋𝒖𝒔𝒕𝒂𝒃𝒍𝒆 𝑯𝒆𝒊𝒈𝒉𝒕 & 𝑻𝒊𝒍𝒕】: The projector tripod stand is easily adjusted from 23 to 46 inches for height to meet personal needs. The top tray can be easily tilted within a range of 180° to provide a comfortable viewing angle. Maximum load capacity is 22 lb.",
+        "【𝑷𝒐𝒓𝒕𝒂𝒃𝒍𝒆 & 𝑭𝒐𝒍𝒅𝒂𝒃𝒍𝒆】: Detachable design makes the projector holder easier to store and carry out.After disassembled by section, they fit perfectly into the provided bag. Sponge pads and elastic belts enhance the stability of outdoor & indoor use."
+      ],
+      "raw": {
+        "asin": "B09T6KYSCX",
+        "summary": "Trípode de suelo con bandeja amplia para laptop o proyector, con altura regulable y bandeja inclinable. Sirve para trabajar de pie, presentar o montar un set de DJ. Se desarma y cabe en su bolsa, a un precio razonable.",
+        "idealFor": "Quien necesita una estación de pie o móvil para laptop o proyector en presentaciones, clases, eventos o estudio.",
+        "notFor": "No es para ti si buscas un soporte compacto de escritorio o si tu equipo pesa más de 22 lb (unos 10 kg).",
+        "pros": [
+          "Altura regulable de 23.5\" a 46.5\", útil para trabajar de pie o sentado",
+          "Bandeja grande de 15\" x 11\" con inclinación de hasta 180°",
+          "Se desmonta y entra en la bolsa incluida para transportarlo",
+          "Montaje sin herramientas, según el fabricante en 5-10 minutos",
+          "Valoración de 4.4 con casi 7,000 reseñas"
+        ],
+        "cons": [
+          "Carga máxima de solo 22 lb",
+          "Ocupa espacio en el suelo por sus patas de trípode",
+          "Hay que apretar cada seguro antes de usarlo para que sea estable",
+          "Es más un soporte de DJ y proyector que un accesorio de escritorio"
+        ],
+        "keySpecs": {
+          "Altura": "23.5\" a 46.5\"",
+          "Bandeja superior": "15\" x 11\", inclinable",
+          "Carga máxima": "22 lb",
+          "Material": "Metal, color negro",
+          "Base": "Patas de trípode, desmontable"
+        },
+        "scores": {
+          "ergonomia": 8,
+          "construccion": 7,
+          "portabilidad": 7,
+          "calidad_precio": 8
+        }
+      }
+    },
+    {
+      "asin": "B0C7BKZ883",
+      "title": "Adjustable Laptop Stand for Desk, Metal Laptop Riser Holder Classic Black",
+      "featureBullets": [
+        "【Adjustable & Ergonomic】：This laptop stand can be adjusted to a comfortable height and angle according to your actual needs, letting you fix posture and reduce your neck fatigue, back pain and eye strain. Very comfortable for working in home, office and outdoor.",
+        "【Sturdy & Protective】 ：Made of sturdy metal, it can support up to 17.6 lbs (8kg) weight on top; With 2 rubber mats on the hook and anti-skid silicone pads on top & bottom, it can secure your laptop in place and maximum protect your device from scratches and sliding. Moreover, smooth edges will never hurt your hands.",
+        "【Heat Dissipation】 ：The top of the laptop stand is designed with multiple ventilation holes. The open design offers greater ventilation and more airflow to cool your laptop during operation other than it just lays flat on the table.",
+        "【Portable & Foldable】：The foldable design allows you to easily slip it in your backpack. Ideal for people who travel for business a lot.",
+        "【Broad Compatibility】：Our desktop book stand is compatible with all laptops from 10-15.6 inches, such as MacBook Air/ Pro, Google Pixelbook, Dell XPS, HP, ASUS, Lenovo ThinkPad, Acer, Chromebook and Microsoft Surface, etc.Be your ideal companion in Home, Office & Outdoor."
+      ],
+      "raw": {
+        "asin": "B0C7BKZ883",
+        "summary": "Soporte plegable de metal para laptops de 10 a 15.6 pulgadas, con altura y ángulo ajustables. Eleva la pantalla, ventila el equipo y cabe en la mochila. Por unos 19 dólares y con muy buena valoración, es una opción sencilla para trabajar en casa o viajar.",
+        "idealFor": "Quien trabaja con una laptop en casa, oficina o de viaje y busca un soporte económico, plegable y ajustable.",
+        "notFor": "No es para ti si usas una laptop mayor de 15.6 pulgadas o necesitas una base muy rígida y pesada para uso fijo.",
+        "pros": [
+          "Altura y ángulo ajustables para mejorar la postura",
+          "Se pliega y cabe fácilmente en una mochila",
+          "Soporta hasta 8 kg según el fabricante",
+          "Almohadillas de silicón que evitan arañazos y deslizamientos",
+          "Superficie con orificios de ventilación para el calor"
+        ],
+        "cons": [
+          "Solo compatible con laptops de 10 a 15.6 pulgadas",
+          "Los datos de dimensiones del listado son confusos",
+          "Pesa 780 g, algo más que otros soportes plegables",
+          "Necesita teclado y mouse externos para una postura óptima"
+        ],
+        "keySpecs": {
+          "Compatibilidad": "Laptops de 10 a 15.6 pulgadas",
+          "Carga máxima": "8 kg (17.6 lb)",
+          "Peso": "780 g",
+          "Materiales": "Aluminio, ABS y silicón",
+          "Garantía": "1 año"
+        },
+        "scores": {
+          "ergonomia": 8,
+          "construccion": 7,
+          "portabilidad": 8,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B0BLRJ4R8F",
+      "title": "Amazon Basics Sturdy and Portable Ergonomic Laptop Stand for Desk, Height Adjustable Riser with Ventilated Cooling, Foldable, Fits all Laptops up to 15.6 Inch, Silver 10 x 8.7 x 6 in",
+      "featureBullets": [
+        "Ergonomic Height Adjustment:Achieve personalized comfort with up to 7 inches of height adjustment, helping improve posture during extended use. For optimal balance, adjust to a suitable viewing angle and ensure proper positioning during use.",
+        "Optimized Compatibility for Everyday Use:Designed to support laptops and tablets from 10 to 15.6 inches, including popular models like MacBook, MacBook Air, MacBook Pro, Surface Laptop, Dell XPS, Google Pixelbook, HP, ASUS, Acer, Chromebook, and more. Larger or heavier devices may affect overall balance and stability.",
+        "Sturdy and Durable Construction:Crafted from lightweight, rust-resistant aluminum with a loading capacity of 11 lbs (5 kg). Features non-slip silicone pads and protective hooks to securely hold your laptop. For best stability, use on a flat, solid surface and avoid excessive downward pressure during typing.",
+        "Enhanced Ventilation:The open hollow design promotes airflow and heat dissipation, helping keep your laptop cool during extended or intensive tasks and supporting consistent performance.",
+        "Portable and Space-Saving:Folds flat for easy storage and portability, fitting effortlessly into most laptop bags. Compact folded size (10 x 8.7 x 1.8 inches) and lightweight design (1.7 lbs / 0.77 kg) make it ideal for work, travel, and daily use."
+      ],
+      "raw": {
+        "asin": "B0BLRJ4R8F",
+        "summary": "Un soporte de aluminio plegable y ligero que eleva la laptop hasta 7 pulgadas para mejorar la postura. Es estable, ventila bien y cabe en la mochila. Tiene muy buena valoración y un precio contenido para lo que ofrece.",
+        "idealFor": "Quien trabaja a diario con una laptop de hasta 15.6 pulgadas y quiere un soporte económico que pueda llevar a la oficina o de viaje.",
+        "notFor": "No es para ti si usas una laptop muy grande o pesada (más de 5 kg), o si buscas una base fija con ajuste fino de ángulo.",
+        "pros": [
+          "Sube la pantalla hasta 7 pulgadas para sentarte con mejor postura",
+          "Aluminio ligero (0.77 kg) y soporta hasta 5 kg",
+          "Se pliega plano y entra en la mayoría de mochilas",
+          "Diseño abierto que deja circular el aire y ayuda a enfriar",
+          "Valoración de 4.6 con casi 4,000 reseñas y precio razonable"
+        ],
+        "cons": [
+          "No sirve para laptops de más de 15.6 pulgadas",
+          "Equipos pesados o escribir con fuerza pueden afectar la estabilidad",
+          "Requiere una superficie plana y firme",
+          "Necesitas teclado y mouse externos para aprovechar la altura"
+        ],
+        "keySpecs": {
+          "Compatibilidad": "Laptops y tablets de 10 a 15.6 pulgadas",
+          "Material": "Aluminio resistente al óxido, con almohadillas antideslizantes",
+          "Capacidad de carga": "5 kg (11 lb)",
+          "Peso": "0.77 kg (1.7 lb)",
+          "Tamaño plegado": "10 x 8.7 x 1.8 pulgadas"
+        },
+        "scores": {
+          "ergonomia": 7,
+          "construccion": 7,
+          "portabilidad": 9,
+          "calidad_precio": 8
+        }
+      }
+    }
+  ]
+}

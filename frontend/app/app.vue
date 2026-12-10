@@ -1,5 +1,5 @@
 <template>
-  <div class="min-h-screen bg-stone-50 text-stone-900">
+  <div class="min-h-screen bg-background text-foreground">
     <NuxtRouteAnnouncer />
     <NuxtLayout>
       <NuxtPage />

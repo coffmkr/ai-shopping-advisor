@@ -49,6 +49,10 @@ export default await Env.create(new URL('../', import.meta.url), {
   CANOPY_MCP_URL: Env.schema.string({ format: 'url', tld: false }),
   CANOPY_MAX_SEARCHES_PER_DAY: Env.schema.number(),
 
+  // Adaptadores del agente: "live" (Canopy y Claude reales) o "fixtures" (respuestas grabadas, sin red;
+  // lo usan las pruebas E2E)
+  AGENT_ADAPTERS: Env.schema.enum.optional(['live', 'fixtures'] as const),
+
   // Claude API (agente buscador)
   ANTHROPIC_API_KEY: Env.schema.secret.optional(),
   AGENT_MODEL: Env.schema.string(),

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { Check, X } from '@lucide/vue'
 import type { ProductSheet } from '~/types/catalog'
 
 const props = defineProps<{ product: ProductSheet }>()
@@ -15,96 +16,93 @@ const reviewedOn = computed(() =>
 </script>
 
 <template>
-  <article class="grid gap-8 md:grid-cols-[2fr_3fr]">
-    <div class="rounded-lg border border-stone-200 bg-white p-6">
-      <img
-        v-if="product.imageUrl"
-        :src="product.imageUrl"
-        :alt="product.title"
-        class="mx-auto max-h-80 w-full object-contain"
-      />
+  <article class="grid gap-10 md:grid-cols-[2fr_3fr]">
+    <div class="md:sticky md:top-24 md:self-start">
+      <div class="rounded-2xl border border-border bg-photo p-8">
+        <img
+          v-if="product.imageUrl"
+          :src="product.imageUrl"
+          :alt="product.title"
+          class="mx-auto max-h-80 w-full object-contain"
+        />
+      </div>
     </div>
 
-    <div class="space-y-6">
-      <header class="space-y-3">
-        <p class="text-sm text-stone-500">
-          <NuxtLink :to="`/categoria/${product.category.slug}`" class="hover:underline">{{
+    <div class="space-y-8">
+      <header class="space-y-4">
+        <p class="text-sm text-muted-foreground">
+          <NuxtLink :to="`/categoria/${product.category.slug}`" class="hover:text-foreground">{{
             product.category.name
           }}</NuxtLink>
           <span v-if="product.brand"> · {{ product.brand }}</span>
         </p>
-        <h1 class="text-2xl font-semibold tracking-tight">{{ product.title }}</h1>
-        <div class="flex flex-wrap items-center gap-2">
+        <h1 class="text-3xl leading-tight font-semibold tracking-tight sm:text-4xl">{{ product.title }}</h1>
+        <div class="flex flex-wrap items-center gap-1.5">
           <PriceTierTag :tier="product.priceTier" />
           <BadgeList :badges="product.badges" />
         </div>
-        <a
-          :href="product.goUrl"
-          data-testid="buy-button"
-          rel="sponsored nofollow noopener"
-          target="_blank"
-          class="inline-block rounded bg-stone-900 px-5 py-3 font-medium text-white hover:bg-stone-700"
-          >Ver en Amazon</a
-        >
+        <Button as-child size="lg" class="h-11 px-6 text-base">
+          <a :href="product.goUrl" data-testid="buy-button" rel="sponsored nofollow noopener" target="_blank"
+            >Ver en Amazon</a
+          >
+        </Button>
       </header>
 
       <section>
-        <h2 class="mb-1 text-sm font-semibold uppercase tracking-wide text-stone-500">
-          Por qué lo recomendamos
-        </h2>
-        <p>{{ product.summary }}</p>
+        <h2 class="mb-2 text-xl font-semibold">Por qué lo recomendamos</h2>
+        <p class="text-lg leading-relaxed">{{ product.summary }}</p>
       </section>
 
       <section class="grid gap-4 sm:grid-cols-2">
-        <div class="rounded-lg bg-emerald-50 p-4">
-          <h2 class="mb-1 text-sm font-semibold text-emerald-900">Ideal para</h2>
+        <div class="rounded-xl border border-success/30 bg-success/10 p-4">
+          <h2 class="mb-1 font-sans text-sm font-semibold text-success">Ideal para</h2>
           <p class="text-sm">{{ product.idealFor }}</p>
         </div>
-        <div class="rounded-lg bg-rose-50 p-4">
-          <h2 class="mb-1 text-sm font-semibold text-rose-900">No es para ti si</h2>
+        <div class="rounded-xl border border-destructive/30 bg-destructive/10 p-4">
+          <h2 class="mb-1 font-sans text-sm font-semibold text-destructive">No es para ti si</h2>
           <p class="text-sm">{{ product.notFor }}</p>
         </div>
       </section>
 
-      <section class="grid gap-4 sm:grid-cols-2">
+      <Separator />
+
+      <section class="grid gap-6 sm:grid-cols-2">
         <div>
-          <h2 class="mb-2 text-sm font-semibold uppercase tracking-wide text-stone-500">Pros</h2>
-          <ul class="space-y-1 text-sm">
+          <h2 class="mb-3 text-xl font-semibold">Pros</h2>
+          <ul class="space-y-2 text-sm">
             <li v-for="pro in product.pros" :key="pro" class="flex gap-2">
-              <span class="text-emerald-700" aria-hidden="true">✔</span>{{ pro }}
+              <Check class="mt-0.5 size-4 shrink-0 text-success" aria-label="Pro" />{{ pro }}
             </li>
           </ul>
         </div>
         <div>
-          <h2 class="mb-2 text-sm font-semibold uppercase tracking-wide text-stone-500">Contras</h2>
-          <ul class="space-y-1 text-sm">
+          <h2 class="mb-3 text-xl font-semibold">Contras</h2>
+          <ul class="space-y-2 text-sm">
             <li v-for="con in product.cons" :key="con" class="flex gap-2">
-              <span class="text-rose-700" aria-hidden="true">✘</span>{{ con }}
+              <X class="mt-0.5 size-4 shrink-0 text-destructive" aria-label="Contra" />{{ con }}
             </li>
           </ul>
         </div>
       </section>
 
+      <Separator />
+
       <section>
-        <h2 class="mb-2 text-sm font-semibold uppercase tracking-wide text-stone-500">
-          Nota del asesor
-        </h2>
+        <h2 class="mb-3 text-xl font-semibold">Nota del asesor</h2>
         <ScoreList :criteria="product.criteria" :scores="product.scores" />
       </section>
 
       <section>
-        <h2 class="mb-2 text-sm font-semibold uppercase tracking-wide text-stone-500">
-          Especificaciones clave
-        </h2>
-        <dl class="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm">
+        <h2 class="mb-3 text-xl font-semibold">Especificaciones clave</h2>
+        <dl class="grid grid-cols-[auto_1fr] gap-x-6 gap-y-2 rounded-xl border border-border bg-card p-4 text-sm">
           <template v-for="(value, name) in product.keySpecs" :key="name">
-            <dt class="text-stone-500">{{ name }}</dt>
+            <dt class="text-muted-foreground">{{ name }}</dt>
             <dd>{{ value }}</dd>
           </template>
         </dl>
       </section>
 
-      <p v-if="reviewedOn" class="text-xs text-stone-500">Revisado por el equipo el {{ reviewedOn }}</p>
+      <p v-if="reviewedOn" class="text-xs text-muted-foreground">Revisado por el equipo el {{ reviewedOn }}</p>
     </div>
   </article>
 </template>

@@ -1,6 +1,9 @@
 # Detalle técnico de los tickets (insumo para OpenSpec)
 
-Detalle técnico redactado durante el diseño (primera entrega y su revisión). El backlog vigente está en el
+> **Documento histórico:** es el diseño inicial, previo a OpenSpec, y no se mantiene. Las reglas vigentes están
+> en `openspec/specs/` y el detalle de cada ticket en su change de `openspec/changes/archive/`.
+
+Detalle técnico redactado durante el diseño y su revisión. El backlog vigente está en el
 README, sección 6. Este documento no es el backlog: es material de entrada para el `/opsx:propose` de cada
 ticket que va por OpenSpec, de donde salen su `design.md` y su `tasks.md`.
 
@@ -71,7 +74,8 @@ ticket que va por OpenSpec, de donde salen su `design.md` y su `tasks.md`.
   - Funcionales: 202 con sesión; 401 sin sesión; 404 con categoría inexistente; proveedor simulado con error →
     `failed` y 0 candidatos; 409 con otra búsqueda activa en la misma categoría; 202 en otra categoría; 429 al
     superar el límite diario.
-  - Eval: 10 búsquedas grabadas cumplen los criterios de HU1 (ficha completa, notas en rango, sin patrocinados).
+  - Eval (ticket T8, README 2.6): 40 borradores reales (4 búsquedas × 10 fichas) cumplen las reglas duras al
+    100 % (formato, ASIN, criterios de la rúbrica, notas de 0 a 10) y la calidad al 90 % o más.
 - **Criterios de aceptación:** todos los criterios de HU1 cubiertos por tests; ningún test llama a Canopy ni a
   Claude reales; la API key nunca aparece en logs.
 

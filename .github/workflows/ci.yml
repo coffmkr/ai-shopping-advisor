@@ -1,0 +1,79 @@
+# CI: en cada pull request y en cada push a main se comprueban lint, tipos, tests y secretos.
+# Ningún job usa claves reales: Canopy y Claude se simulan con las respuestas grabadas del repositorio.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  backend:
+    name: Backend (lint, tipos y tests)
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: advisor
+          POSTGRES_PASSWORD: advisor
+          POSTGRES_DB: advisor_dev
+        ports: ['55432:5432']
+        options: >-
+          --health-cmd "pg_isready -U advisor -d advisor_dev"
+          --health-interval 2s --health-timeout 3s --health-retries 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - name: Base de pruebas
+        run: psql "postgres://advisor:advisor@localhost:55432/advisor_dev" -c 'CREATE DATABASE advisor_test'
+      - name: Archivos de entorno desde los .env.example (sin claves reales)
+        run: make env
+      - run: npm ci
+        working-directory: backend
+      - run: npm run lint
+        working-directory: backend
+      - run: npm run typecheck
+        working-directory: backend
+      - name: Tests unitarios y funcionales (contra PostgreSQL real)
+        run: node ace test
+        working-directory: backend
+
+  frontend:
+    name: Frontend (tipos y tests de componentes)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+        working-directory: frontend
+      - run: npm run typecheck
+        working-directory: frontend
+      - run: npm test
+        working-directory: frontend
+
+  secrets:
+    name: Escaneo de secretos (gitleaks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

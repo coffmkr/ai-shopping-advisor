@@ -30,7 +30,10 @@ genera comisión.
 
 ### **0.4. URL del proyecto:**
 
-Pendiente: se publicará con la entrega final (ver 2.4). Mientras tanto, se ejecuta en local (ver 1.4).
+Sin despliegue público por ahora: el proyecto se ejecuta en local (ver 1.4, con el usuario de prueba y los pasos
+para verificarlo). El despliegue previsto está descrito en 2.4.
+
+- **Demo en video:** _enlace pendiente_.
 
 ### 0.5. URL o archivo comprimido del repositorio
 
@@ -117,7 +120,7 @@ El agente redacta un borrador de cada bloque y el administrador lo revisa:
 
 ### **1.3. Diseño y experiencia de usuario:**
 
-Pantallas previstas (los mockups y el video se agregarán con la implementación):
+Pantallas:
 
 **Sitio público (cliente):**
 1. **Inicio:** las categorías de la tienda (soportes para laptop, soportes para celular, teclados mecánicos,
@@ -142,8 +145,16 @@ Pantallas previstas (los mockups y el video se agregarán con la implementación
 **Ampliación:** el **asistente (chat)**, un botón flotante en todas las páginas que responde con hasta 3 tarjetas
 de productos del catálogo, y la pantalla de **rúbricas por categoría** del panel.
 
+**Dirección visual (T7):** la tienda se presenta como una guía de compras curada, no como un marketplace. El tema
+es cálido y editorial: fondo crema, acento terracota, titulares en serif (Fraunces) y texto en Inter, con las
+fuentes servidas por la propia tienda (sin llamadas a Google Fonts). Hay **modo claro y oscuro**: sigue la
+preferencia del sistema, se cambia con el botón de sol/luna de la cabecera (tienda y panel) y la elección se
+recuerda en el navegador, sin parpadeo al cargar. Las fotos de producto se muestran siempre sobre blanco, porque
+las imágenes de Amazon traen ese fondo. Lo que se indica con color (mejor por criterio, pros y contras, estados de
+una búsqueda) lleva también texto o icono, y el contraste del texto es de al menos 4,5:1 en ambos temas.
+
 Las imágenes de producto se obtienen del proveedor de datos (Canopy) y se muestran en tarjetas, detalle y
-comparador. El MVP es una demo académica, no un lanzamiento comercial; el prototipo de viabilidad ya mostró el flujo
+comparador. El MVP es una demo no comercial, no un lanzamiento; el prototipo de viabilidad ya mostró el flujo
 agente → tarjetas con imágenes y datos reales (`docs/viabilidad/02-amazon-canopy.md`).
 
 ### **1.4. Instrucciones de instalación:**
@@ -160,7 +171,33 @@ Requisitos: Docker y Node 24. Todos los atajos están en el `Makefile` de la ra�
    `http://localhost:3000`. Abre `http://localhost:3000`: el navegador solo habla con Nuxt, que reenvía `/api/*`
    y `/go/*` al backend (ver 2.2).
 4. `make test`: tests unitarios y funcionales del backend (contra la base de pruebas) y de componentes del
-   frontend. `make fresh` recrea la base de desarrollo con la semilla.
+   frontend, además de la eval del agente (ver 2.6). `make test-e2e` ejecuta las pruebas de punta a punta con
+   Playwright en una base aparte. `make fresh` recrea la base de desarrollo con la semilla.
+
+**Usuario de prueba.** La semilla crea un administrador solo para el entorno local, con los valores de
+`ADMIN_EMAIL` y `ADMIN_PASSWORD` de `.env.example`:
+
+| Campo | Valor |
+| --- | --- |
+| Email | `admin@ai-shopping-advisor.test` |
+| Contraseña | `demo-local-2026` |
+
+No es una cuenta real: solo existe en la base local que crea la semilla. Cámbiala en tu archivo de entorno si
+expones el entorno.
+
+**Cómo verificar que funciona** (con `make start` en marcha):
+
+1. **Tienda** (no necesita claves): en `http://localhost:3000`, entra en una categoría, marca dos o tres productos
+   con "Comparar" y abre el comparador. La tabla marca el mejor de cada criterio con "Mejor". Abre una ficha y
+   pulsa "Ver en Amazon": la salida pasa por `/go/{id}` y termina en `amazon.com/dp/{ASIN}?tag=…`.
+2. **Panel** (no necesita claves): en `http://localhost:3000/admin`, entra con el usuario de prueba. Entre los
+   candidatos están los pendientes de la semilla: abre uno, corrige la ficha y pulsa "Aprobar y publicar". El
+   producto aparece en la tienda.
+3. **Agente:** en "Búsquedas", lanza una búsqueda en una categoría y espera a que pase a "Completada". Los
+   candidatos nuevos aparecen en la cola de revisión. Con `CANOPY_API_KEY` (y `ANTHROPIC_API_KEY`) usa los
+   servicios reales. Sin claves, pon `AGENT_ADAPTERS=fixtures` en el archivo de entorno de la raíz y reinicia: el
+   agente usa las respuestas grabadas, sin red.
+4. **Pruebas:** `make test` y `make test-e2e` en verde.
 
 ### **1.5. Validación de viabilidad (previa a esta documentación)**
 
@@ -260,7 +297,7 @@ Aceptables para el volumen del MVP.
 
 | Componente | Tecnología | Responsabilidad |
 |---|---|---|
-| Sitio público | Nuxt (Vue) con SSR + Tailwind CSS, componentes propios | Inicio, categorías, ficha de recomendación, comparador y aviso de afiliado |
+| Sitio público | Nuxt (Vue) con SSR + Tailwind CSS v4, sistema de diseño shadcn-vue (Reka UI) con tema propio, `@nuxtjs/color-mode` (claro/oscuro) y `@nuxt/fonts` (fuentes autoalojadas) | Inicio, categorías, ficha de recomendación, comparador y aviso de afiliado |
 | Panel de administración | Mismo proyecto Nuxt, rutas protegidas por middleware | Login, lanzar búsquedas y ver su estado, cola de revisión con editor de la ficha |
 | Proxy de Nuxt | `routeRules` de Nitro (`/api/**` y `/go/**` → `http://localhost:3333`) | Que el navegador hable con un solo origen; reenvía la cookie de sesión al backend |
 | API REST | AdonisJS 7: controladores, validación con VineJS, auth por sesión, Shield, OpenAPI con `@foadonis/openapi` | Entrada HTTP, sesiones del administrador, orquestación de servicios |
@@ -274,7 +311,7 @@ Aceptables para el volumen del MVP.
 | *Ampliación:* servicio chat | pgvector + `EmbeddingProvider` (`nomic-embed-text` vía Ollama) + `LlmClient` (`claude-haiku-5-5`) | Ver 3.3 |
 
 **Stack tecnológico:** TypeScript · AdonisJS 7 (Lucid, VineJS, Auth, Shield) · PostgreSQL 16 · pg-boss ·
-Nuxt (Vue) + Tailwind CSS · Claude API (Anthropic SDK) · Canopy MCP · Japa · Vitest + `@nuxt/test-utils` ·
+Nuxt (Vue) + Tailwind CSS + shadcn-vue (Reka UI) · Claude API (Anthropic SDK) · Canopy MCP · Japa · Vitest + `@nuxt/test-utils` ·
 Playwright · Docker Compose · Makefile · GitHub Actions · OpenSpec · Claude Code. Ampliación: pgvector + Ollama
 (`nomic-embed-text`).
 
@@ -307,10 +344,15 @@ ai-shopping-advisor/
 │       ├── unit/                 # Reglas puras: link, filtros, rango de precio, validaciones
 │       ├── functional/           # API por HTTP contra la base de pruebas
 │       └── fixtures/             # Respuestas grabadas de Canopy y Claude
-├── frontend/                     # Nuxt
-│   ├── pages/                    # index, categoria/[slug], producto/[slug], comparar, admin/…
-│   ├── components/               # ProductCard, RecommendationSheet, CompareTable, SheetEditor…
-│   ├── composables/              # Acceso a la API
+├── frontend/                     # Nuxt (srcDir app/)
+│   ├── components.json           # Configuración de shadcn-vue
+│   ├── app/
+│   │   ├── assets/css/main.css   # Tema: tokens claro/oscuro (variables CSS) y tipografía
+│   │   ├── pages/                # index, categoria/[slug], producto/[slug], comparar, admin/…
+│   │   ├── components/           # ProductCard, RecommendationSheet, CompareTable, SheetEditor, ThemeToggle…
+│   │   │   └── ui/               # Componentes de shadcn-vue copiados al repo (Button, Card, Badge, Table…)
+│   │   ├── composables/          # Selección del comparador
+│   │   └── lib/utils.ts          # Utilidad `cn` para combinar clases
 │   └── tests/                    # Tests de componentes (Vitest + @nuxt/test-utils)
 └── e2e/                          # Playwright: flujo de curaduría y de compra
 ```
@@ -320,14 +362,14 @@ solo depende de `ports/`; `adapters/` implementa los puertos contra servicios re
 
 ### **2.4. Infraestructura y despliegue**
 
-**CI desde el inicio; despliegue previsto para la entrega final.** El desarrollo y las pruebas corren en local y
-en CI; el despliegue se aborda al cerrar el núcleo del MVP.
+**CI desde el inicio; despliegue pendiente.** El desarrollo y las pruebas corren en local y en CI; el despliegue
+se aborda al cerrar el núcleo del MVP.
 
 ```mermaid
 flowchart LR
   DEV[Desarrollo local<br/>Claude Code + OpenSpec] -->|pull request o push a main| GH[GitHub]
   GH --> CI[GitHub Actions<br/>workflow de CI]
-  CI --> L[lint + typecheck<br/>backend y frontend]
+  CI --> L[lint del backend<br/>typecheck de backend y frontend]
   CI --> T[tests Japa unitarios y funcionales<br/>Postgres + pgvector como servicio]
   CI --> FT[tests de componentes Nuxt]
   CI --> S[escaneo de secretos<br/>gitleaks]
@@ -336,17 +378,18 @@ flowchart LR
 
 - **Local:** Docker Compose con PostgreSQL 16 + pgvector (base de desarrollo y base de pruebas separadas);
   `make start` levanta AdonisJS, el worker de pg-boss y Nuxt; `make test` y `make test-e2e` corren todas las pruebas.
-- **CI:** un solo workflow de GitHub Actions que se ejecuta en cada pull request y en cada push a `main`: lint,
-  typecheck, tests unitarios y funcionales del backend, tests de componentes del frontend y escaneo de secretos.
-  Cada pull request muestra si el CI pasó o falló.
+- **CI:** un solo workflow de GitHub Actions que se ejecuta en cada pull request y en cada push a `main`: lint
+  del backend, typecheck de backend y frontend, tests unitarios y funcionales del backend, tests de componentes
+  del frontend y escaneo de secretos. Cada pull request muestra si el CI pasó o falló. El frontend aún no tiene
+  lint (deuda técnica n.º 3, en `docs/deuda-tecnica.md`).
 - **E2E:** se ejecuta en local con `make test-e2e` y, en GitHub, de forma manual (botón "Run workflow"), para no
   levantar toda la aplicación en cada cambio.
-- **Despliegue (entrega final):** cuatro procesos (Nuxt, API AdonisJS, worker de pg-boss y PostgreSQL), con la
+- **Despliegue (previsto):** cuatro procesos (Nuxt, API AdonisJS, worker de pg-boss y PostgreSQL), con la
   misma imagen de Docker para la API y el worker. Opción prevista: un VPS con Docker Compose o una plataforma
   gestionada (Railway o similar) con PostgreSQL gestionado. El navegador sigue hablando con un solo origen: Nuxt
   reenvía `/api` y `/go` a la dirección interna de la API, que no se expone a internet. Los secretos van en el
   gestor de variables de la plataforma, nunca en el repositorio. Como la demo muestra imágenes obtenidas vía
-  Canopy, el entorno desplegado se identifica como demo académica y no se promociona (ver 2.5).
+  Canopy, el entorno desplegado se identifica como demo no comercial y no se promociona (ver 2.5).
 
 ### **2.5. Seguridad**
 
@@ -371,7 +414,7 @@ flowchart LR
   En la ampliación, los mensajes del chat se guardan sin datos del visitante.
 - **Contenido de reseñas:** los pros y contras se redactan con palabras propias; no se copia texto de reseñas.
 - **Programa de afiliados:** aviso de afiliado en toda página con links; sin links de Amazon en contenido
-  dirigido a menores de 13 años. El MVP muestra imágenes obtenidas vía Canopy porque es una demo académica;
+  dirigido a menores de 13 años. El MVP muestra imágenes obtenidas vía Canopy porque es una demo no comercial;
   antes de un lanzamiento en producción, imágenes y precios deben venir de la API oficial de Amazon.
 
 ### **2.6. Tests**
@@ -390,10 +433,27 @@ de las historias de usuario se convierte en al menos un test):
   por criterio) y editor de la ficha en el panel.
 - **E2E (Playwright):** curaduría (búsqueda → revisión → aprobación) y compra (categoría → comparador → ficha →
   clic registrado), con Canopy y Claude simulados por respuestas grabadas.
-- **Evals de IA:** criterios flexibles en lugar de texto exacto. Agente: 10 búsquedas grabadas (sin patrocinados,
-  precio respetado, ficha completa, notas dentro de la rúbrica, ningún ASIN inventado). En la ampliación, chat:
-  15 preguntas (solo productos aprobados, 1 a 3 resultados, pregunta fuera del tema → sin productos y registrada
-  como demanda).
+- **Evals de IA (T8):** criterios flexibles en lugar de texto exacto. Miden la respuesta **cruda** del modelo,
+  antes del filtro de VineJS que la protege en producción, para saber cuánto se equivoca y no solo si el filtro
+  funciona.
+  - **Casos:** las 4 búsquedas grabadas de la semilla (una por categoría) con 10 fichas cada una: 40 borradores
+    redactados por `claude-sonnet-5-5` y guardados en `backend/database/fixtures/claude/drafts-{categoría}.json`.
+  - **Reglas duras (umbral 100 %):** la respuesta tiene el formato de la ficha, el ASIN es el del producto
+    recibido y las notas son exactamente los criterios de la rúbrica, de 0 a 10.
+  - **Calidad (umbral 90 %):** palabras propias (ninguna secuencia de 6 palabras copiada del título o de las
+    viñetas), texto en español, contras reales (no "ninguno") y notas que distinguen (no todas iguales). Las
+    palabras propias solo detectan copias literales del texto en inglés (deuda técnica n.º 2, en
+    `docs/deuda-tecnica.md`).
+  - **Cómo se ejecuta:** `node ace agent:record-drafts` graba los borradores con la API real (necesita
+    `ANTHROPIC_API_KEY`; `--category=<slug>` graba una sola categoría y `--force` repite una existente).
+    `node ace test --suites=evals` los puntúa sin red y también corre dentro de `make test`. El evaluador tiene
+    sus propios tests unitarios con respuestas buenas y malas.
+  - **Al cambiar el prompt, el esquema de salida o el modelo, hay que volver a grabar:** los tests usan
+    respuestas grabadas y no detectan si la API real rechaza la petición.
+  - "Sin patrocinados" y "precio respetado" son reglas deterministas del filtro previo al LLM, así que las
+    cubren tests unitarios, no la eval.
+  - **Ampliación, chat:** 15 preguntas (solo productos aprobados, 1 a 3 resultados, pregunta fuera del tema →
+    sin productos y registrada como demanda).
 - **Ya implementado en la fase de viabilidad:** pruebas del módulo de autenticación del proveedor descartado
   (renovación de token, concurrencia, errores).
 
@@ -1090,6 +1150,8 @@ sección 1.2. Cada ticket dice **qué** se construye y cómo se acepta. El **có
 descompone al trabajarlo: en los tickets que van por OpenSpec, en su change (`proposal.md`, `spec.md`,
 `design.md` y `tasks.md`); en los de delegación directa, en el plan que se revisa antes de ejecutar. El detalle
 técnico elaborado durante el diseño está en `docs/detalle-tecnico-tickets.md` como insumo para esos changes.
+La deuda técnica conocida está en `docs/deuda-tecnica.md`: una lista viva de la que salen tickets cuando se
+decide trabajar un punto.
 
 **Criterio de camino** (también en `CLAUDE.md`): OpenSpec si el cambio perdura, toca varias capas o necesita
 trazabilidad del porqué; delegación directa si es acotado, un bug fix obvio o un prototipo desechable.
@@ -1117,7 +1179,9 @@ F1 Agente buscador
 
 Base (habilita a todas las historias)
  ├─ T0 Preparar el proyecto
- └─ T6 Pruebas de punta a punta e integración continua
+ ├─ T7 Diseño de la interfaz y modo oscuro
+ ├─ T6 Pruebas de punta a punta e integración continua
+ └─ T8 Evals del agente buscador
 ```
 
 ### 6.2. Backlog priorizado
@@ -1126,15 +1190,20 @@ El número del ticket es el orden de trabajo. Se prioriza por lo que desbloquea:
 de punta a punta con los productos de la semilla, y el agente (T5), que es lo más complejo y lo único que crea
 candidatos nuevos, va al final para no bloquear al resto.
 
-| # | Ticket | Historia | Depende de | Camino | Estimación | Entrega |
+| # | Ticket | Historia | Depende de | Camino | Estimación | Iteración |
 |---|---|---|---|---|---|---|
-| T0 | Preparar el proyecto | — | — | Delegación directa | 2 puntos | 2 |
-| T1 | Catálogo: inicio, categorías, ficha y clic hacia Amazon | HU5 | T0 | OpenSpec | 5 puntos | 2 |
-| T2 | Comparador de productos | HU3 | T1 | OpenSpec | 5 puntos | 2 |
-| T3 | Acceso del administrador al panel | HU4 | T0 | OpenSpec | 3 puntos | 2 |
-| T4 | Revisión y publicación de candidatos | HU2 | T1, T3 | OpenSpec | 5 puntos | 2 |
-| T5 | Búsqueda de productos con el agente | HU1 | T3, T4 | OpenSpec | 8 puntos | 2 |
-| T6 | Pruebas de punta a punta e integración continua | Todas | T1–T5 | Delegación directa | 3 puntos | Final |
+| T0 | Preparar el proyecto | — | — | Delegación directa | 2 puntos | 1 |
+| T1 | Catálogo: inicio, categorías, ficha y clic hacia Amazon | HU5 | T0 | OpenSpec | 5 puntos | 1 |
+| T2 | Comparador de productos | HU3 | T1 | OpenSpec | 5 puntos | 1 |
+| T3 | Acceso del administrador al panel | HU4 | T0 | OpenSpec | 3 puntos | 1 |
+| T4 | Revisión y publicación de candidatos | HU2 | T1, T3 | OpenSpec | 5 puntos | 1 |
+| T5 | Búsqueda de productos con el agente | HU1 | T3, T4 | OpenSpec | 8 puntos | 1 |
+| T6 | Pruebas de punta a punta e integración continua | Todas | T1–T5, T7 | Delegación directa | 3 puntos | 2 |
+| T7 | Diseño de la interfaz y modo oscuro | Todas (presentación) | T1–T5 | OpenSpec | 5 puntos | 2 |
+| T8 | Evals del agente buscador | HU1 | T5 | Delegación directa | 3 puntos | 2 |
+
+T7 se añadió al cerrar la iteración 1 y se hace antes que T6, para que las pruebas de punta a punta recorran
+la interfaz definitiva. T8 separa en un ticket propio las evals del agente que T5 dejó para la iteración 2.
 
 ### 6.3. Detalle de los tickets
 
@@ -1210,9 +1279,22 @@ candidatos nuevos, va al final para no bloquear al resto.
   - Ningún test llama a Canopy ni a Claude reales: se usan respuestas grabadas.
   - Se respeta el límite diario de búsquedas.
 
-**T6 — Pruebas de punta a punta e integración continua** *(entrega final)*
+**T7 — Diseño de la interfaz y modo oscuro** *(iteración 2)*
 
-- **Historia:** todas · **Depende de:** T1–T5 · **Camino:** delegación directa
+- **Historia:** todas (solo presentación) · **Depende de:** T1–T5 · **Camino:** OpenSpec (`t7-diseno-ui`)
+- **Qué se logra:** la tienda y el panel comparten un sistema de diseño (shadcn-vue sobre Tailwind) con una
+  identidad cálida y editorial, y el visitante puede usar un tema claro u oscuro. Ninguna funcionalidad cambia.
+- **Criterios de aceptación:**
+  - El tema sigue la preferencia del sistema, se puede alternar desde la cabecera y la elección se recuerda.
+  - La página se pinta con el tema correcto desde el primer momento, sin parpadeo.
+  - Las fuentes se sirven desde la propia tienda: el navegador no llama a servicios de fuentes externos.
+  - Contraste mínimo de 4,5:1 en ambos temas. Lo que se indica con color lleva también texto o icono.
+  - Los botones "Ver en Amazon" siguen siendo enlaces patrocinados hacia `/go/{id}`.
+  - Se puede usar desde 360 px de ancho, y los tests de componentes existentes pasan sin cambios.
+
+**T6 — Pruebas de punta a punta e integración continua** *(iteración 2)*
+
+- **Historia:** todas · **Depende de:** T1–T5, T7 · **Camino:** delegación directa
 - **Qué se logra:** los dos flujos del producto quedan verificados de punta a punta y cada cambio en el
   repositorio se comprueba automáticamente.
 - **Criterios de aceptación:**
@@ -1220,14 +1302,27 @@ candidatos nuevos, va al final para no bloquear al resto.
   - Una prueba recorre la compra: categoría, comparador, ficha y clic registrado hacia Amazon.
   - Cada pull request ejecuta lint, typecheck, tests y escaneo de secretos (ver 2.4).
 
+**T8 — Evals del agente buscador** *(iteración 2)*
+
+- **Historia:** HU1 · **Depende de:** T5 · **Camino:** delegación directa (no cambia el comportamiento del
+  producto: mide la calidad de lo que ya hace el agente)
+- **Qué se logra:** se sabe, con números, cuánto acierta el modelo al redactar las fichas, y cualquier cambio de
+  prompt o de modelo se puede comparar con la misma base.
+- **Criterios de aceptación:**
+  - 40 borradores reales grabados (4 búsquedas × 10 fichas) que se puntúan sin red (ver 2.6).
+  - Reglas duras al 100 % y calidad al 90 % o más; si no se alcanza, la suite falla.
+  - El evaluador rechaza respuestas malas conocidas (ASIN cambiado, nota fuera de rango, criterio ajeno, texto
+    copiado, texto en inglés, contras vacíos, notas iguales).
+  - La clave de la API nunca aparece en las grabaciones, los logs ni los mensajes de error.
+
 ---
 
 ## 7. Pull Requests
 
-Cada entrega se integra con **un pull request** que lista los tickets que incluye. Dentro del PR, los commits van
+Cada iteración se integra con **un pull request** que lista los tickets que incluye. Dentro del PR, los commits van
 agrupados por ticket (`spec(Tn)`, `feat(Tn)`), de modo que cada ticket se puede revisar por separado.
 
-**PR 1 — Segunda entrega: flujo principal funcionando (T0–T5)**
+**PR 1 — Iteración 1: flujo principal funcionando (T0–T5)**
 
 - **Rama:** `feature/entrega-2-jb` → `main`.
 - **Enlace:** https://github.com/coffmkr/ai-shopping-advisor/pull/1
@@ -1248,5 +1343,22 @@ agrupados por ticket (`spec(Tn)`, `feat(Tn)`), de modo que cada ticket se puede 
 - **Cómo probarlo:** `make setup` y `make start` (sección 1.4). En http://localhost:3000 se recorre la tienda
   (categoría, comparador, ficha y salida a Amazon con el tag de afiliado); en http://localhost:3000/admin, el panel
   (aprobar o rechazar candidatos y lanzar una búsqueda del agente).
-- **Pendiente para la entrega final (T6):** pruebas de punta a punta con Playwright, integración continua y
-  despliegue.
+- **Pendiente para la iteración 2:** pruebas de punta a punta con Playwright e integración continua (T6), diseño
+  de la interfaz (T7) y evals del agente (T8).
+
+**PR 2 — Iteración 2: diseño, pruebas de punta a punta y evals (T6–T8)**
+
+- **Rama:** `final-project-jb` → `main`.
+- **Enlace:** https://github.com/coffmkr/ai-shopping-advisor/pull/2
+- **Qué incluye:**
+
+| Ticket | Historia | Camino | Change de OpenSpec archivado |
+| --- | --- | --- | --- |
+| T7 Diseño de la interfaz y modo oscuro | todas | OpenSpec | `2026-12-09-t7-diseno-ui` |
+| T6 Pruebas de punta a punta e integración continua | todas | Delegación directa | — |
+| T8 Evals del agente buscador | HU1 | Delegación directa | — |
+
+- **Specs vivas resultantes:** se añade `interfaz` a `openspec/specs/`.
+- **Revisión de código:** las correcciones van en commits `fix(Tn)` del ticket de origen; lo que queda abierto
+  está en `docs/deuda-tecnica.md`.
+- **Cómo probarlo:** `make setup` y `make start` (sección 1.4); `make test` y `make test-e2e`.

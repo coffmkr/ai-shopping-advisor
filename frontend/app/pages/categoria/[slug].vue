@@ -18,18 +18,20 @@ useSeoMeta({
 </script>
 
 <template>
-  <div v-if="data" class="space-y-6">
-    <nav class="text-sm text-stone-500">
-      <NuxtLink to="/" class="hover:underline">Inicio</NuxtLink> / {{ data.category.name }}
+  <div v-if="data" class="space-y-8">
+    <nav class="text-sm text-muted-foreground" aria-label="Ruta de navegación">
+      <NuxtLink to="/" class="hover:text-foreground">Inicio</NuxtLink>
+      <span class="mx-1.5" aria-hidden="true">/</span>
+      <span class="text-foreground">{{ data.category.name }}</span>
     </nav>
     <header class="space-y-2">
-      <h1 class="text-3xl font-semibold tracking-tight">{{ data.category.name }}</h1>
-      <p class="text-stone-600">
+      <h1 class="text-4xl font-semibold tracking-tight">{{ data.category.name }}</h1>
+      <p class="text-muted-foreground">
         {{ data.products.length }} productos recomendados, ordenados por la nota del asesor.
       </p>
     </header>
 
-    <p v-if="!data.products.length" class="text-stone-600">
+    <p v-if="!data.products.length" class="rounded-xl border border-dashed border-border p-6 text-muted-foreground">
       Todavía no hay productos recomendados en esta categoría.
     </p>
 
@@ -51,7 +53,7 @@ useSeoMeta({
       <CompareBar />
     </ClientOnly>
   </div>
-  <p v-else-if="error" class="rounded bg-rose-50 p-4 text-rose-900">
-    No pudimos cargar la categoría. Inténtalo de nuevo en unos minutos.
-  </p>
+  <Alert v-else-if="error" variant="destructive">
+    <AlertDescription>No pudimos cargar la categoría. Inténtalo de nuevo en unos minutos.</AlertDescription>
+  </Alert>
 </template>

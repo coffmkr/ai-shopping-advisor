@@ -73,7 +73,7 @@ normal a `/go/{id}?src=...`, así funciona sin JavaScript.
   el formato; las fixtures guardadas protegen la semilla y los tests.
 - [Cuota gratuita de Canopy, 100 peticiones al mes] → La grabación se hace una vez (unas 16 peticiones) y el
   comando no vuelve a llamar si la fixture ya existe, salvo con `--force`.
-- [Imágenes de Amazon servidas desde su CDN] → Aceptado solo para la demo académica (README 2.5).
+- [Imágenes de Amazon servidas desde su CDN] → Aceptado solo para la demo no comercial (README 2.5).
 - [Fichas de ejemplo redactadas a mano] → Son datos de demostración; la calidad real de las fichas la da el agente
   en T5 y la revisión humana en T4.
 

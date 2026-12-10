@@ -1,0 +1,267 @@
+{
+  "data": {
+    "amazonProduct": {
+      "title": "SteelSeries USB Apex 5 Hybrid Mechanical Gaming Keyboard – Per-Key RGB Illumination – Aircraft Grade Aluminum Alloy Frame – OLED Smart Display (Hybrid Blue Switch)",
+      "subtitle": "Visit the SteelSeries Store",
+      "brand": "SteelSeries",
+      "url": "https://www.amazon.com/SteelSeries-Apex-Hybrid-Mechanical-Gaming-Keyboard/dp/B07ZGDD6B1?tag=superlink092-20",
+      "asin": "B07ZGDD6B1",
+      "isPrime": true,
+      "isNew": true,
+      "isInStock": true,
+      "price": {
+        "symbol": "$",
+        "value": 79,
+        "currency": "USD",
+        "display": "$79.00"
+      },
+      "recommendedRetailPrice": {
+        "symbol": "$",
+        "value": 99.99,
+        "currency": "USD",
+        "display": "$99.99"
+      },
+      "mainImageUrl": "https://m.media-amazon.com/images/I/81yd9W+0doL.jpg",
+      "imageUrls": [
+        "https://m.media-amazon.com/images/I/81QEX6i2K-L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71NmdYbd0mL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81iRS60o4RL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81Aj3sMKbjL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71VqAX0-3BL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/810LZw-ygcL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71+EYc3R9lL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/81JBXxO2NhL._AC_SL1500_.jpg"
+      ],
+      "rating": 4.6,
+      "ratingsTotal": 4256,
+      "ratingsBreakdown": {
+        "oneStarRatingsCount": 170,
+        "twoStarRatingsCount": 85,
+        "threeStarRatingsCount": 128,
+        "fourStarRatingsCount": 383,
+        "fiveStarRatingsCount": 3490
+      },
+      "featureBullets": [
+        "Hybrid blue mechanical gaming switches – The tactile click of a blue mechanical switch plus a smooth membrane – guaranteed for 20 million keypresses",
+        "OLED smart display – Customize with gifs, game info, discord messages, and more.",
+        "Aircraft-grade aluminum alloy frame – Manufactured for unbreakable durability and sturdiness",
+        "Dynamic per-key RGB illumination – Gorgeous color schemes and reactive effects for every key",
+        "Premium magnetic wrist rest – Provides full palm support and comfort",
+        "900 x 300 x 4 millimeter / 35.43 inches x 11.81 inches"
+      ],
+      "technicalSpecifications": [
+        {
+          "name": "Brand",
+          "value": "SteelSeries"
+        },
+        {
+          "name": "Compatible Devices",
+          "value": "Gaming Console"
+        },
+        {
+          "name": "Connectivity Technology",
+          "value": "USB"
+        },
+        {
+          "name": "Keyboard Description",
+          "value": "Gaming"
+        },
+        {
+          "name": "Recommended Uses For Product",
+          "value": "Gaming"
+        },
+        {
+          "name": "Special Feature",
+          "value": "Wrist Rest"
+        },
+        {
+          "name": "Color",
+          "value": "Black"
+        },
+        {
+          "name": "Keyboard backlighting color support",
+          "value": "RGB"
+        },
+        {
+          "name": "Style",
+          "value": "Hybrid Blue – Tactile & Clicky"
+        },
+        {
+          "name": "Product Dimensions",
+          "value": "35.43\"L x 11.81\"W x 0.16\"H"
+        },
+        {
+          "name": "Additional Features",
+          "value": "Wrist Rest"
+        },
+        {
+          "name": "Keyboard Backlighting Color Support",
+          "value": "RGB"
+        },
+        {
+          "name": "Switch Type",
+          "value": "Tactile"
+        },
+        {
+          "name": "Keyboard Layout",
+          "value": "AZERTY"
+        },
+        {
+          "name": "Hand Orientation",
+          "value": "Ambidextrous"
+        },
+        {
+          "name": "Button Quantity",
+          "value": "64"
+        },
+        {
+          "name": "Water Resistance Level",
+          "value": "Water Resistant"
+        },
+        {
+          "name": "Mechanical Keyboard Switch Model",
+          "value": "steelseries_omnipoint"
+        },
+        {
+          "name": "Minimum Required Operating System Version",
+          "value": "Windows 10"
+        },
+        {
+          "name": "Compatible Operating System Family",
+          "value": "MacOS, Windows"
+        },
+        {
+          "name": "Number of Keys",
+          "value": "104"
+        },
+        {
+          "name": "Number of Sections",
+          "value": "3"
+        },
+        {
+          "name": "Processor Count",
+          "value": "1"
+        },
+        {
+          "name": "Style Name",
+          "value": "Hybrid Blue – Tactile & Clicky"
+        },
+        {
+          "name": "Theme",
+          "value": "gaming"
+        },
+        {
+          "name": "Item Dimensions L x W x H",
+          "value": "35.43\"L x 11.81\"W x 0.16\"H"
+        },
+        {
+          "name": "Enclosure Material",
+          "value": "Aluminum"
+        },
+        {
+          "name": "Keyboard Plate Material",
+          "value": "Aluminum"
+        },
+        {
+          "name": "Antenna Location",
+          "value": "Gaming"
+        },
+        {
+          "name": "Included Components",
+          "value": "Item"
+        },
+        {
+          "name": "Model Number",
+          "value": "64539"
+        },
+        {
+          "name": "Model Name",
+          "value": "SteelSeries Apex 5 Hybrid Mechanical Gaming Keyboard – Per-Key RGB Illumina"
+        },
+        {
+          "name": "Series Number",
+          "value": "81368202"
+        },
+        {
+          "name": "Unit Count",
+          "value": "1 Count"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "SteelSeries"
+        },
+        {
+          "name": "Number of Packs",
+          "value": "1"
+        },
+        {
+          "name": "UPC",
+          "value": "813682028442"
+        },
+        {
+          "name": "Number of Items",
+          "value": "1"
+        },
+        {
+          "name": "Item Weight",
+          "value": "2 pounds"
+        },
+        {
+          "name": "Item Type Name",
+          "value": "SteelSeries Apex 5 Hybrid Mechanical Gaming Keyboard – Per-Key RGB Illumination – Aircraft Grade Aluminum Alloy Frame – OLED Smart Display (Hybrid Blue Switch)"
+        },
+        {
+          "name": "Mfr Part Number",
+          "value": "64532"
+        },
+        {
+          "name": "Warranty Description",
+          "value": "1 Year Warranty"
+        },
+        {
+          "name": "Best Sellers Rank",
+          "value": "#35 in Computer Keyboards"
+        },
+        {
+          "name": "ASIN",
+          "value": "B07ZGDD6B1"
+        },
+        {
+          "name": "Customer Reviews",
+          "value": "4.6    4.6 out of 5 stars         (4,256)           4.6 out of 5 stars"
+        },
+        {
+          "name": "GTIN",
+          "value": "813682028442"
+        }
+      ],
+      "categories": [
+        {
+          "id": "172282",
+          "name": "Electronics",
+          "url": "https://www.amazon.com/electronics-store/b/ref=dp_bc_1?ie=UTF8&node=172282"
+        },
+        {
+          "id": "541966",
+          "name": "Computers & Accessories",
+          "url": "https://www.amazon.com/computer-pc-hardware-accessories-add-ons/b/ref=dp_bc_2?ie=UTF8&node=541966"
+        },
+        {
+          "id": "172456",
+          "name": "Computer Accessories & Peripherals",
+          "url": "https://www.amazon.com/Computer-Accessories-Supplies/b/ref=dp_bc_3?ie=UTF8&node=172456"
+        },
+        {
+          "id": "11548956011",
+          "name": "Keyboards, Mice & Accessories",
+          "url": "https://www.amazon.com/Computer-Keyboards-Mice-Accessories/b/ref=dp_bc_4?ie=UTF8&node=11548956011"
+        },
+        {
+          "id": "12879431",
+          "name": "Keyboards",
+          "url": "https://www.amazon.com/Keyboards-Mice-Computer-Add-Ons-Computers/b/ref=dp_bc_5?ie=UTF8&node=12879431"
+        }
+      ]
+    }
+  }
+}

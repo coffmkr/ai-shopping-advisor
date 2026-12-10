@@ -80,100 +80,112 @@ function reject() {
 </script>
 
 <template>
-  <form class="space-y-5" @submit.prevent="submit">
-    <label class="block space-y-1">
-      <span class="text-sm font-semibold">Por qué lo recomendamos</span>
-      <textarea v-model="form.summary" name="summary" rows="3" class="w-full rounded border border-stone-300 p-2 text-sm" />
-      <span class="text-xs text-stone-500">{{ form.summary.trim().length }}/500 · mínimo 20</span>
-      <p v-if="errorFor('summary')" data-error-for="summary" class="text-sm text-rose-700">{{ errorFor('summary') }}</p>
-    </label>
-
-    <div class="grid gap-4 sm:grid-cols-2">
-      <label class="block space-y-1">
-        <span class="text-sm font-semibold">Ideal para</span>
-        <textarea v-model="form.idealFor" name="idealFor" rows="2" class="w-full rounded border border-stone-300 p-2 text-sm" />
-        <p v-if="errorFor('idealFor')" data-error-for="idealFor" class="text-sm text-rose-700">{{ errorFor('idealFor') }}</p>
-      </label>
-      <label class="block space-y-1">
-        <span class="text-sm font-semibold">No es para ti si…</span>
-        <textarea v-model="form.notFor" name="notFor" rows="2" class="w-full rounded border border-stone-300 p-2 text-sm" />
-        <p v-if="errorFor('notFor')" data-error-for="notFor" class="text-sm text-rose-700">{{ errorFor('notFor') }}</p>
-      </label>
+  <form class="space-y-6" @submit.prevent="submit">
+    <div class="space-y-1.5">
+      <Label for="sheet-summary">Por qué lo recomendamos</Label>
+      <Textarea id="sheet-summary" v-model="form.summary" name="summary" rows="3" />
+      <span class="text-xs text-muted-foreground">{{ form.summary.trim().length }}/500 · mínimo 20</span>
+      <p v-if="errorFor('summary')" data-error-for="summary" class="text-sm text-destructive">
+        {{ errorFor('summary') }}
+      </p>
     </div>
 
     <div class="grid gap-4 sm:grid-cols-2">
-      <label class="block space-y-1">
-        <span class="text-sm font-semibold">Pros <span class="font-normal text-stone-500">(uno por línea, 1 a 5)</span></span>
-        <textarea v-model="form.pros" name="pros" rows="4" class="w-full rounded border border-stone-300 p-2 text-sm" />
-        <p v-if="errorFor('pros')" data-error-for="pros" class="text-sm text-rose-700">{{ errorFor('pros') }}</p>
-      </label>
-      <label class="block space-y-1">
-        <span class="text-sm font-semibold">Contras <span class="font-normal text-stone-500">(uno por línea, 1 a 5)</span></span>
-        <textarea v-model="form.cons" name="cons" rows="4" class="w-full rounded border border-stone-300 p-2 text-sm" />
-        <p v-if="errorFor('cons')" data-error-for="cons" class="text-sm text-rose-700">{{ errorFor('cons') }}</p>
-      </label>
+      <div class="space-y-1.5">
+        <Label for="sheet-ideal-for">Ideal para</Label>
+        <Textarea id="sheet-ideal-for" v-model="form.idealFor" name="idealFor" rows="2" />
+        <p v-if="errorFor('idealFor')" data-error-for="idealFor" class="text-sm text-destructive">
+          {{ errorFor('idealFor') }}
+        </p>
+      </div>
+      <div class="space-y-1.5">
+        <Label for="sheet-not-for">No es para ti si…</Label>
+        <Textarea id="sheet-not-for" v-model="form.notFor" name="notFor" rows="2" />
+        <p v-if="errorFor('notFor')" data-error-for="notFor" class="text-sm text-destructive">
+          {{ errorFor('notFor') }}
+        </p>
+      </div>
     </div>
 
-    <fieldset class="space-y-2">
-      <legend class="text-sm font-semibold">Nota del asesor (0 a 10)</legend>
+    <div class="grid gap-4 sm:grid-cols-2">
+      <div class="space-y-1.5">
+        <Label for="sheet-pros">Pros <span class="font-normal text-muted-foreground">(uno por línea, 1 a 5)</span></Label>
+        <Textarea id="sheet-pros" v-model="form.pros" name="pros" rows="4" />
+        <p v-if="errorFor('pros')" data-error-for="pros" class="text-sm text-destructive">{{ errorFor('pros') }}</p>
+      </div>
+      <div class="space-y-1.5">
+        <Label for="sheet-cons"
+          >Contras <span class="font-normal text-muted-foreground">(uno por línea, 1 a 5)</span></Label
+        >
+        <Textarea id="sheet-cons" v-model="form.cons" name="cons" rows="4" />
+        <p v-if="errorFor('cons')" data-error-for="cons" class="text-sm text-destructive">{{ errorFor('cons') }}</p>
+      </div>
+    </div>
+
+    <fieldset class="space-y-3 rounded-xl border border-border p-4">
+      <legend class="px-1 text-sm font-medium">Nota del asesor (0 a 10)</legend>
       <div class="grid gap-3 sm:grid-cols-2">
-        <label v-for="criterion in rubric" :key="criterion.key" class="flex items-center gap-3 text-sm">
-          <span class="flex-1">{{ criterion.label }}</span>
-          <input
+        <div v-for="criterion in rubric" :key="criterion.key" class="flex flex-wrap items-center gap-3 text-sm">
+          <Label :for="`score-${criterion.key}`" class="flex-1 font-normal">{{ criterion.label }}</Label>
+          <Input
+            :id="`score-${criterion.key}`"
             v-model.number="form.scores[criterion.key]"
             :name="`score-${criterion.key}`"
             type="number"
             min="0"
             max="10"
             step="1"
-            class="w-20 rounded border border-stone-300 p-1 text-right"
+            class="w-20 text-right"
           />
           <span
             v-if="errorFor(`scores.${criterion.key}`)"
             :data-error-for="`score-${criterion.key}`"
-            class="text-xs text-rose-700"
+            class="w-full text-xs text-destructive"
             >{{ errorFor(`scores.${criterion.key}`) }}</span
           >
-        </label>
+        </div>
       </div>
     </fieldset>
 
-    <label class="block space-y-1">
-      <span class="text-sm font-semibold">Especificaciones clave <span class="font-normal text-stone-500">("clave: valor" por línea)</span></span>
-      <textarea v-model="form.keySpecs" name="keySpecs" rows="4" class="w-full rounded border border-stone-300 p-2 font-mono text-sm" />
-    </label>
+    <div class="space-y-1.5">
+      <Label for="sheet-specs"
+        >Especificaciones clave <span class="font-normal text-muted-foreground">("clave: valor" por línea)</span></Label
+      >
+      <Textarea id="sheet-specs" v-model="form.keySpecs" name="keySpecs" rows="4" class="font-mono" />
+    </div>
 
     <fieldset class="space-y-2">
-      <legend class="text-sm font-semibold">Etiquetas</legend>
-      <div class="flex flex-wrap gap-4">
-        <label v-for="(label, badge) in BADGE_LABELS" :key="badge" class="flex items-center gap-2 text-sm">
-          <input v-model="form.badges" :name="`badge-${badge}`" type="checkbox" :value="badge" class="accent-stone-900" />
+      <legend class="text-sm font-medium">Etiquetas</legend>
+      <div class="flex flex-wrap gap-2">
+        <label
+          v-for="(label, badge) in BADGE_LABELS"
+          :key="badge"
+          class="flex cursor-pointer items-center gap-2 rounded-lg border border-border px-3 py-1.5 text-sm has-checked:border-primary/50 has-checked:bg-accent has-checked:text-accent-foreground"
+        >
+          <input v-model="form.badges" :name="`badge-${badge}`" type="checkbox" :value="badge" />
           {{ label }}
         </label>
       </div>
     </fieldset>
 
-    <div class="flex flex-wrap items-end gap-3 border-t border-stone-200 pt-5">
-      <button
-        type="submit"
-        :disabled="busy"
-        class="rounded bg-emerald-700 px-5 py-2 font-medium text-white hover:bg-emerald-800 disabled:opacity-60"
-      >
+    <div class="flex flex-wrap items-end gap-3 border-t border-border pt-5">
+      <Button type="submit" :disabled="busy" class="h-10 bg-success px-5 text-success-foreground hover:bg-success/90">
         Aprobar y publicar
-      </button>
-      <label class="ml-auto block space-y-1 text-sm">
-        <span class="text-stone-600">Motivo del rechazo (opcional)</span>
-        <input v-model="form.reason" name="reason" type="text" maxlength="500" class="w-64 rounded border border-stone-300 p-2" />
-      </label>
-      <button
+      </Button>
+      <div class="ml-auto space-y-1.5">
+        <Label for="sheet-reason" class="font-normal text-muted-foreground">Motivo del rechazo (opcional)</Label>
+        <Input id="sheet-reason" v-model="form.reason" name="reason" type="text" maxlength="500" class="h-10 w-64" />
+      </div>
+      <Button
         type="button"
         data-testid="reject"
+        variant="destructive"
         :disabled="busy"
-        class="rounded border border-rose-300 px-4 py-2 font-medium text-rose-800 hover:bg-rose-50 disabled:opacity-60"
+        class="h-10 px-4"
         @click="reject"
       >
         Rechazar
-      </button>
+      </Button>
     </div>
   </form>
 </template>

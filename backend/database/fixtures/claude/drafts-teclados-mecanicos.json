@@ -1,0 +1,457 @@
+{
+  "model": "claude-sonnet-5-5",
+  "recordedAt": "2026-12-10",
+  "category": "teclados-mecanicos",
+  "rubricKeys": [
+    "comodidad",
+    "construccion",
+    "conectividad",
+    "calidad_precio"
+  ],
+  "cases": [
+    {
+      "asin": "B07ZGDPT4M",
+      "title": "SteelSeries Apex 3 Gaming Keyboard - Black",
+      "featureBullets": [
+        "Ip32 water resistant – Prevents accidental damage from liquid spills",
+        "10-zone RGB illumination – Gorgeous color schemes and reactive effects",
+        "Whisper quiet gaming switches – Nearly silent use for 20 million low friction keypresses",
+        "Premium magnetic wrist rest – Provides full palm support and comfort",
+        "Dedicated multimedia controls – Adjust volume and settings on the fly",
+        "Compatible with Windows, Mac OS X, Xbox Series S, Xbox Series X, PS4, PS5"
+      ],
+      "raw": {
+        "asin": "B07ZGDPT4M",
+        "summary": "Teclado de gama de entrada con cable, de tamaño completo, resistente a salpicaduras y con reposamuñecas magnético incluido. Ofrece iluminación RGB por zonas y teclas silenciosas, con muy buena valoración de los usuarios a un precio contenido.",
+        "idealFor": "Jugadores o usuarios de oficina que quieren un teclado completo, silencioso y con reposamuñecas sin gastar mucho.",
+        "notFor": "Buscas un teclado mecánico de interruptores intercambiables, conexión inalámbrica o iluminación RGB tecla por tecla.",
+        "pros": [
+          "Reposamuñecas magnético incluido para escribir con más apoyo",
+          "Teclas silenciosas, útiles en espacios compartidos",
+          "Resistencia a líquidos IP32 frente a derrames leves",
+          "Teclas multimedia dedicadas para controlar el volumen",
+          "Precio bajo y valoración de 4,6 sobre más de 8.000 opiniones"
+        ],
+        "cons": [
+          "Solo con cable: no tiene opción inalámbrica ni Bluetooth",
+          "Iluminación RGB por 10 zonas, no por tecla",
+          "El tacto silencioso puede resultar menos marcado que un mecánico clásico",
+          "Carcasa de plástico ABS, sin acabado premium"
+        ],
+        "keySpecs": {
+          "Conectividad": "Con cable",
+          "Teclas": "104, distribución QWERTY",
+          "Interruptores": "SteelSeries Whisper Quiet",
+          "Resistencia al agua": "IP32",
+          "Peso": "1,27 kg"
+        },
+        "scores": {
+          "comodidad": 8,
+          "construccion": 6,
+          "conectividad": 4,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B0DRFGNWV1",
+      "title": "Redragon K521 Upgrade Rainbow LED Gaming Keyboard, 104 Keys Wired Mechanical Feeling Keyboard with Multimedia Keys, One-Touch Backlit, Anti-Ghosting, Compatible with PC, Mac, PS4/5, Xbox Black",
+      "featureBullets": [
+        "【Dreamy Rainbow Gaming Keyboard】K521 Gaming Keyboard Adopts a Different LED Backlight Design, Upgraded on the Traditional LED Backlight Effect, Making the Light More Penetrating, Giving You a More Dazzling Visual Effect, Making Your Gaming Process More Enjoyable",
+        "【One Touch Opens & Visual Feast】The K521 Red Dragon Keyboard has a One-Touch on/off Lighting Button for Added Convenience. It also has a Three-Position Adjustable Breathing Mode and a Four-Position Adjustable Brightness Lighting Mode",
+        "【Mechanical Feeling & Fast Tapping】The PC Keyboard Keys are Designed for Mechanical Feeling, Giving You a Better Feel During Use and the Ability to Trigger Keys Quickly, Allowing You to Win All Your Games",
+        "【19 Keys Anti-Ghosting Keyboard】Anti-Ghosting Ensures Every Button Can Be Triggered. This Allows You to Trigger Key Combinations In The Game Accurately, And Each Skill Can Be Accurately Released to Increase Your Winning Rate. Redragon K521 Will Be Your Perfect Partner",
+        "【12 Multimedia Combination Keys】The K521 Wired Gaming Keyboard is Equipped with 12 Multimedia Keys That Can Greatly Enhance Your Gaming/Office Efficiency and Make It More Convenient to Use",
+        "【Widely & Compatible】The K521 is Widely Compatible with WindowsXP/Vista/Win7/Win8/Win10/Win11/Ps4-5/Xbox/MacOS, No Driver Required, Plug And Play, and Red Dragon Will Provide You with Professional After-Sales Service and Technical Team"
+      ],
+      "raw": {
+        "asin": "B0DRFGNWV1",
+        "summary": "Teclado con cable muy barato y con iluminación RGB, que da una sensación parecida a la de uno mecánico. Tiene 104 teclas, antighosting y teclas multimedia. Es una buena puerta de entrada para jugar o trabajar sin gastar mucho.",
+        "idealFor": "Quien quiere un primer teclado con luces, económico y de conexión directa por USB para jugar o trabajar.",
+        "notFor": "No es para ti si buscas interruptores mecánicos auténticos, conexión inalámbrica o una construcción premium.",
+        "pros": [
+          "Precio muy bajo para un teclado de 104 teclas con iluminación",
+          "Plug and play: no necesita drivers ni instalación",
+          "Antighosting y 12 combinaciones multimedia útiles",
+          "Brillo regulable y modos de respiración con botón de encendido",
+          "Muy valorado: 4,3 estrellas con más de 11.000 opiniones"
+        ],
+        "cons": [
+          "Sensación 'mecánica', no hay datos que confirmen interruptores reales",
+          "Solo cable USB-A, sin opción inalámbrica",
+          "Placa de ABS: se espera una construcción básica y ligera",
+          "Diseño gaming con iluminación llamativa, poco discreto en la oficina"
+        ],
+        "keySpecs": {
+          "Teclas": "104, distribución QWERTY",
+          "Conectividad": "Cable USB-A",
+          "Iluminación": "LED arcoíris con 3 modos de respiración y 4 niveles de brillo",
+          "Material de la placa": "ABS",
+          "Compatibilidad": "Windows, macOS, PS4/5 y Xbox, sin drivers"
+        },
+        "scores": {
+          "comodidad": 6,
+          "construccion": 5,
+          "conectividad": 3,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B07G11G2X8",
+      "title": "Redragon K580 Wired RGB Mechanical Gaming Keyboard, Macro Key & Media Wheel Blue Switch Full Size",
+      "featureBullets": [
+        "Record Combos On the Fly, No Software Required - 5 dedicated macro keys (G1-G5) let you save complex combos or shortcuts directly on the keyboard, plus dedicated media controls for play/pause/skip.",
+        "Swap Switches Without Soldering, Hype Clicky Feedback - The upgraded socket accepts almost any switch, and stock Blue switches deliver a distinct tactile bump and audible click on every keystroke.",
+        "Built to Outlast Daily Gaming - Rated for 50 million keystrokes with double-shot keycaps that resist fading, so the board holds up to years of heavy use.",
+        "Full Anti-Ghosting for Fast-Paced Games - 104 keys register accurately even during rapid multi-key combos, so your inputs land exactly when you press them.",
+        "Optional Software for Power Users - Everyday use needs zero software, but for advanced RGB effects and deeper macro profiles, companion software is available whenever you want to go further."
+      ],
+      "raw": {
+        "asin": "B07G11G2X8",
+        "summary": "Teclado mecánico de tamaño completo con cable, switches azules intercambiables sin soldar y cinco teclas de macro. Ofrece buena relación entre funciones y precio, con placa de aluminio y rueda de volumen. Es una opción sólida para jugar con presupuesto ajustado.",
+        "idealFor": "Para jugadores con presupuesto medio que quieren un teclado completo, personalizable y con teclas de macro.",
+        "notFor": "No es para ti si trabajas en una oficina compartida o necesitas un teclado inalámbrico y silencioso.",
+        "pros": [
+          "Switches intercambiables sin soldar para personalizar el tacto",
+          "Cinco teclas de macro programables sin necesidad de software",
+          "Placa de aluminio y carcasa de ABS que aportan solidez",
+          "Rueda de volumen y controles multimedia dedicados",
+          "Valoración de 4.6 sobre 5 con más de 4.400 opiniones"
+        ],
+        "cons": [
+          "Los switches azules hacen mucho ruido al teclear",
+          "Solo es cableado, sin opción Bluetooth ni inalámbrica",
+          "Distribución QWERTY en inglés, sin la letra ñ",
+          "Pesa 1,2 kg y es grande para escritorios pequeños",
+          "Sin reposamuñecas incluido, según los datos disponibles"
+        ],
+        "keySpecs": {
+          "Distribución": "Tamaño completo, 104 teclas, QWERTY",
+          "Switches": "Outemu Blue (clicky), intercambiables",
+          "Conexión": "Cableado USB-C",
+          "Materiales": "Carcasa de ABS y aluminio; placa de aluminio",
+          "Garantía": "1 año"
+        },
+        "scores": {
+          "comodidad": 6,
+          "construccion": 8,
+          "conectividad": 4,
+          "calidad_precio": 8
+        }
+      }
+    },
+    {
+      "asin": "B07ZGDD6B1",
+      "title": "SteelSeries USB Apex 5 Hybrid Mechanical Gaming Keyboard – Per-Key RGB Illumination – Aircraft Grade Aluminum Alloy Frame – OLED Smart Display (Hybrid Blue Switch)",
+      "featureBullets": [
+        "Hybrid blue mechanical gaming switches – The tactile click of a blue mechanical switch plus a smooth membrane – guaranteed for 20 million keypresses",
+        "OLED smart display – Customize with gifs, game info, discord messages, and more.",
+        "Aircraft-grade aluminum alloy frame – Manufactured for unbreakable durability and sturdiness",
+        "Dynamic per-key RGB illumination – Gorgeous color schemes and reactive effects for every key",
+        "Premium magnetic wrist rest – Provides full palm support and comfort",
+        "900 x 300 x 4 millimeter / 35.43 inches x 11.81 inches"
+      ],
+      "raw": {
+        "asin": "B07ZGDD6B1",
+        "summary": "Teclado gaming de tamaño completo con interruptores híbridos de tacto marcado, estructura de aluminio, pantalla OLED y reposamuñecas magnético. A unos 79 USD y con valoración de 4,6 sobre 4.256 opiniones, ofrece mucho por el precio, aunque solo es por cable.",
+        "idealFor": "Jugadores de escritorio que quieren un teclado cableado con tacto clicky, iluminación por tecla y pantalla informativa.",
+        "notFor": "No es para ti si necesitas conexión inalámbrica, un teclado silencioso o prefieres un diseño compacto sin teclado numérico.",
+        "pros": [
+          "Estructura de aluminio que transmite solidez y resistencia",
+          "Reposamuñecas magnético que da buen apoyo en sesiones largas",
+          "Pantalla OLED personalizable con información y mensajes",
+          "Iluminación RGB individual por tecla con efectos reactivos",
+          "Muy bien valorado: 4,6 de 5 con más de 4.000 opiniones"
+        ],
+        "cons": [
+          "Solo conexión USB con cable, sin Bluetooth ni inalámbrico",
+          "El clic de los interruptores azules híbridos es ruidoso",
+          "Los datos indican distribución AZERTY, que no sirve a todos",
+          "Tamaño completo, ocupa bastante espacio en el escritorio",
+          "Garantía de solo 1 año"
+        ],
+        "keySpecs": {
+          "Interruptores": "Híbridos azules, tácticos y clicky (OmniPoint)",
+          "Conectividad": "USB con cable",
+          "Teclas": "104, formato completo",
+          "Material": "Estructura y placa de aluminio",
+          "Extras": "Pantalla OLED, RGB por tecla, reposamuñecas magnético"
+        },
+        "scores": {
+          "comodidad": 8,
+          "construccion": 9,
+          "conectividad": 3,
+          "calidad_precio": 8
+        }
+      }
+    },
+    {
+      "asin": "B0CF3VGQFL",
+      "title": "Redragon Mechanical Gaming Keyboard Wired, 11 Programmable Backlit Modes, Hot-Swappable Red Switch, Anti-Ghosting, Double-Shot PBT Keycaps, Light Up Keyboard for PC Mac Black",
+      "featureBullets": [
+        "Brilliant Color Illumination- With 11 unique backlights, choose the perfect ambiance for any mood. Adjust light speed and brightness among 5 levels for a comfortable environment, day or night. The double injection ABS keycaps ensure clear backlight and precise typing. From late-night tasks to immersive gaming, our mechanical keyboard enhances every experience",
+        "Support Macro Editing: The K671 Mechanical Gaming Keyboard can be macro editing, you can remap the keys function, set shortcuts, or combine multiple key functions in one key to get more efficient work and gaming. The LED Backlit Effects also can be adjusted by the software（note: the color can not be changed）",
+        "Hot-swappable Linear Red Switch- Our K671 gaming keyboard features red switch, which requires less force to press down and the keys feel smoother and easier to use. It's best for rpgs and mmo, imo games. You will get 4 spare switches and two red keycaps to exchange the key switch when it does not work.",
+        "Full keys Anti-ghosting- All keys can work simultaneously, easily complete any combining functions without conflicting keys. 12 multimedia key shortcuts allow you to quickly access to calculator/media/volume control/email",
+        "Professional After-Sales Service- We provide every Redragon customer with 24-Month Warranty , Please feel free to contact us when you meet any problem. We will spare no effort to provide the best service to every customer"
+      ],
+      "raw": {
+        "asin": "B0CF3VGQFL",
+        "summary": "Teclado mecánico con cable, de tamaño completo y muy económico. Trae switches rojos lineales intercambiables, retroiluminación y macros por software. Es una buena puerta de entrada al mundo mecánico para jugar o trabajar sin gastar mucho.",
+        "idealFor": "Quien quiere su primer teclado mecánico barato, con switches intercambiables y retroiluminación, para PC con Windows.",
+        "notFor": "Prefieres un teclado inalámbrico o Bluetooth, compacto, o necesitas cambiar los colores de la iluminación a tu gusto.",
+        "pros": [
+          "Precio muy bajo para un teclado mecánico con switches intercambiables",
+          "Switches rojos lineales: pulsación suave y silenciosa respecto a otros tipos",
+          "Incluye 4 switches de repuesto y 2 teclas rojas",
+          "Macros y reasignación de teclas mediante software",
+          "Garantía de 24 meses y valoración de 4,3 sobre casi 7.000 opiniones"
+        ],
+        "cons": [
+          "Solo funciona con cable, sin Bluetooth ni conexión inalámbrica",
+          "Los colores de la iluminación no se pueden cambiar desde el software",
+          "Carcasa de plástico ABS, menos robusta que las de gama alta",
+          "Tamaño completo: ocupa más espacio en el escritorio",
+          "Compatibilidad declarada principalmente con Windows"
+        ],
+        "keySpecs": {
+          "Switches": "Lineales rojos, intercambiables (hot-swap)",
+          "Teclas": "104, distribución QWERTY",
+          "Conexión": "Cable USB",
+          "Iluminación": "11 modos retroiluminados",
+          "Dimensiones": "17,13 x 4,88 x 1,42 pulgadas"
+        },
+        "scores": {
+          "comodidad": 6,
+          "construccion": 5,
+          "conectividad": 3,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B0G3PTHM36",
+      "title": "AULA F75 75% Wireless Mechanical Keyboard, Hot Swappable Creamy Keyboard, Pre-lubed Linear Switches, 2.4GHz/Type-C/BT5.0, RGB Backlit Gaming Keyboards(White&Brown)",
+      "featureBullets": [
+        "Tri-mode Connection Keyboard: AULA F75 wireless mechanical keyboard supports BT5.0, 2.4GHz wireless and USB wired connection, can connect up to five devices at the same time, and easily switch by shortcut keys or side button. F75 computer keyboard is suitable for PC, laptops, tablets, mobile phones, PS, XBOX etc, to meet all the needs of users. In addition, the rechargeable keyboard is equipped with a 4000mAh large-capacity battery, which has long-lasting battery life",
+        "Hot-swap Custom Keyboard: This custom mechanical keyboard with hot-swappable base supports 3-pin or 5-pin switches replacement. Even keyboard beginners can easily DIY there own keyboards without soldering issue. F75 gaming keyboards equipped with pre-lubricated stabilizers and linear switches, bring smooth typing feeling and pleasant creamy mechanical sound, provide fast response for exciting game",
+        "Advanced Structure & PCB Single Key Slotting: This thocky heavy mechanical keyboard features an advanced structure, extended integrated silicone pad, and PCB single key slotting, better optimizes resilience and stability, making the hand feel softer and more elastic. Five layers of filling silencer fills the gap between the PCB, the positioning plate and the shaft,effectively counteracting the cavity noise sound of the shaft hitting the positioning plate, and providing a solid feel",
+        "16.8 Million RGB Backlit: F75 light up led keyboard features 16.8 million RGB lighting color. With 16 lighting effects to add a great atmosphere to the game. And supports 10 cool music rhythm lighting effects with driver. Lighting brightness and speed can be adjusted by the knob or the FN and key combination. You can select the single color effect as wish. And you can turn the backlight off if you do not need it",
+        "Professional Gaming Keyboard: No matter the outlook, the construction, or the function, F75 mechanical keyboard is definitely a professional gaming keyboard. This 81-key 75% layout compact keyboard can save more desktop space while retaining the necessary arrow keys for gaming. Additionally, with the multi-function knob, you can easily control the backlight and Media. Full-key macro programmable, you can customize the function of single key or key combination function through F75 driver to increase the probability of winning the game and improve the work efficiency(Driver download: bit.ly/m/AULA). N key rollover, and supports WIN key lock to prevent accidental touches in intense games",
+        "Multi-function Control Knob: This AULA 75% wireless gaming keyboard is equipped with functional knob to switch gaming mode or office mode. In gaming mode, you can rotate the knob to adjust the brightness of the lights, and click the knob to switch the lighting effects easily; in office mode, rotate the knob to adjust the volume, and click the knob to play or pause. Long press the knob for about 5 seconds to switch modes"
+      ],
+      "raw": {
+        "asin": "B0G3PTHM36",
+        "summary": "Teclado 75% inalámbrico con tres modos de conexión, interruptores lineales prelubricados y base hot-swap. Por unos 66 USD ofrece un sonido suave y muchas funciones. Es una buena puerta de entrada al mundo de los teclados personalizables.",
+        "idealFor": "Para quien quiere su primer teclado mecánico compacto, inalámbrico y personalizable sin gastar demasiado.",
+        "notFor": "No es para ti si necesitas teclado numérico, carcasa metálica o una garantía larga.",
+        "pros": [
+          "Tres modos de conexión: Bluetooth 5.0, 2.4 GHz y cable USB-C",
+          "Hot-swap: se cambian los switches sin soldar",
+          "Sonido amortiguado y tacto suave gracias a las capas de relleno",
+          "Perilla multifunción para volumen, multimedia e iluminación",
+          "Valoración de 4.6 sobre 5 con más de 2800 reseñas"
+        ],
+        "cons": [
+          "Carcasa de plástico, menos sólida que una de metal",
+          "Garantía de solo 6 meses",
+          "Pesa 1.02 kg, poco cómodo para llevarlo de un lado a otro",
+          "Layout 75% de 81 teclas, sin bloque numérico"
+        ],
+        "keySpecs": {
+          "Distribución": "75%, 81 teclas, QWERTY",
+          "Conectividad": "Bluetooth 5.0, 2.4 GHz y USB-C",
+          "Switches": "Lineales prelubricados, hot-swap",
+          "Batería": "4000 mAh recargable",
+          "Peso": "1.02 kg"
+        },
+        "scores": {
+          "comodidad": 8,
+          "construccion": 6,
+          "conectividad": 9,
+          "calidad_precio": 8
+        }
+      }
+    },
+    {
+      "asin": "B0CLLHSWRL",
+      "title": "AULA F99 Wireless Mechanical Keyboard,Tri-Mode BT5.0/2.4GHz/USB-C Hot Swappable Custom Keyboard,Pre-lubed Linear Switches,RGB Backlit Computer Gaming Keyboards for PC/Tablet/PS/Xbox Black&Grey&White",
+      "featureBullets": [
+        "Multi-Device Connection: The F99 wireless mechanical keyboard provides three connection methods, including BT5.0, 2.4GHz wireless mode, and USB wired mode. It can be connected to up to five devices at the same time, and switch between them easily by FN and key combination keys. No limits about your keyboard connection to meet the needs of work, gaming, and study",
+        "Hot-swappable Custom Keyboard: The switches and keycaps can be freely replaced(keycap/switch puller are included in the package).This customizable keyboard with hot-swap PCB allows users to replace 3 pins/5 pins switches easily without soldering issue. F99 mechanical keyboards equipped with pre-lubed linear switches, bring smooth typing feeling and pleasant typing sound, provide fast response for exciting game",
+        "Mechanical Gaming Keyboard: F99 is a premium mechanical keyboard for both work and game. With 16 RGB lighting effect to adds a great atmosphere to the game room. Keys support macro customization, which allows macro recording and editing, customize key function and 16.8 million light colors, and supports cool music rhythm lighting effects with driver. N-key rollover, keyboard can respond to multiple key presses at the same time, which is helpful in very exciting real-time games",
+        "Gasket Structure and PCB Single Key Slotting: This computer keyboard features a advanced structure, extended integrated silicone pad, and PCB single key slotting, better optimizes resilience and stability, making the hand feel softer and more elastic. Five layers of filling silencer fills the gap between the PCB, the positioning plate and the shaft,effectively counteracting the cavity noise sound of the shaft hitting the positioning plate, and providing a solid feel",
+        "PBT Keycaps and 8000mAh Battery: 99 keys 96% layout compact keyboard can save more desktop space while keep necessary arrow keys and number area for games and work. The rechargeable keyboard built-in 8000mAh large capcacity battery to provide more power and longer battery life. Double shot PBT keycaps, made from two colors material molded into each others, make the keycaps characters maintain the vibrance and saturation, clear and not fade"
+      ],
+      "raw": {
+        "asin": "B0CLLHSWRL",
+        "summary": "Teclado mecánico inalámbrico de 96% con tres modos de conexión, switches lineales prelubricados y estructura gasket. Es hot-swappable y trae batería de 8000 mAh. Ofrece muchas funciones personalizables por unos 69 USD, con valoración de 4.5 sobre más de 3000 opiniones.",
+        "idealFor": "Quien busca un teclado compacto con numérico, inalámbrico y personalizable, para trabajar y jugar sin gastar mucho.",
+        "notFor": "No es para ti si necesitas distribución en español con Ñ (viene AZERTY), carcasa metálica o una garantía larga.",
+        "pros": [
+          "Tres modos: Bluetooth 5.0, 2.4 GHz y cable USB-C",
+          "Hot-swappable: cambias switches sin soldar",
+          "Estructura gasket con capas de relleno para escribir más suave",
+          "Batería de 8000 mAh para mucha autonomía",
+          "Keycaps PBT de doble inyección, resistentes al desgaste"
+        ],
+        "cons": [
+          "Distribución AZERTY según la ficha, poco práctica en español",
+          "Carcasa de plástico, menos robusta que el metal",
+          "Garantía de solo 6 meses",
+          "Pesa 1500 g, poco portátil para viajar"
+        ],
+        "keySpecs": {
+          "Distribución": "96%, 99 teclas",
+          "Conectividad": "Bluetooth 5.0, 2.4 GHz y USB-C",
+          "Switches": "Lineales prelubricados, hot-swappable",
+          "Batería": "8000 mAh recargable",
+          "Dimensiones y peso": "39 x 14,6 x 4,2 cm aprox.; 1500 g"
+        },
+        "scores": {
+          "comodidad": 8,
+          "construccion": 6,
+          "conectividad": 9,
+          "calidad_precio": 8
+        }
+      }
+    },
+    {
+      "asin": "B0D14N2QZF",
+      "title": "AULA F75 Pro Wireless Mechanical Keyboard,75% Hot Swappable Custom Keyboard with Knob,RGB Backlit,Pre-lubed Reaper Switches,Side Printed PBT Keycaps,2.4GHz/USB-C/BT5.0 Mechanical Gaming Keyboards F75 Pro-Black",
+      "featureBullets": [
+        "Tri-mode Connection Keyboard: AULA F75 Pro wireless mechanical keyboards work with Bluetooth 5.0, 2.4GHz wireless and USB wired connection, can connect up to five devices at the same time, and easily switch by shortcut keys or side button. F75 Pro computer keyboard is suitable for PC, laptops, tablets, mobile phones, PS, XBOX etc, to meet all the needs of users. In addition, the rechargeable keyboard is equipped with a 4000mAh large-capacity battery, which has long-lasting battery life",
+        "Hot-swap Custom Keyboard: This custom mechanical keyboard with hot-swappable base supports 3-pin or 5-pin switches replacement. Even keyboard beginners can easily DIY there own keyboards without soldering issue. F75 Pro gaming keyboards equipped with pre-lubricated stabilizers and LEOBOG reaper switches, bring smooth typing feeling and pleasant creamy mechanical sound, provide fast response for exciting game",
+        "Advanced Structure and PCB Single Key Slotting: This thocky heavy mechanical keyboard features a advanced structure, extended integrated silicone pad, and PCB single key slotting, better optimizes resilience and stability, making the hand feel softer and more elastic. Five layers of filling silencer fills the gap between the PCB, the positioning plate and the shaft,effectively counteracting the cavity noise sound of the shaft hitting the positioning plate, and providing a solid feel",
+        "16.8 Million RGB Backlit: F75 Pro light up led keyboard features 16.8 million RGB lighting color. With 16 pre-set lighting effects to add a great atmosphere to the game. And supports 10 cool music rhythm lighting effects with driver. Lighting brightness and speed can be adjusted by the knob or the FN + key combination. You can select the single color effect as wish. And you can turn off the backlight if you do not need it",
+        "Professional Gaming Keyboard: No matter the outlook, the construction, or the function, F75 Pro mechanical keyboard is definitely a professional gaming keyboard. This 81-key 75% layout compact keyboard can save more desktop space while retaining the necessary arrow keys for gaming. Additionally, with the multi-function knob, you can easily control the backlight and Media. Keys macro programmable, you can customize the function of single key or key combination function through F75 driver to increase the probability of winning the game and improve the work efficiency. N key rollover, and supports WIN key lock to prevent accidental touches in intense games",
+        "Multi-function Control Knob: This AULA 75% wireless gaming keyboard is equipped with functional knob to switch gaming mode or office mode. In gaming mode, you can rotate the knob to adjust the brightness of the lights, and click the knob to switch the lighting effects easily; in office mode, rotate the knob to adjust the volume, and click the knob to play or pause. Long press the knob for about 5 seconds to switch modes",
+        "Side-Prined PBT Keycaps: Side-prined keycap keyboard are currently a new trend worldwide. These side-engraved PBT keycaps take double injection molding and heat sublimation process, which are more durable without fading, sweat-proof, and softer to the touch, allow the keyboard's light to shine through fonts. Compared with traditional keyboard, this side-prined keyboard can bring you a very different keyboard using experience. For the color of the keycaps, we choose gradient black color to make the whole keyboard looks cool and stylish"
+      ],
+      "raw": {
+        "asin": "B0D14N2QZF",
+        "summary": "Teclado 75% inalámbrico con tres modos de conexión, base hot-swap y interruptores lineales prelubricados. Por unos 69 USD ofrece mucho más de lo habitual: perilla multifunción, batería grande y teclas programables. Es una opción muy completa para jugar y trabajar.",
+        "idealFor": "Para quien quiere un teclado compacto, inalámbrico y personalizable para jugar y trabajar sin gastar mucho.",
+        "notFor": "No es para ti si necesitas teclado numérico, distribución en español con Ñ o una garantía larga.",
+        "pros": [
+          "Tres modos: Bluetooth 5.0, 2.4 GHz y cable USB-C, con hasta cinco dispositivos",
+          "Base hot-swap: se cambian los switches sin soldar",
+          "Batería de 4000 mAh y perilla multifunción para volumen o iluminación",
+          "Formato 75% con flechas: ahorra espacio sin perder teclas clave",
+          "Switches lineales prelubricados y capas de espuma para un sonido más sordo"
+        ],
+        "cons": [
+          "Distribución QWERTZ en los datos, poco práctica para quien escribe en español",
+          "Carcasa de plástico; pesa 1,02 kg pero no es de metal",
+          "Garantía de solo 6 meses",
+          "Switches solo lineales de serie; no ideal si prefieres táctiles"
+        ],
+        "keySpecs": {
+          "Formato": "75%, 81 teclas",
+          "Conectividad": "Bluetooth 5.0, 2.4 GHz y USB-C",
+          "Switches": "Lineales Leobog Reaper, hot-swap",
+          "Batería": "4000 mAh recargable",
+          "Peso": "1,02 kg"
+        },
+        "scores": {
+          "comodidad": 7,
+          "construccion": 6,
+          "conectividad": 9,
+          "calidad_precio": 8
+        }
+      }
+    },
+    {
+      "asin": "B08Z6X4NK3",
+      "title": "Logitech G413 SE Full-Size Mechanical Gaming Keyboard, Black Aluminum Full Size Keyboard",
+      "featureBullets": [
+        "Take your gaming skills to the next level: The G413 SE is a full size mechanical keyboard with gaming-first features and the durability and performance necessary to compete",
+        "Tenkeyless option: Compact, TKL layout PC gaming keyboards are also available (G413 TKL SE)",
+        "6-Key rollover anti-ghosting performance: Experience reliable key input with this anti-ghosting keyboard versus non-gaming full-size mechanical keyboards",
+        "Premium color, material and finish: Elevate your gaming setup with this light up keyboard featuring a sleek, black-brushed aluminum top case and white LED lighting",
+        "PBT keycaps: Heat- and wear-resistant, this computer gaming keyboard features the most durable material used in keycap design",
+        "FN key media controls: Twelve (12) function (FN) keys on this full size keyboard let you control volume, play and pause, skip track, mute, toggle lighting, Windows lock, etc",
+        "Tactile mechanical switches: Uncompromising performance is always within reach with this wired gaming keyboard",
+        "Robust body design with minimal flex: The brushed aluminum-magnesium alloy top case serves as the corded keyboard’s backbone"
+      ],
+      "raw": {
+        "asin": "B08Z6X4NK3",
+        "summary": "Teclado mecánico de tamaño completo con carcasa de aluminio cepillado, teclas PBT y switches táctiles. Ofrece una construcción sólida y retroiluminación blanca a un precio razonable, con buena valoración de los usuarios (4,5 sobre 5).",
+        "idealFor": "Para quien busca un teclado mecánico con teclado numérico, táctil y de buena construcción, para jugar o trabajar, sin gastar de más.",
+        "notFor": "No es para ti si necesitas conexión inalámbrica, iluminación RGB o un diseño compacto que ahorre espacio en el escritorio.",
+        "pros": [
+          "Carcasa y placa de aluminio que transmiten solidez y durabilidad",
+          "Teclas PBT resistentes al desgaste y al brillo con el uso",
+          "Switches táctiles agradables tanto para escribir como para jugar",
+          "Incluye teclado numérico y teclas FN con controles multimedia",
+          "Valoración alta: 4,5 sobre 5 con más de 1.700 opiniones"
+        ],
+        "cons": [
+          "Solo conexión por cable USB, sin opción inalámbrica ni Bluetooth",
+          "Retroiluminación de un solo color, sin RGB",
+          "Rollover de 6 teclas, menos que otros teclados de gama alta",
+          "Sin reposamuñecas incluido",
+          "Layout QWERTY en inglés, sin la letra Ñ"
+        ],
+        "keySpecs": {
+          "Tipo de switch": "Táctil",
+          "Conexión": "USB 2.0 por cable",
+          "Teclas": "108 (tamaño completo)",
+          "Material de la carcasa": "Aluminio",
+          "Peso": "780 g"
+        },
+        "scores": {
+          "comodidad": 7,
+          "construccion": 8,
+          "conectividad": 3,
+          "calidad_precio": 7
+        }
+      }
+    },
+    {
+      "asin": "B0DZ28ZGYL",
+      "title": "AULA S99 Gaming Keyboard, Wireless Green Creamy Computer Keyboards Green & Beige",
+      "featureBullets": [
+        "Multi-device Connectivity: AULA light up keyboard supports Bluetooth 5.0, 2.4GHz wireless and USB-C wired connectivity modes, you can switch flexibly to suit different scenes. Bluetooth keyboard is equipped with dual-mode rotary knob for easy adjustment of volume, audio and lighting effects.Whether it's for office, gaming or mobile use, this typewriter keyboard delivers a seamless experience for another level of efficiency",
+        "Gaming Keyboard: All keys on this wireless keyboard support macro customization, which allows you to record and edit macros to program a series of complex actions into a key, useful in very exciting real-time games.Enjoy the fascination of technology and a new experience with the green membrane keyboard.",
+        "Full Key Programmable: This custom keyboard supports full-key macro programming to create exclusive shortcut operations, helping you trigger complex commands with a single click and be a step ahead in the game. The unique dual-mode knob design of the purple keyboard wireless allows you to quickly switch between gaming and office modes. In addition, with 3 programmable shortcut keys (M1/M2/M3), the usb keyboard lets you easily set up personalized functions to improve operational efficiency",
+        "Ergonomic Keyboard: This 96% layout retro keyboard combines vintage aesthetics with modern craftsmanship, and the integrated numeric keypad retains the familiar typing experience while freeing up more desktop space. This aula keyboard is equipped with a foldable two-stage stand, you can adjust the angle of the clicky keyboard according to your needs, reducing the pressure on your wrists and creating a more comfortable typing experience",
+        "Comprehensive Sales: AULA S99 keyboard gaming comes with 1 Year long time after-sales service, whether it's a quality issue or a usage question, our professional team is always on standby to make sure your experience is smooth and without worry. This computer keyboard is compatible with Windows XP/7/8/10, Mac, Android and iOS. Please NOTE: this product is a membrane keyboard and does not support hot-swapping"
+      ],
+      "raw": {
+        "asin": "B0DZ28ZGYL",
+        "summary": "Teclado inalámbrico de 99 teclas con tres modos de conexión, retroiluminación RGB y macros en todas las teclas. Su diseño retro verde y beige y su precio contenido lo hacen atractivo para quien busca estilo y versatilidad sin gastar mucho.",
+        "idealFor": "Quien quiere un teclado retro con teclado numérico, conexión flexible entre varios dispositivos y macros, con presupuesto ajustado.",
+        "notFor": "Necesitas interruptores mecánicos intercambiables o la sensación de un mecánico auténtico, ya que es de membrana y no admite hot-swap.",
+        "pros": [
+          "Tres modos de conexión: Bluetooth 5.0, 2.4 GHz y USB-C con cable",
+          "Macros programables en todas las teclas, más tres teclas M1/M2/M3",
+          "Incluye teclado numérico en un formato compacto de 99 teclas",
+          "Soporte plegable de dos niveles para ajustar la inclinación",
+          "Precio bajo y garantía de un año del fabricante"
+        ],
+        "cons": [
+          "Es de membrana: no ofrece interruptores mecánicos ni hot-swap",
+          "Carcasa de plástico y ABS, sin materiales premium",
+          "Ocupa unos 44 cm de ancho, más que un teclado compacto",
+          "Los datos del proveedor son contradictorios sobre el tipo de interruptor",
+          "Valoración de 4.2 sobre 5, correcta pero no sobresaliente"
+        ],
+        "keySpecs": {
+          "Conectividad": "Bluetooth 5.0, 2.4 GHz y USB-C",
+          "Teclas": "99, con teclado numérico",
+          "Tipo de interruptor": "Membrana, sin hot-swap",
+          "Iluminación": "RGB retroiluminado",
+          "Dimensiones": "17.4\" x 7.28\" x 2\" (aprox. 44 x 18 x 5 cm)"
+        },
+        "scores": {
+          "comodidad": 6,
+          "construccion": 5,
+          "conectividad": 9,
+          "calidad_precio": 8
+        }
+      }
+    }
+  ]
+}

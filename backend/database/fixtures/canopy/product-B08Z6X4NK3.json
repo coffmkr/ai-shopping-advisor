@@ -1,0 +1,264 @@
+{
+  "data": {
+    "amazonProduct": {
+      "title": "Logitech G413 SE Full-Size Mechanical Gaming Keyboard, Black Aluminum Full Size Keyboard",
+      "itemHighlights": "Backlit keyboard with tactile mechanical switches, anti-ghosting, and compatible with Windows and macOS",
+      "subtitle": "Visit the Logitech G Store",
+      "brand": "Logitech G",
+      "url": "https://www.amazon.com/Logitech-Full-Size-Mechanical-Anti-Ghosting-Keys-White/dp/B08Z6X4NK3?tag=superlink092-20",
+      "asin": "B08Z6X4NK3",
+      "isPrime": true,
+      "isNew": true,
+      "isInStock": true,
+      "price": {
+        "symbol": "$",
+        "value": 78.89,
+        "currency": "USD",
+        "display": "$78.89"
+      },
+      "recommendedRetailPrice": {
+        "symbol": "$",
+        "value": 89.99,
+        "currency": "USD",
+        "display": "$89.99"
+      },
+      "mainImageUrl": "https://m.media-amazon.com/images/I/61thTSgqWOL.jpg",
+      "imageUrls": [
+        "https://m.media-amazon.com/images/I/71zDshI2uqL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/61qooSWz7vL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71UuYCWW5qL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71VtVqh2A-L._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71zM0MZ8QqL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/61kaes78VjL._AC_SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71l39JwfhwL._AC_SL1500_.jpg"
+      ],
+      "rating": 4.5,
+      "ratingsTotal": 1718,
+      "ratingsBreakdown": {
+        "oneStarRatingsCount": 86,
+        "twoStarRatingsCount": 52,
+        "threeStarRatingsCount": 86,
+        "fourStarRatingsCount": 189,
+        "fiveStarRatingsCount": 1306
+      },
+      "featureBullets": [
+        "Take your gaming skills to the next level: The G413 SE is a full size mechanical keyboard with gaming-first features and the durability and performance necessary to compete",
+        "Tenkeyless option: Compact, TKL layout PC gaming keyboards are also available (G413 TKL SE)",
+        "6-Key rollover anti-ghosting performance: Experience reliable key input with this anti-ghosting keyboard versus non-gaming full-size mechanical keyboards",
+        "Premium color, material and finish: Elevate your gaming setup with this light up keyboard featuring a sleek, black-brushed aluminum top case and white LED lighting",
+        "PBT keycaps: Heat- and wear-resistant, this computer gaming keyboard features the most durable material used in keycap design",
+        "FN key media controls: Twelve (12) function (FN) keys on this full size keyboard let you control volume, play and pause, skip track, mute, toggle lighting, Windows lock, etc",
+        "Tactile mechanical switches: Uncompromising performance is always within reach with this wired gaming keyboard",
+        "Robust body design with minimal flex: The brushed aluminum-magnesium alloy top case serves as the corded keyboard’s backbone"
+      ],
+      "technicalSpecifications": [
+        {
+          "name": "Brand",
+          "value": "Logitech G"
+        },
+        {
+          "name": "Compatible Devices",
+          "value": "PC"
+        },
+        {
+          "name": "Connectivity Technology",
+          "value": "USB 2.0"
+        },
+        {
+          "name": "Keyboard Description",
+          "value": "Gaming"
+        },
+        {
+          "name": "Recommended Uses For Product",
+          "value": "Gaming"
+        },
+        {
+          "name": "Special Feature",
+          "value": "Backlit"
+        },
+        {
+          "name": "Color",
+          "value": "G413 SE"
+        },
+        {
+          "name": "Keyboard backlighting color support",
+          "value": "Single Color"
+        },
+        {
+          "name": "Style",
+          "value": "Keyboard Only"
+        },
+        {
+          "name": "Product Dimensions",
+          "value": "17.13\"L x 1.97\"W x 1.43\"H"
+        },
+        {
+          "name": "Additional Features",
+          "value": "Backlit"
+        },
+        {
+          "name": "Keyboard Backlighting Color Support",
+          "value": "Single Color"
+        },
+        {
+          "name": "Language",
+          "value": "English"
+        },
+        {
+          "name": "Switch Type",
+          "value": "Tactile"
+        },
+        {
+          "name": "Keyboard Layout",
+          "value": "QWERTY"
+        },
+        {
+          "name": "Hand Orientation",
+          "value": "Ambidextrous"
+        },
+        {
+          "name": "Button Quantity",
+          "value": "12"
+        },
+        {
+          "name": "Minimum Required Operating System Version",
+          "value": "Windows 10"
+        },
+        {
+          "name": "Compatible Operating System Family",
+          "value": "MacOS, Windows"
+        },
+        {
+          "name": "Compatible Tablet Computer Models",
+          "value": "AAUB P30"
+        },
+        {
+          "name": "Number of Keys",
+          "value": "108"
+        },
+        {
+          "name": "Number of Sections",
+          "value": "11"
+        },
+        {
+          "name": "Style Name",
+          "value": "Keyboard Only"
+        },
+        {
+          "name": "Item Dimensions L x W x H",
+          "value": "17.13\"L x 1.97\"W x 1.43\"H"
+        },
+        {
+          "name": "Enclosure Material",
+          "value": "Aluminum"
+        },
+        {
+          "name": "Keyboard Plate Material",
+          "value": "Aluminum"
+        },
+        {
+          "name": "Antenna Location",
+          "value": "Gaming"
+        },
+        {
+          "name": "Included Components",
+          "value": "G413 SE Mechanical Gaming Keyboard, User Documentation"
+        },
+        {
+          "name": "Model Number",
+          "value": "920-010433"
+        },
+        {
+          "name": "Model Name",
+          "value": "G413"
+        },
+        {
+          "name": "Global Trade Identification Number",
+          "value": "00097855168825"
+        },
+        {
+          "name": "Item Highlight",
+          "value": "Backlit keyboard with tactile mechanical switches, anti-ghosting, and compatible with Windows and macOS"
+        },
+        {
+          "name": "Unit Count",
+          "value": "1 Count"
+        },
+        {
+          "name": "Manufacturer",
+          "value": "Logitech"
+        },
+        {
+          "name": "Number of Packs",
+          "value": "1"
+        },
+        {
+          "name": "UPC",
+          "value": "097855168825"
+        },
+        {
+          "name": "Number of Items",
+          "value": "1"
+        },
+        {
+          "name": "Item Weight",
+          "value": "780 g"
+        },
+        {
+          "name": "Item Type Name",
+          "value": "Gaming Keyboard"
+        },
+        {
+          "name": "Mfr Part Number",
+          "value": "920-010433"
+        },
+        {
+          "name": "Warranty Description",
+          "value": "1 Year Limited Hardware Warranty"
+        },
+        {
+          "name": "Best Sellers Rank",
+          "value": "#409 in Video Games (See Top 100 in Video Games) #16 in Mac Accessories #21 in PC Gaming Keyboards"
+        },
+        {
+          "name": "ASIN",
+          "value": "B08Z6X4NK3"
+        },
+        {
+          "name": "Customer Reviews",
+          "value": "4.5    4.5 out of 5 stars         (1,718)           4.5 out of 5 stars"
+        },
+        {
+          "name": "GTIN",
+          "value": "097855168825"
+        }
+      ],
+      "categories": [
+        {
+          "name": "Electronics",
+          "url": "https://www.amazon.com/b?node=undefined"
+        },
+        {
+          "id": "468642",
+          "name": "Video Games",
+          "url": "https://www.amazon.com/computer-video-games-hardware-accessories/b/ref=dp_bc_1?ie=UTF8&node=468642"
+        },
+        {
+          "id": "229575",
+          "name": "PC",
+          "url": "https://www.amazon.com/PC-Games/b/ref=dp_bc_2?ie=UTF8&node=229575"
+        },
+        {
+          "id": "318813011",
+          "name": "Accessories",
+          "url": "https://www.amazon.com/PC-Accessories/b/ref=dp_bc_3?ie=UTF8&node=318813011"
+        },
+        {
+          "id": "402051011",
+          "name": "Gaming Keyboards",
+          "url": "https://www.amazon.com/PC-Gaming-Keyboards/b/ref=dp_bc_4?ie=UTF8&node=402051011"
+        }
+      ]
+    }
+  }
+}
