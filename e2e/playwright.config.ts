@@ -10,7 +10,9 @@ export default defineConfig({
   testDir: './tests',
   fullyParallel: false,
   workers: 1,
-  retries: process.env.CI ? 1 : 0,
+  // Sin reintentos: la curaduría no se puede repetir sobre la misma base, porque el agente omite los
+  // ASIN que ya existen y la segunda búsqueda no traería candidatos nuevos.
+  retries: 0,
   timeout: 60_000,
   reporter: process.env.CI ? [['list'], ['html', { open: 'never' }]] : 'list',
   use: {
