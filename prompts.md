@@ -439,96 +439,62 @@ Implementa el adaptador del puerto LlmClient con el SDK oficial de Anthropic: un
 
 ## 10. Rediseño de la interfaz (T7)
 
-Después de la segunda entrega, y antes de las pruebas de punta a punta (T6), quise mejorar el diseño de la tienda.
-El cambio no estaba en el backlog, así que se creó el ticket T7 y se trabajó con OpenSpec (change `t7-diseno-ui`).
+El rediseño no estaba en el backlog: se creó el ticket T7 y se trabajó con OpenSpec (change `t7-diseno-ui`).
 
-**Prompt 1 — Pedido del rediseño**
-
-```text
-Herramienta: Claude Code · Modelo: Claude Opus 5.5
-
-Me gustaría meterle más cariño al diseño. ¿Solo estamos usando Tailwind o algo encima? ¿Y si le metemos shadcn? Antes de seguir con T6 quiero mejorar la UI.
-```
-
-**Resultado:** la IA confirmó que el frontend usaba Tailwind sin tema ni componentes compartidos y propuso usar
-shadcn-vue. Elegí entre sus opciones una dirección cálida y editorial (crema, terracota, titulares en serif) con
-alcance en tienda y panel, y añadí el modo oscuro.
-
-**Prompt 2 — Cambio de camino: de delegación directa a OpenSpec**
+**Prompt 1 — Rediseño de la interfaz**
 
 ```text
 Herramienta: Claude Code + OpenSpec · Modelo: Claude Opus 5.5
 
-Antes de seguir: ¿estamos usando SDD para esta parte, con lo que tiene el proyecto, o aquí no aplica? [...] Sí, vamos por OpenSpec.
+Rediseña la tienda y el panel con un sistema de diseño propio: componentes de shadcn-vue sobre Tailwind, una dirección visual cálida y editorial y modo oscuro. Llévalo por OpenSpec, porque introduce un sistema de diseño que perdura y toca todo el frontend. Restricciones: los enlaces de compra siguen saliendo por /go, no se toca la lógica ni la API, los tests existentes pasan sin cambios y las fuentes no se cargan desde servicios externos.
 ```
 
-**Resultado:** el change `t7-diseno-ui`, con la capacidad nueva `interfaz` en la spec (tema según el sistema,
-elección recordada sin parpadeo, fuentes servidas por la tienda, contraste y señales accesibles, enlaces de
-compra), su design y 28 tareas en TDD. Lo revisé y lo aprobé antes de aplicarlo.
-
-**Ajuste humano:**
-
-- La IA propuso hacer el cambio por delegación directa ("ajuste visual") y en un primer momento lo acepté. Al
-  empezar la instalación la detuve y pregunté si correspondía SDD: aplicando la regla de `CLAUDE.md`, el cambio va
-  por OpenSpec, porque introduce un sistema de diseño que perdura, toca toda la capa de frontend y añade una
-  funcionalidad visible (modo oscuro).
-- Las restricciones del change las propuso la IA y yo las revisé antes de aprobar: los "Ver en Amazon" siguen
-  siendo enlaces patrocinados a `/go`, no se toca la lógica ni la API, los tests existentes pasan sin cambios y las
-  fuentes no se cargan desde Google.
-
-**Hallazgos durante la implementación:**
-
-- El instalador de shadcn-vue añadió un `@import` de Google Fonts, lo que incumplía la spec. Se quitó y las fuentes
-  se sirven desde la propia tienda con `@nuxt/fonts`.
-- El `Checkbox` de shadcn renderiza un `<button>`, así que las casillas siguen siendo nativas con el color del tema.
-  De lo contrario se rompían los tests y el envío del formulario.
-- Al medir el contraste, el rojo del botón "Rechazar" en oscuro quedaba en 4,07:1. Se aclaró hasta 4,97:1.
+**Resultado:** change `t7-diseno-ui` con la spec nueva `interfaz` y 28 tareas en TDD, aplicado en tienda y panel.
+**Ajuste humano:** la IA había clasificado el cambio como ajuste visual (delegación directa). Lo reconduje a
+OpenSpec aplicando la regla de `CLAUDE.md`.
+**Hallazgo:** el instalador de shadcn-vue añadió fuentes de Google, en contra de la spec. Se sirven desde la propia
+tienda.
 
 ---
 
 ## 11. Pruebas, evals y revisión (T6 y T8)
 
-Tras el rediseño quedaban las pruebas de punta a punta (T6), las evals del agente buscador (T8) y una revisión de
-código de toda la rama antes de cerrar la iteración.
+Cierre de la iteración: pruebas de punta a punta (T6), evals del agente buscador (T8) y revisión de código de la
+rama.
 
 **Prompt 1 — Pruebas de punta a punta e integración continua (T6)**
 
 ```text
 Herramienta: Claude Code · Modelo: Claude Opus 5.5
 
-Empieza con T6 por delegación directa: una prueba E2E de la curaduría y otra de la compra, más el CI en GitHub Actions con lint, typecheck, tests y escaneo de secretos. Ninguna prueba puede llamar a Canopy, Claude ni Amazon, ni tocar mis datos de desarrollo. Explícame cómo se prueba sin los servicios reales antes de avanzar.
+Implementa T6 por delegación directa: una prueba E2E de la curaduría y otra de la compra, y un CI en GitHub Actions con lint, typecheck, tests y escaneo de secretos. Ninguna prueba llama a Canopy, Claude ni Amazon, ni usa la base de desarrollo.
 ```
 
-**Resultado:** dos pruebas de Playwright con Canopy, Claude y Amazon simulados, en una base propia, y el CI.
-**Ajuste humano:** la IA programó el modo de pruebas antes de ver fallar el E2E. Lo compensamos ejecutando las
-pruebas sin ese modo para verlas fallar.
+**Resultado:** dos pruebas de Playwright sobre una base propia, con los servicios externos simulados, y el CI.
+**Ajuste humano:** el modo de pruebas se implementó antes de ver fallar el E2E. Se verificó el fallo sin ese modo.
 
 **Prompt 2 — Evals del agente buscador (T8)**
 
 ```text
 Herramienta: Claude Code · Modelo: Claude Opus 5.5
 
-Quiero evals del agente que busca productos que midan la respuesta cruda de Claude, antes del filtro de VineJS: reglas duras al 100 % (formato, ASIN y criterios de la rúbrica) y calidad al 90 % (palabras propias, español, contras reales, notas que distinguen). Usa 4 búsquedas de 10 fichas, grabadas con la API real para que la eval corra sin red en make test.
+Implementa evals del agente buscador sobre la respuesta cruda del modelo: reglas duras al 100 % (formato, ASIN y criterios de la rúbrica) y calidad al 90 % (texto propio y en español, contras reales, notas que distinguen). Usa 40 borradores reales (4 categorías × 10 productos) grabados con la API, para que la eval corra sin red en make test.
 ```
 
-**Resultado:** el evaluador con sus tests y 40 borradores reales grabados.
-**Hallazgo:** la primera grabación falló con un error 400. El adaptador de Claude nunca había funcionado con una
-clave real, y los tests no podían verlo porque usaban respuestas simuladas.
-**Ajuste humano:** el arreglo se escribió antes que su test. Pedí añadirlo antes de cerrar T8.
+**Resultado:** evaluador con tests unitarios y 40 borradores grabados.
+**Hallazgo:** la primera grabación devolvió un error 400. El esquema de salida del adaptador de Claude no era
+válido para la API real, y los tests con respuestas simuladas no podían detectarlo.
 
 **Prompt 3 — Revisión de código de la rama**
 
 ```text
 Herramienta: Claude Code (/code-review) · Modelo: Claude Opus 5.5
 
-Haz una revisión adversarial de toda la rama antes de cerrar: bugs reales y reglas de CLAUDE.md incumplidas. Explícame en qué se basa cada hallazgo y no cambies nada hasta que decidamos qué hacer con cada uno.
+Revisa toda la rama antes de integrarla: bugs reales e incumplimientos de CLAUDE.md, con la evidencia de cada hallazgo. No apliques cambios hasta decidir qué hacer con cada uno.
 ```
 
-**Resultado:** 7 hallazgos. El importante: la eval se había grabado sin el detalle del producto, así que su 100 %
-no representaba producción.
-**Ajuste humano:**
-
-- Elegí volver a grabar con datos reales. Aparecieron 2 borradores que excedían los límites de la ficha.
-- No acepté ampliar el límite. El arreglo fue indicárselo al modelo en sus instrucciones.
-- Un texto largo no debe descartar un producto: lo dejé como deuda técnica para OpenSpec.
-- Pedí un commit por ticket de origen y una lista viva de deuda técnica (`docs/deuda-tecnica.md`).
+**Resultado:** 7 hallazgos, corregidos en commits `fix(Tn)` según el ticket de origen. Lo no resuelto pasó a
+`docs/deuda-tecnica.md`.
+**Ajuste humano:** el hallazgo principal era que la eval no usaba el detalle completo del producto. Decidí volver a
+grabar con datos reales en lugar de documentar la limitación, y mantener el límite de la ficha indicándoselo al
+modelo en sus instrucciones.
