@@ -33,7 +33,7 @@ genera comisión.
 Sin despliegue público por ahora: el proyecto se ejecuta en local (ver 1.4, con el usuario de prueba y los pasos
 para verificarlo). El despliegue previsto está descrito en 2.4.
 
-- **Demo en video:** _enlace pendiente_.
+- **Demo en video:** [AI Shopping Advisor – demo](https://youtu.be/RRpchNHcgEA) (3 min): curaduría con el agente y compra en la tienda.
 
 ### 0.5. URL o archivo comprimido del repositorio
 
