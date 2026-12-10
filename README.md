@@ -1345,3 +1345,20 @@ agrupados por ticket (`spec(Tn)`, `feat(Tn)`), de modo que cada ticket se puede 
   (aprobar o rechazar candidatos y lanzar una búsqueda del agente).
 - **Pendiente para la iteración 2:** pruebas de punta a punta con Playwright e integración continua (T6), diseño
   de la interfaz (T7) y evals del agente (T8).
+
+**PR 2 — Iteración 2: diseño, pruebas de punta a punta y evals (T6–T8)**
+
+- **Rama:** `final-project-jb` → `main`.
+- **Enlace:** https://github.com/coffmkr/ai-shopping-advisor/pull/2
+- **Qué incluye:**
+
+| Ticket | Historia | Camino | Change de OpenSpec archivado |
+| --- | --- | --- | --- |
+| T7 Diseño de la interfaz y modo oscuro | todas | OpenSpec | `2026-12-09-t7-diseno-ui` |
+| T6 Pruebas de punta a punta e integración continua | todas | Delegación directa | — |
+| T8 Evals del agente buscador | HU1 | Delegación directa | — |
+
+- **Specs vivas resultantes:** se añade `interfaz` a `openspec/specs/`.
+- **Revisión de código:** las correcciones van en commits `fix(Tn)` del ticket de origen; lo que queda abierto
+  está en `docs/deuda-tecnica.md`.
+- **Cómo probarlo:** `make setup` y `make start` (sección 1.4); `make test` y `make test-e2e`.
