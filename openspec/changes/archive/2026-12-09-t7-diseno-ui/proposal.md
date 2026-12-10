@@ -3,7 +3,7 @@
 Implementa el ticket nuevo **T7 — Diseño de la interfaz y modo oscuro**. Es transversal: afecta a la presentación
 de **HU5** (catálogo), **HU3** (comparador), **HU4** (acceso al panel) y **HU2** (revisión), pero no a su
 comportamiento. El ticket no estaba en el backlog. Se añade al README §6 como parte de este change, con
-estimación de 5 puntos y la entrega final como objetivo.
+estimación de 5 puntos y la iteración 2 como objetivo.
 
 El frontend funciona, pero usa Tailwind sin capa de diseño. No hay tokens de color, ni tipografía propia, ni
 componentes compartidos, y cada componente repite clases sueltas (`stone-*`, `emerald-*`). El resultado es una

@@ -30,7 +30,7 @@ es lo que permite al administrador ampliar el catálogo sin buscar producto por 
 
 ## Fuera de alcance
 
-- Evals del agente con búsquedas grabadas (entrega final, README 2.6).
+- Evals del agente con búsquedas grabadas (iteración 2, README 2.6).
 - Programar búsquedas periódicas.
 - Reseñas de Amazon como entrada del borrador: Canopy 3.0 ya no las ofrece (ver design.md de T1).
 
