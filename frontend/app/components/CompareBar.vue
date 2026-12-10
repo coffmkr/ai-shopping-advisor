@@ -3,6 +3,9 @@ import { MAX_COMPARE } from '~/composables/useCompareSelection'
 
 const selection = useCompareSelection()
 const count = computed(() => selection.ids.value.length)
+
+// Mientras la barra flota abajo, el documento deja espacio al final para que no tape el aviso de afiliado.
+useHead({ bodyAttrs: { class: computed(() => (count.value > 0 ? 'pb-24' : '')) } })
 </script>
 
 <template>

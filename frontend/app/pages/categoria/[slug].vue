@@ -18,7 +18,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <div v-if="data" class="space-y-8 pb-20">
+  <div v-if="data" class="space-y-8">
     <nav class="text-sm text-muted-foreground" aria-label="Ruta de navegación">
       <NuxtLink to="/" class="hover:text-foreground">Inicio</NuxtLink>
       <span class="mx-1.5" aria-hidden="true">/</span>
