@@ -483,3 +483,52 @@ compra), su design y 28 tareas en TDD. Lo revisé y lo aprobé antes de aplicarl
 - El `Checkbox` de shadcn renderiza un `<button>`, así que las casillas siguen siendo nativas con el color del tema.
   De lo contrario se rompían los tests y el envío del formulario.
 - Al medir el contraste, el rojo del botón "Rechazar" en oscuro quedaba en 4,07:1. Se aclaró hasta 4,97:1.
+
+---
+
+## 11. Pruebas, evals y revisión (T6 y T8)
+
+Tras el rediseño quedaban las pruebas de punta a punta (T6), las evals del agente buscador (T8) y una revisión de
+código de toda la rama antes de cerrar la iteración.
+
+**Prompt 1 — Pruebas de punta a punta e integración continua (T6)**
+
+```text
+Herramienta: Claude Code · Modelo: Claude Opus 5.5
+
+Empieza con T6 por delegación directa: una prueba E2E de la curaduría y otra de la compra, más el CI en GitHub Actions con lint, typecheck, tests y escaneo de secretos. Ninguna prueba puede llamar a Canopy, Claude ni Amazon, ni tocar mis datos de desarrollo. Explícame cómo se prueba sin los servicios reales antes de avanzar.
+```
+
+**Resultado:** dos pruebas de Playwright con Canopy, Claude y Amazon simulados, en una base propia, y el CI.
+**Ajuste humano:** la IA programó el modo de pruebas antes de ver fallar el E2E. Lo compensamos ejecutando las
+pruebas sin ese modo para verlas fallar.
+
+**Prompt 2 — Evals del agente buscador (T8)**
+
+```text
+Herramienta: Claude Code · Modelo: Claude Opus 5.5
+
+Quiero evals del agente que busca productos que midan la respuesta cruda de Claude, antes del filtro de VineJS: reglas duras al 100 % (formato, ASIN y criterios de la rúbrica) y calidad al 90 % (palabras propias, español, contras reales, notas que distinguen). Usa 4 búsquedas de 10 fichas, grabadas con la API real para que la eval corra sin red en make test.
+```
+
+**Resultado:** el evaluador con sus tests y 40 borradores reales grabados.
+**Hallazgo:** la primera grabación falló con un error 400. El adaptador de Claude nunca había funcionado con una
+clave real, y los tests no podían verlo porque usaban respuestas simuladas.
+**Ajuste humano:** el arreglo se escribió antes que su test. Pedí añadirlo antes de cerrar T8.
+
+**Prompt 3 — Revisión de código de la rama**
+
+```text
+Herramienta: Claude Code (/code-review) · Modelo: Claude Opus 5.5
+
+Haz una revisión adversarial de toda la rama antes de cerrar: bugs reales y reglas de CLAUDE.md incumplidas. Explícame en qué se basa cada hallazgo y no cambies nada hasta que decidamos qué hacer con cada uno.
+```
+
+**Resultado:** 7 hallazgos. El importante: la eval se había grabado sin el detalle del producto, así que su 100 %
+no representaba producción.
+**Ajuste humano:**
+
+- Elegí volver a grabar con datos reales. Aparecieron 2 borradores que excedían los límites de la ficha.
+- No acepté ampliar el límite. El arreglo fue indicárselo al modelo en sus instrucciones.
+- Un texto largo no debe descartar un producto: lo dejé como deuda técnica para OpenSpec.
+- Pedí un commit por ticket de origen y una lista viva de deuda técnica (`docs/deuda-tecnica.md`).
