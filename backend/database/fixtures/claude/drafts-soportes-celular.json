@@ -1,0 +1,390 @@
+{
+  "model": "claude-sonnet-5-5",
+  "recordedAt": "2026-12-09",
+  "category": "soportes-celular",
+  "rubricKeys": [
+    "estabilidad",
+    "ajuste",
+    "compatibilidad",
+    "calidad_precio"
+  ],
+  "cases": [
+    {
+      "asin": "B0744DM3Y3",
+      "title": "OMOTON C2 Adjustable Aluminum Cell Phone Stand with Charging Cutout, Silver",
+      "featureBullets": [
+        "Adjustable Angle Viewing: Multiple Angles could be adjusted (270 degree rotating) to meet your different viewing demand. Makes you hands-free to enjoy your games, videos and Facetime.",
+        "Superior Stability: We adopt thicker (3mm) aluminum material and bigger size (4.1*3*4.4 inch) to guarantee the stability.",
+        "Heavy Case Compatible: The hook is long enough to hold your device （all size cell phones） with HEAVY CASE on. And no need to take off the case when charging.",
+        "Anti- Scratch & Anti- Slippery: It is equipped with larger silicone pads to protect your device from slipping or scratch.",
+        "Excellence on Details: Similar CNC technology as Macbook adopts, you could enjoy the comfortable sense of touch even on the edge."
+      ],
+      "raw": {
+        "asin": "B0744DM3Y3",
+        "summary": "Soporte de escritorio de aluminio muy bien valorado (4.8 con más de 68 mil reseñas) y de precio bajo. Su base pesada y las almohadillas de silicona dan buen agarre, y la abertura permite cargar el celular mientras lo usas. Es una opción práctica para videollamadas, videos y recetas.",
+        "idealFor": "Quien quiere un soporte económico y firme para el celular en el escritorio, con carga conectada y distintos ángulos de visión.",
+        "notFor": "No es para ti si necesitas un soporte para tabletas grandes o un brazo con altura y posición totalmente libres.",
+        "pros": [
+          "Aluminio de 3 mm y base ancha que dan sensación de solidez",
+          "Almohadillas de silicona que evitan resbalones y rayones",
+          "Abertura para conectar el cable de carga sin quitar el celular",
+          "Admite fundas gruesas, según el fabricante hasta 19 mm",
+          "Precio bajo y valoración muy alta de miles de usuarios"
+        ],
+        "cons": [
+          "Solo sirve para uso en superficie plana, no se fija al escritorio",
+          "El ajuste de ángulo depende de la articulación y no tiene altura regulable",
+          "Pensado para pantallas de 4 a 8 pulgadas, no para tabletas grandes",
+          "Los datos del proveedor sobre medidas son poco consistentes entre viñetas y especificaciones"
+        ],
+        "keySpecs": {
+          "Material": "Aluminio pulido",
+          "Peso": "180 g",
+          "Dispositivos compatibles": "Smartphones de 4 a 8 pulgadas e iPad mini",
+          "Tipo de montaje": "Sobremesa, con soporte tipo pinza",
+          "Grosor de funda admitido": "Hasta 19 mm"
+        },
+        "scores": {
+          "estabilidad": 8,
+          "ajuste": 7,
+          "compatibilidad": 8,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B07F8S18D5",
+      "title": "Nulaxy Full Aluminum Dual Folding Cell Phone Stand for Desk, Black",
+      "featureBullets": [],
+      "raw": {
+        "asin": "B07F8S18D5",
+        "summary": "Soporte de escritorio plegable de aluminio en color negro, con un precio bajo y una valoración muy alta de miles de compradores. Es una opción práctica para tener el celular a la vista mientras trabajas y guardarlo fácilmente cuando no lo usas.",
+        "idealFor": "Quien busca un soporte barato, sólido y portátil para el celular sobre el escritorio o la mesa de trabajo.",
+        "notFor": "No es para ti si necesitas un soporte con brazo flexible, carga integrada o garantías técnicas verificadas, pues los datos disponibles son muy limitados.",
+        "pros": [
+          "Construcción de aluminio, que sugiere buena firmeza",
+          "Diseño plegable fácil de guardar y transportar",
+          "Precio muy accesible (9,99 USD)",
+          "Valoración de 4,7 sobre más de 82.000 reseñas"
+        ],
+        "cons": [
+          "La ficha no detalla medidas ni compatibilidad exacta con tamaños de celular",
+          "No se indican los rangos de ángulo ni el tipo de ajuste",
+          "Sin datos de marca ni especificaciones del proveedor"
+        ],
+        "keySpecs": {
+          "Material": "Aluminio",
+          "Diseño": "Plegable, doble articulación",
+          "Color": "Negro",
+          "Precio": "9,99 USD",
+          "Valoración": "4,7 de 5 (82.431 reseñas)"
+        },
+        "scores": {
+          "estabilidad": 8,
+          "ajuste": 7,
+          "compatibilidad": 6,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B09MCKK9NX",
+      "title": "Lamicall Cell Phone Stand for Desk, Height Angle Adjustable Phone Holder 1-Black",
+      "featureBullets": [
+        "Height & Angle Adjustable - The universal adjustable phone stand can be titled to vertical, and height can be extended up to 3.2 inches. It allows you to get a more comfortable viewing angle and height. Reduce the frequency of looking down at the phone screen to avoid hurting your back and neck. A perfect desktop accessory that frees your hands to watch online class, do live stream.",
+        "Thick Case Friendly - This cellphone stand work for phone with thick case up to 0.71 inches thick. The enlarged & thickened anti-slip & anti-scratch silicone mats on the backrest, hooks and base feet protect your moilephone from sliding and scratching. Durable materials and the high-precision smooth surface prevent this phone stand from scratch and break even after long-term use.",
+        "Full Foldable & Portable - This portable phone stand is easy to carry by anyone. Bi-folding design allows this foldable mobile stand to be pocket-sized. Simply fold it up to a small size anytime and carry around into a handbag, backpack wherever you travel or business trip. Necessary office desk accessories & workspace organizers, office supplies, cell phone accessories.",
+        "Weighted Metal Base - As to ensure the stability, the telescopic rod and the base of this mobile phone stand are made of weighted excellent metal. The exquisite groove design of the base match with the strong adjustable rod allows your mobilephone to rest steadily on it, even with a thick case. It’s the best Thanksgiving Day, Christmas gift.",
+        "Wide Compatibility - Universal table phone holder works for telephones and tablets between 4 - 8 inches, such as Apple iPhone Duo, iPhone 18 Pro, iPhone 18 Pro Max, iPhone 17, iPhone 17 Pro, iPhone 17 Pro Max, iPhone 17 Air, iPhone 16, iPhone 16 Pro, iPhone 16 Pro Max, iPhone 16 Plus, iPhone 15, iPhone 15 Pro, iPhone 15 Pro Max, iPhone 15 Plus, iPhone 14, 14 Pro, 14 Pro Max, 14 Plus, 13, 13 Pro, 13 Pro Max, 13 Mini, 12, 12 Pro, 12 Pro Max, 12 Mini, 11, 11 Pro, 11 Pro Max, XS, XS Max, XR, X, 8, 7, 7 Plus,SE, SE2, android, Galaxy S22, S22 Ultra, S21 Ultra, S21, S20, A72, A71, A52, A5. Compatible for Nintendo Switch 1 2. Best Christmas Gift."
+      ],
+      "raw": {
+        "asin": "B09MCKK9NX",
+        "summary": "Soporte plegable de escritorio con base metálica y varilla telescópica, a un precio muy bajo. Permite subir la altura hasta 3,2 pulgadas e inclinar el celular. Acepta fundas gruesas y dispositivos de 4 a 8 pulgadas. Tiene 4,8 estrellas con casi 39 mil reseñas y es el número 1 en su categoría.",
+        "idealFor": "Quien trabaja en escritorio o estudia en línea y quiere un soporte económico, ajustable y fácil de llevar en la mochila.",
+        "notFor": "Necesitas sujetar tabletas grandes de más de 8 pulgadas o un soporte con carga inalámbrica integrada.",
+        "pros": [
+          "Altura ajustable hasta 3,2 pulgadas y ángulo inclinable.",
+          "Base y varilla de metal con peso para mayor firmeza.",
+          "Acepta fundas de hasta 0,71 pulgadas de grosor.",
+          "Plegable y compacto, fácil de transportar.",
+          "Precio bajo y valoración de 4,8 con casi 39 mil reseñas."
+        ],
+        "cons": [
+          "Solo sirve para dispositivos de 4 a 8 pulgadas; las tabletas grandes no caben.",
+          "Las reseñas no confirman cuánto aguanta un uso muy intenso en teclado y escritorio inestable.",
+          "La lista de compatibilidad del proveedor es muy larga y confusa; conviene medir el equipo."
+        ],
+        "keySpecs": {
+          "Dimensiones": "4,45 x 2,75 x 4,52 pulgadas",
+          "Materiales": "ABS y metal",
+          "Dispositivos compatibles": "Celulares y tabletas de 4 a 8 pulgadas",
+          "Grosor máximo con funda": "0,71 pulgadas",
+          "Garantía": "De por vida (según el proveedor)"
+        },
+        "scores": {
+          "estabilidad": 8,
+          "ajuste": 8,
+          "compatibilidad": 7,
+          "calidad_precio": 10
+        }
+      }
+    },
+    {
+      "asin": "B07Z82895W",
+      "title": "LISEN Cell Phone Stand Phone Holder for Desk, Office Decor Gadgets for Men",
+      "featureBullets": [],
+      "raw": {
+        "asin": "B07Z82895W",
+        "summary": "Soporte de escritorio para celular de LISEN, con un precio accesible de 11.99 USD y una valoración alta (4.5 sobre más de 71,000 reseñas). Es una opción popular y probada para tener el teléfono a la vista en la oficina o en casa. Faltan datos técnicos, así que conviene verificar medidas y materiales antes de publicar.",
+        "idealFor": "Quien busca un soporte de celular económico y muy bien valorado para el escritorio o el home office.",
+        "notFor": "No es para ti si necesitas un soporte con especificaciones técnicas confirmadas, como rango de ángulos, materiales o compatibilidad con fundas gruesas o tabletas.",
+        "pros": [
+          "Precio bajo, de 11.99 USD",
+          "Valoración alta de 4.5 sobre 5",
+          "Gran volumen de reseñas, más de 71,000, que respalda su fiabilidad",
+          "Pensado para uso en escritorio y oficina"
+        ],
+        "cons": [
+          "No hay especificaciones técnicas en los datos del proveedor",
+          "No se confirma el rango de ajuste de ángulo",
+          "No se indican materiales ni tamaños de dispositivo compatibles",
+          "Marca no informada en los datos"
+        ],
+        "keySpecs": {
+          "Tipo": "Soporte de escritorio para celular",
+          "Precio": "11.99 USD",
+          "Valoración": "4.5 de 5",
+          "Reseñas": "71,827"
+        },
+        "scores": {
+          "estabilidad": 7,
+          "ajuste": 6,
+          "compatibilidad": 6,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B07BK5P5ST",
+      "title": "UGREEN Cell Phone Stand for Desk, Fully Foldable&Adjustable Phone Holder",
+      "featureBullets": [],
+      "raw": {
+        "asin": "B07BK5P5ST",
+        "summary": "Soporte plegable y ajustable para el escritorio, de la marca UGREEN, a un precio bajo. Su valoración de 4.6 sobre más de 52 mil reseñas indica que mucha gente lo usa y lo aprueba. Sirve para ver videos, hacer videollamadas o tener el celular a mano mientras trabajas.",
+        "idealFor": "Quien busca un soporte barato, plegable y fácil de llevar para dejar el celular a la vista en el escritorio.",
+        "notFor": "No es para ti si necesitas un brazo articulado, carga inalámbrica integrada o un soporte para tablets grandes.",
+        "pros": [
+          "Precio bajo, unos 9.99 USD",
+          "Valoración alta (4.6) con más de 52 mil reseñas",
+          "Plegable, fácil de guardar y transportar",
+          "Ajustable, según el título del proveedor"
+        ],
+        "cons": [
+          "Los datos no detallan materiales ni base antideslizante",
+          "No se indican medidas ni peso máximo compatible",
+          "No hay información sobre el rango exacto de ángulos"
+        ],
+        "keySpecs": {
+          "Tipo": "Soporte de escritorio para celular",
+          "Plegable": "Sí",
+          "Ajustable": "Sí",
+          "Precio": "9.99 USD",
+          "Valoración": "4.6 de 5 (52,782 reseñas)"
+        },
+        "scores": {
+          "estabilidad": 7,
+          "ajuste": 7,
+          "compatibilidad": 7,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B088H1YDS1",
+      "title": "Phone Stand Holder, Aluminum Phone Stand for Desk",
+      "featureBullets": [],
+      "raw": {
+        "asin": "B088H1YDS1",
+        "summary": "Soporte de aluminio para celular pensado para el escritorio, con un precio bajo de 8.99 USD y una valoración muy alta (4.8 con más de 21 mil reseñas). Es una opción sencilla y probada por muchos usuarios, aunque el proveedor no detalla sus medidas ni sus funciones.",
+        "idealFor": "Quien busca un soporte básico y barato para tener el celular a la vista en el escritorio o el home office.",
+        "notFor": "No es para ti si necesitas un soporte con brazo o altura regulables, o datos confirmados de compatibilidad con fundas gruesas o tabletas.",
+        "pros": [
+          "Precio muy accesible",
+          "Valoración excelente de 4.8 sobre 5",
+          "Gran volumen de opiniones (más de 21 mil), lo que da confianza",
+          "Material de aluminio, según el título"
+        ],
+        "cons": [
+          "No hay datos sobre el rango de ajuste del ángulo",
+          "No se indican dimensiones ni dispositivos compatibles",
+          "Marca no especificada",
+          "Sin viñetas ni especificaciones del proveedor"
+        ],
+        "keySpecs": {
+          "Material": "Aluminio (según el título)",
+          "Uso": "Escritorio",
+          "Precio": "8.99 USD",
+          "Valoración": "4.8 de 5",
+          "Reseñas": "21,792"
+        },
+        "scores": {
+          "estabilidad": 7,
+          "ajuste": 5,
+          "compatibilidad": 6,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B09XHZ8F7F",
+      "title": "EUCOS 62\" Phone Tripod, Tripod for iPhone & Selfie Stick with Remote",
+      "featureBullets": [],
+      "raw": {
+        "asin": "B09XHZ8F7F",
+        "summary": "Trípode para celular de 62 pulgadas que también funciona como palo selfie e incluye control remoto. Tiene una valoración alta (4.6 sobre más de 24 mil opiniones) y un precio contenido de 23.99 USD, lo que lo hace una opción versátil para videollamadas, grabación y fotos.",
+        "idealFor": "Quien quiere un trípode económico y versátil para grabar videos, hacer videollamadas o tomar fotos con el celular, con control remoto.",
+        "notFor": "No es para ti si necesitas un soporte fijo de escritorio, o datos técnicos confirmados de carga máxima y compatibilidad con cámaras.",
+        "pros": [
+          "Altura de hasta 62 pulgadas, útil para tomas amplias",
+          "Incluye control remoto para disparar a distancia",
+          "Sirve también como palo selfie",
+          "Valoración de 4.6 con más de 24 mil reseñas",
+          "Precio accesible de 23.99 USD"
+        ],
+        "cons": [
+          "Los datos del proveedor no detallan materiales ni peso soportado",
+          "No se especifica el rango de anchos de celular compatibles",
+          "No se indica el tipo de rótula ni los grados de inclinación",
+          "Un trípode alto puede ser menos estable con viento o con celulares pesados"
+        ],
+        "keySpecs": {
+          "Altura máxima": "62 pulgadas",
+          "Tipo": "Trípode y palo selfie",
+          "Accesorio incluido": "Control remoto",
+          "Precio": "23.99 USD",
+          "Valoración": "4.6 de 5 (24,522 reseñas)"
+        },
+        "scores": {
+          "estabilidad": 6,
+          "ajuste": 6,
+          "compatibilidad": 6,
+          "calidad_precio": 8
+        }
+      }
+    },
+    {
+      "asin": "B0BRN58CXR",
+      "title": "Nulaxy 2 Pack Aluminum Dual Folding Cell Phone Stand for Desk, Black&Silver A-Black & Silver",
+      "featureBullets": [
+        "2Pcs Phone Stand Set: The convenient, compact and durable phone stands allow you to hold your phone anywhere and anytime. It is ideal for both work and at home. Nulaxy is committed to making your smart life more enjoyable, so we provide 2 pack set to meet your diverse needs.",
+        "Adjustable & Portable: The phone holder cradle collapses completely. It is easily adaptable to the proper position.Make it an excellent desk companion for watching videos, playing games, making phone calls, viewing recipes, and using Facetime.",
+        "Sturdy & Protective: The desk phone stand is made of high-quality premium aluminum. It keeps firmly in place and steadily supports your phone, with no fear of wobbling. The rubber pads will shield your phone from scratches and slippage. Warm Tips: Please set your device (4\"-6\") to landscape or portrait mode and your device (6\"-8\") to landscape mode for more excellent stability.",
+        "Case Friendly: The phone stand's hook width is 18mm, so there's no need to remove your phone case, and it's long enough to hold your smartphone even with a HEAVY CASE on. Please ensure that your gadget is no thicker than 18mm \" (0.71\").",
+        "Compatibility: This phone stand holder is compatible with all 4-8 Smartphones, e-readers, including the iPhone 18 17 16 15 14 13 12 11 Pro Max Xs Xr X 8 7 6, Switch, Samsung Galaxy S10/S10+/S9/S9+/S8/S8+, Samsung Tab, Google Nexus, and Kindle."
+      ],
+      "raw": {
+        "asin": "B0BRN58CXR",
+        "summary": "Set de dos soportes plegables de aluminio para escritorio, muy económico y portátil. Tiene base antideslizante, almohadillas de goma y cabe con funda gruesa. Es una opción sencilla y bien valorada (4.7 con más de 10 mil reseñas) para ver videos, videollamadas o recetas. Su ajuste de ángulo es limitado.",
+        "idealFor": "Quien busca un soporte básico, barato y fácil de guardar para el escritorio, la cocina o la mesita de noche, con dos unidades en el paquete.",
+        "notFor": "No es para ti si necesitas ajustar con precisión la altura y la inclinación, o si usas una tablet grande de más de 8 pulgadas.",
+        "pros": [
+          "Incluye 2 unidades por menos de 15 USD",
+          "Aluminio con almohadillas de goma que protegen y evitan deslizamientos",
+          "Se pliega por completo y es fácil de llevar",
+          "Admite fundas gruesas, hasta 18 mm de grosor del equipo",
+          "Muy bien valorado: 4.7 sobre 5 con más de 10 mil reseñas"
+        ],
+        "cons": [
+          "El ajuste de ángulo es limitado y de pocas posiciones",
+          "Los equipos de 6 a 8 pulgadas solo son estables en horizontal",
+          "No sirve para dispositivos de más de 18 mm de grosor",
+          "Es pequeño y no ofrece ajuste de altura independiente"
+        ],
+        "keySpecs": {
+          "Material": "Aluminio pintado",
+          "Unidades": "2 soportes",
+          "Dimensiones": "4.29 x 3.11 x 2.13 pulgadas",
+          "Grosor máximo del equipo": "18 mm",
+          "Garantía": "1 año del fabricante"
+        },
+        "scores": {
+          "estabilidad": 7,
+          "ajuste": 5,
+          "compatibilidad": 8,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B0963PBY4C",
+      "title": "2 Pcs Cell Phone Stand for Desk Adjustable Desktop Phone Holder",
+      "featureBullets": [],
+      "raw": {
+        "asin": "B0963PBY4C",
+        "summary": "Paquete de dos soportes de escritorio ajustables para celular a un precio bajo. Su valoración de 4.6 sobre más de 8,000 reseñas indica buena aceptación. Sirve para tener un teléfono a la vista en la mesa, aunque faltan datos técnicos para confirmar materiales y medidas.",
+        "idealFor": "Quien busca una opción económica para tener el celular visible en el escritorio, o necesita uno para casa y otro para la oficina.",
+        "notFor": "No es para ti si necesitas confirmar compatibilidad con tablets o teléfonos con funda gruesa, o si quieres un soporte con carga o brazo flexible.",
+        "pros": [
+          "Incluye dos unidades por 8.99 USD",
+          "Valoración alta de 4.6 con más de 8,000 reseñas",
+          "Diseño ajustable pensado para uso en escritorio"
+        ],
+        "cons": [
+          "No hay datos de materiales ni de peso",
+          "No se indican tamaños de dispositivo compatibles",
+          "Sin marca identificada ni detalles de garantía",
+          "No se especifica el rango de ángulos"
+        ],
+        "keySpecs": {
+          "Contenido": "2 soportes",
+          "Precio": "8.99 USD",
+          "Valoración": "4.6 de 5",
+          "Reseñas": "8,138",
+          "Uso": "Escritorio, ajustable"
+        },
+        "scores": {
+          "estabilidad": 6,
+          "ajuste": 6,
+          "compatibilidad": 6,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B0C22V8WSF",
+      "title": "UGREEN Magnetic Phone Stand Compatible with MagSafe Holder for Desk Ergonomic Design Adjustable, Aluminum Cell Phone Stand Compatible for iPhone18 17 Air 16 15 14 13 12 Pro Max and MagSafe Case, Grey",
+      "featureBullets": [],
+      "raw": {
+        "asin": "B0C22V8WSF",
+        "summary": "Soporte de escritorio de aluminio con sujeción magnética pensado para iPhone con MagSafe o funda compatible. Tiene una valoración de 4.7 sobre 5 con más de 4,100 opiniones y un precio de 22.99 USD, lo que lo hace una opción sólida para el home office.",
+        "idealFor": "Quien tiene un iPhone con MagSafe (o funda compatible) y quiere un soporte de escritorio ajustable y de aspecto sobrio.",
+        "notFor": "No es para ti si usas un celular sin imanes ni funda MagSafe, o si necesitas datos técnicos verificados como peso, rango de ángulos o carga inalámbrica.",
+        "pros": [
+          "Sujeción magnética que facilita colocar y retirar el celular con una mano",
+          "Cuerpo de aluminio, que sugiere buena solidez",
+          "Diseño ajustable para adaptar la posición de la pantalla",
+          "Valoración alta (4.7) respaldada por más de 4,100 reseñas",
+          "Precio moderado para un soporte de aluminio"
+        ],
+        "cons": [
+          "La ficha no detalla el rango de ángulos ni el tipo de articulación",
+          "Depende del imán: sin MagSafe o funda compatible pierde utilidad",
+          "No se indican peso, dimensiones ni base antideslizante"
+        ],
+        "keySpecs": {
+          "Material": "Aluminio",
+          "Sujeción": "Magnética, tipo MagSafe",
+          "Color": "Gris",
+          "Precio": "22.99 USD",
+          "Valoración": "4.7/5 (4,182 reseñas)"
+        },
+        "scores": {
+          "estabilidad": 7,
+          "ajuste": 7,
+          "compatibilidad": 6,
+          "calidad_precio": 8
+        }
+      }
+    }
+  ]
+}

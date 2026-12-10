@@ -1,0 +1,398 @@
+{
+  "model": "claude-sonnet-5-5",
+  "recordedAt": "2026-12-09",
+  "category": "desk-pads",
+  "rubricKeys": [
+    "superficie",
+    "tamano",
+    "durabilidad",
+    "calidad_precio"
+  ],
+  "cases": [
+    {
+      "asin": "B0D1T1HZCC",
+      "title": "SteelSeries QcK XXL Gaming Mouse Pad - Black Black XXL Classic",
+      "featureBullets": [
+        "ULTRA-DURABLE MICRO-WOVEN CLOTH — With over 10 million sold, the SteelSeries QcK is the does-it-all surface, empowering gamers around the world and champions on the biggest esports stages to play their best.",
+        "COMPLETE DESKTOP COVERAGE — Encompass your battlestation with a surface you can trust; empower yourself to tackle any challenge with QcK XXL coverage for your keyboard, mouse, and monitor for a clean, sleek gaming setup. 35 inches x 16 inches x .08 inches",
+        "PINPOINT MOUSE ACCURACY — Tested by the top mouse sensor manufacturer, the high thread count and smooth surface optimizes mouse tracking accuracy for both optical and laser sensors.",
+        "NEVER-SLIP BASE — The durable, non-slip rubber base is designed to eliminate unwanted movement and provide a solid platform for competitive gaming.",
+        "LEGENDARY PROFESSIONAL PERFORMANCE — For the past 15 years, esports pros have trusted the QcK as their mousepad of choice, and for good reason: SteelSeries products have won more prize money than any other brand."
+      ],
+      "raw": {
+        "asin": "B0D1T1HZCC",
+        "summary": "Alfombrilla XXL de tela microtejida con base de goma antideslizante. Cubre teclado y ratón con una superficie lisa y precisa para sensores ópticos y láser. Con una valoración de 4.7 sobre más de 81.000 opiniones y un precio de 29,99 USD, es una opción muy sólida para gaming y escritorio.",
+        "idealFor": "Para quien quiere cubrir todo el escritorio con una superficie fiable de tela para jugar o trabajar con ratón y teclado.",
+        "notFor": "No es para ti si prefieres una superficie dura o de cuero sintético, o si tu escritorio mide menos de 90 cm de ancho.",
+        "pros": [
+          "Tamaño XXL de 35 x 16 pulgadas que da espacio a teclado y ratón",
+          "Base de goma antideslizante que mantiene la alfombrilla firme",
+          "Tela microtejida lisa con buen seguimiento para sensores ópticos y láser",
+          "Muy bien valorada: 4.7 sobre 5 con más de 81.000 reseñas",
+          "Delgada (2 mm) y ligera (0,52 kg), fácil de mover y guardar"
+        ],
+        "cons": [
+          "Con solo 2 mm de grosor, no amortigua mucho la muñeca",
+          "La tela puede ensuciarse y desgastarse con el uso intensivo",
+          "Diseño solo en negro, sin opciones de acabado o estilo",
+          "Los datos no indican si los bordes están cosidos"
+        ],
+        "keySpecs": {
+          "Dimensiones": "35 x 16 pulgadas (largo x ancho)",
+          "Grosor": "2 mm",
+          "Material": "Tela microtejida con base de goma",
+          "Peso": "0,52 kg",
+          "Color": "Negro"
+        },
+        "scores": {
+          "superficie": 8,
+          "tamano": 8,
+          "durabilidad": 7,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B086BLQZ5L",
+      "title": "Aothia Non-Slip Waterproof PU Leather Desk Pad Protector for Mouse, Writing Desk, Office, Home, Laptop Blotter, 23.6\" x 13.7\", Black 23.6\" x 13.7\" Black",
+      "featureBullets": [
+        "PROTECT YOUR DESK: Made of durable PU leather material, which protects your desk from scratches, stains, spills, heat and scuffs. It also gives your office a modern and professional atmosphere when you put it on your desktop. Its smooth surface will make you enjoy writing, typing and browsing. It is perfect for both office and home",
+        "MULTIFUNCTIONAL DESK PAD: 23.6 x 13.7 Inch Size is large enough to accommodate your laptop, mouse and keyboard. Its comfortable and smooth surface can be work as a mouse pad,desk mat,desk blotters and writing pad",
+        "SPECIAL NON-SLIP DESIGN: Special suede design for back side,increase friction resistance with the desktop,Non slip.The friction resistance is increased by 70% than that of double-sided leather",
+        "WATERPROOF AND EASY TO CLEAN: Made of water-resistant and durable PU leather, this desk pad protects your desktop from spilled water, drinks, ink and the other liquid. Easy to clean, just wipe with a wet cloth or paper",
+        "ONE YEAR WARRANTY: We are dedicated to providing our customers with high quality products and superior service.. If you are dissatisfied with our product, we can offer you a new one or 100% money back. A good gift choice for your family, friends and yourself"
+      ],
+      "raw": {
+        "asin": "B086BLQZ5L",
+        "summary": "Un desk pad de cuero sintético muy económico y con valoración alta de miles de compradores. Protege el escritorio de rayones, manchas y líquidos, tiene base antideslizante y se limpia con un paño húmedo. Es compacto, así que sirve para teclado y ratón en espacios pequeños.",
+        "idealFor": "Quien busca proteger un escritorio de trabajo o estudio con una opción barata, fácil de limpiar y de aspecto sobrio.",
+        "notFor": "Si necesitas una superficie amplia para monitores, teclado grande y accesorios, o un material con más acolchado y textura de tela.",
+        "pros": [
+          "Precio muy bajo para lo que ofrece",
+          "Resiste líquidos y se limpia con un paño húmedo",
+          "Base de tipo gamuza que ayuda a que no se deslice",
+          "Valoración de 4.6 sobre más de 79 000 opiniones",
+          "Garantía de un año del fabricante"
+        ],
+        "cons": [
+          "Con 60 x 35 cm aprox. es pequeño para escritorios grandes",
+          "El cuero sintético puede marcarse o desgastarse con el uso intenso",
+          "Es muy delgado (0.08 pulgadas), con poco acolchado",
+          "Solo se ofrece en acabado liso, sin textura para el ratón"
+        ],
+        "keySpecs": {
+          "Material": "Cuero sintético (PU)",
+          "Tamaño": "23.6\" x 13.7\" (aprox. 60 x 35 cm)",
+          "Grosor": "0.08 pulgadas",
+          "Peso": "0.21 kg",
+          "Garantía": "1 año del fabricante"
+        },
+        "scores": {
+          "superficie": 7,
+          "tamano": 5,
+          "durabilidad": 6,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B06X19FLTC",
+      "title": "Amazon Basics Large Extended Computer Rectangular Mouse Pad, 16.7 x 35.7 inch, Black",
+      "featureBullets": [],
+      "raw": {
+        "asin": "B06X19FLTC",
+        "summary": "Alfombrilla extendida y rectangular que cubre teclado y ratón por poco dinero. Tiene una valoración de 4.6 sobre más de 65 mil reseñas, lo que respalda su fiabilidad. Es una opción sencilla y económica para empezar a organizar el escritorio.",
+        "idealFor": "Quien busca una alfombrilla grande y barata para cubrir teclado y ratón en un escritorio de uso diario.",
+        "notFor": "No es para ti si necesitas materiales premium, como cuero o fieltro, o datos técnicos detallados de la superficie.",
+        "pros": [
+          "Tamaño extendido de unos 42 x 91 cm que cubre teclado y ratón",
+          "Precio bajo, unos 14 USD",
+          "Valoración alta de 4.6 sobre 5",
+          "Más de 65 mil reseñas que dan confianza",
+          "Color negro discreto que combina con cualquier escritorio"
+        ],
+        "cons": [
+          "Los datos del proveedor no detallan el material ni la base",
+          "No hay información sobre resistencia al agua ni al desgaste",
+          "Diseño básico, sin extras como bordes cosidos o iluminación confirmados"
+        ],
+        "keySpecs": {
+          "Medidas": "16,7 x 35,7 pulgadas (aprox. 42 x 91 cm)",
+          "Forma": "Rectangular extendida",
+          "Color": "Negro",
+          "Precio": "13,98 USD",
+          "Valoración": "4,6 sobre 5 (65.732 reseñas)"
+        },
+        "scores": {
+          "superficie": 6,
+          "tamano": 9,
+          "durabilidad": 6,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B08D7CWTXY",
+      "title": "YSAGi Non-Slip Leather Desk Pad, Waterproof Laptop Computer Desk Keyboard Mat, Table Protector Blotter Mat, Large Mouse Pad for Office/Work/Home/Decor(Dark Brown, 31.5\" x 15.7\") Dark Brown 31.5\" x 15.7\"",
+      "featureBullets": [
+        "Anti-slip Back Side: Suede material used for the back side for slip resistance. Soft and will not easy to slide around when you use. PLEASE NOTE THAT THIS PAD IS SINGEL SIDE USE.",
+        "Easy to Clean: Durable PVC leather for the upper use side, just use cloth to wipe it, very easy to clean, wet cloth would be prefer if there are too much dirt on the mat.",
+        "Wide Surface Usage: Size of 31.5\" x 15.7\", large enough to accommodate your laptop, mouse, and keyboard.Surface can be used as a mouse pad, comfortable resting surface for your hands while writing, typing or using the mouse.",
+        "Protect Your Desk: Waterproof, oil-proof, protect your glass/wooden desktop from scratches, stains, and spills.",
+        "Great choice of Mouse Pad: No unpleasant smell, tasteful synthetic leather adds elegance to your workspace. If your desk mat from us had any problems, we will provide corresponding solutions to reduce your shopping worries."
+      ],
+      "raw": {
+        "asin": "B08D7CWTXY",
+        "summary": "Un desk pad de piel sintética muy popular y económico. Protege el escritorio de rayones y líquidos, es fácil de limpiar y tiene base antideslizante. Cubre teclado y ratón sin ocupar demasiado espacio, con una valoración de 4,8 sobre más de 38.000 opiniones.",
+        "idealFor": "Quien busca una alfombrilla grande, elegante y barata para proteger el escritorio y usar teclado y ratón a diario.",
+        "notFor": "No es para ti si necesitas una superficie muy amplia para varios monitores o un uso por ambas caras.",
+        "pros": [
+          "Superficie de PVC impermeable y resistente a manchas de aceite",
+          "Se limpia pasando un paño, húmedo si hay mucha suciedad",
+          "Base de ante que reduce el deslizamiento",
+          "Tamaño suficiente para portátil, teclado y ratón",
+          "Precio muy bajo y valoración alta con muchísimas opiniones"
+        ],
+        "cons": [
+          "Solo se puede usar por una cara",
+          "Con 1,5 mm de grosor ofrece poco acolchado",
+          "Con 80 cm de ancho puede quedarse corto en escritorios grandes",
+          "La piel sintética puede desgastarse antes que materiales de gama alta"
+        ],
+        "keySpecs": {
+          "Medidas": "31,5\" x 15,7\" (aprox. 80 x 40 cm)",
+          "Material": "Piel sintética (PVC) con base de ante",
+          "Grosor": "1,5 mm",
+          "Peso": "0,31 kg",
+          "Color": "Marrón oscuro"
+        },
+        "scores": {
+          "superficie": 8,
+          "tamano": 6,
+          "durabilidad": 7,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B0788LMLZL",
+      "title": "KTRIO Large Gaming Mouse Pad Desk Mat for Gamer, 31.5\" x 11.8\", Black, XL",
+      "featureBullets": [],
+      "raw": {
+        "asin": "B0788LMLZL",
+        "summary": "Alfombrilla XL de formato alargado y precio muy bajo, con valoración alta y muchísimas reseñas. Cubre teclado y ratón en un escritorio estándar sin gastar mucho. Los datos del proveedor son escasos, así que conviene confirmar materiales y acabados antes de publicar.",
+        "idealFor": "Quien busca una alfombrilla grande y económica para teclado y ratón en un escritorio de gaming u oficina.",
+        "notFor": "No es para ti si necesitas una superficie que cubra todo el escritorio o materiales premium como piel o cristal.",
+        "pros": [
+          "Precio muy bajo, unos 9,99 USD",
+          "Valoración de 4,7 sobre más de 40.000 reseñas",
+          "Formato alargado de 80 x 30 cm aprox. para teclado y ratón",
+          "Color negro discreto que combina con cualquier montaje"
+        ],
+        "cons": [
+          "Sin datos de material, grosor ni base antideslizante",
+          "Marca no indicada en la ficha",
+          "Con 30 cm de fondo, queda corta para quien usa también monitor o portátil encima"
+        ],
+        "keySpecs": {
+          "Medidas": "31,5 x 11,8 pulgadas (aprox. 80 x 30 cm)",
+          "Color": "Negro",
+          "Precio": "9,99 USD",
+          "Valoración": "4,7 de 5",
+          "Reseñas": "40.826"
+        },
+        "scores": {
+          "superficie": 6,
+          "tamano": 7,
+          "durabilidad": 7,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B0C5H5TWVP",
+      "title": "YSAGi Leather Desk Pad Protector, Large Mouse Pad, Non-Slip PU Leather Desk Blotter, Waterproof Writing Pad for Office and Home (31.5\" x 15.8\", Eggshell)",
+      "featureBullets": [],
+      "raw": {
+        "asin": "B0C5H5TWVP",
+        "summary": "Un cubrescritorio de piel sintética a buen precio, con tamaño amplio para teclado y ratón. Su valoración de 4.7 sobre más de 23.000 reseñas indica que satisface a la mayoría. Protege la mesa y es una opción sencilla para empezar a ordenar el escritorio.",
+        "idealFor": "Para quien quiere proteger su escritorio y tener una superficie cómoda para teclado, ratón y escritura, gastando poco.",
+        "notFor": "No es para ti si buscas un material premium como cuero genuino o una garantía de durabilidad a muchos años.",
+        "pros": [
+          "Precio bajo, unos 14 USD",
+          "Valoración muy alta: 4.7 de 5",
+          "Más de 23.000 reseñas que respaldan la opinión",
+          "Tamaño de 80 x 40 cm, suficiente para teclado y ratón",
+          "Según el título, es antideslizante e impermeable"
+        ],
+        "cons": [
+          "No hay datos sobre grosor ni materiales de la base",
+          "Marca no indicada en los datos",
+          "El PU puede marcarse o desgastarse con el uso intenso",
+          "Sin información de garantía"
+        ],
+        "keySpecs": {
+          "Material": "Piel sintética (PU)",
+          "Medidas": "31.5 x 15.8 pulgadas (unos 80 x 40 cm)",
+          "Color": "Eggshell (marfil claro)",
+          "Base": "Antideslizante",
+          "Resistencia al agua": "Impermeable"
+        },
+        "scores": {
+          "superficie": 7,
+          "tamano": 7,
+          "durabilidad": 6,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B01F0XHA5E",
+      "title": "XXL Professional Large Mouse Pad & Computer Game Mouse Mat (35.4x15.7x0.1IN, Map) (90 * 40 Map)",
+      "featureBullets": [],
+      "raw": {
+        "asin": "B01F0XHA5E",
+        "summary": "Alfombrilla extragrande de unos 90 x 40 cm con diseño de mapa, a un precio bajo y con una valoración muy alta entre miles de compradores. Cubre teclado y ratón y sirve como base de escritorio sin gastar mucho.",
+        "idealFor": "Quien quiere una base amplia y barata para teclado y ratón en un escritorio de casa o de juegos.",
+        "notFor": "No es para ti si buscas un material premium con datos confirmados, como piel o base antideslizante concreta, o un diseño sobrio de oficina.",
+        "pros": [
+          "Tamaño XXL de unos 90 x 40 cm que cubre teclado y ratón",
+          "Precio bajo, unos 14 USD",
+          "Valoración de 4.8 sobre 5",
+          "Muy contrastada: más de 16.000 opiniones",
+          "Grosor fino de unos 1 mm que no estorba al escribir"
+        ],
+        "cons": [
+          "No se indica el material de la superficie",
+          "No hay datos sobre la base antideslizante ni el acabado de los bordes",
+          "El diseño de mapa puede no encajar en un escritorio profesional",
+          "Sin marca definida ni garantía visible"
+        ],
+        "keySpecs": {
+          "Medidas": "90 x 40 cm (35.4 x 15.7 pulgadas)",
+          "Grosor": "0.1 pulgadas (aprox. 1 mm según el título)",
+          "Diseño": "Mapa",
+          "Precio": "13.98 USD",
+          "Valoración": "4.8 de 5 (16.384 reseñas)"
+        },
+        "scores": {
+          "superficie": 6,
+          "tamano": 9,
+          "durabilidad": 6,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B09DV56338",
+      "title": "Logitech Studio Series Small Mouse Pad, Anti-Slip 9x8 Inches, Graphite",
+      "featureBullets": [],
+      "raw": {
+        "asin": "B09DV56338",
+        "summary": "Alfombrilla pequeña y económica de Logitech, con base antideslizante y color grafito discreto. Tiene una valoración muy alta (4,7 sobre más de 16.800 opiniones) y resuelve lo básico: un área estable para el ratón sin ocupar espacio en el escritorio.",
+        "idealFor": "Quien quiere una alfombrilla básica, barata y compacta para uso diario en casa u oficina.",
+        "notFor": "No es para ti si usas el ratón con movimientos amplios, juegas a baja sensibilidad o buscas cubrir también el teclado.",
+        "pros": [
+          "Precio bajo, unos 9,99 USD",
+          "Base antideslizante que mantiene la posición",
+          "Valoración de 4,7 con miles de opiniones",
+          "Tamaño compacto que cabe en escritorios pequeños",
+          "Color grafito neutro que combina con todo"
+        ],
+        "cons": [
+          "Superficie reducida para movimientos amplios",
+          "No hay datos del material ni del grosor",
+          "No incluye reposamuñecas ni funciones extra",
+          "No se indica su resistencia al desgaste a largo plazo"
+        ],
+        "keySpecs": {
+          "Medidas": "9 x 8 pulgadas",
+          "Color": "Grafito",
+          "Base": "Antideslizante",
+          "Precio": "9,99 USD",
+          "Valoración": "4,7 de 5 (16.840 opiniones)"
+        },
+        "scores": {
+          "superficie": 6,
+          "tamano": 4,
+          "durabilidad": 7,
+          "calidad_precio": 9
+        }
+      }
+    },
+    {
+      "asin": "B07W7SZJ25",
+      "title": "HUANUO Laptop Lap Desk with Cushion, Fit up to 15.6\" Laptops, Woodgrain",
+      "featureBullets": [],
+      "raw": {
+        "asin": "B07W7SZJ25",
+        "summary": "Es una base con cojín para usar el portátil sobre las piernas, en el sofá o la cama. Admite equipos de hasta 15,6 pulgadas y tiene acabado que imita la madera. Su valoración de 4,5 con casi 16.000 reseñas indica buena aceptación. Cuesta unos 26 USD.",
+        "idealFor": "Quien trabaja con un portátil de hasta 15,6 pulgadas desde el sofá o la cama y busca comodidad.",
+        "notFor": "No es para ti si necesitas un desk pad grande para ratón y teclado sobre el escritorio, o si tu portátil supera las 15,6 pulgadas.",
+        "pros": [
+          "Compatible con portátiles de hasta 15,6 pulgadas",
+          "Cojín que ayuda a la comodidad sobre las piernas",
+          "Valoración alta de 4,5 sobre 5",
+          "Más de 15.800 reseñas respaldan su popularidad",
+          "Acabado de veta de madera discreto"
+        ],
+        "cons": [
+          "Los datos del proveedor no detallan materiales ni dimensiones exactas",
+          "No sirve como alfombrilla de escritorio ampliada",
+          "No hay información sobre peso ni garantía",
+          "No se indica la marca en los datos"
+        ],
+        "keySpecs": {
+          "Tamaño máximo de portátil": "Hasta 15,6 pulgadas",
+          "Acabado": "Veta de madera",
+          "Tipo": "Base de regazo con cojín",
+          "Precio": "26,09 USD",
+          "Valoración": "4,5 sobre 5 (15.871 reseñas)"
+        },
+        "scores": {
+          "superficie": 6,
+          "tamano": 5,
+          "durabilidad": 6,
+          "calidad_precio": 8
+        }
+      }
+    },
+    {
+      "asin": "B08DCLBF4Q",
+      "title": "Nordik Leather Desk Mat - Midnight Blue - Large Leather Desk Pad 35x17 in",
+      "featureBullets": [],
+      "raw": {
+        "asin": "B08DCLBF4Q",
+        "summary": "Un desk pad de cuero sintético en azul medianoche, amplio y a un precio bajo. Cubre teclado y ratón en una sola pieza y protege la mesa. Su valoración de 4.7 con más de 7500 reseñas respalda una buena experiencia general.",
+        "idealFor": "Quien quiere una alfombrilla grande y elegante para teclado y ratón sin gastar mucho.",
+        "notFor": "No es para ti si necesitas un tamaño extragrande para varios monitores o datos técnicos detallados del material.",
+        "pros": [
+          "Tamaño amplio de 35x17 pulgadas para teclado y ratón",
+          "Precio accesible, unos 23 dólares",
+          "Valoración alta de 4.7 sobre 5",
+          "Más de 7500 reseñas que dan confianza",
+          "Acabado en azul oscuro, discreto y elegante"
+        ],
+        "cons": [
+          "El proveedor no detalla el material exacto ni el grosor",
+          "No hay información sobre base antideslizante",
+          "Sin marca identificada en los datos",
+          "Puede quedarse corto en escritorios muy grandes"
+        ],
+        "keySpecs": {
+          "Tamaño": "35 x 17 pulgadas",
+          "Color": "Azul medianoche",
+          "Material": "Cuero (según el título)",
+          "Precio": "22,97 USD",
+          "Valoración": "4.7 de 5 (7581 reseñas)"
+        },
+        "scores": {
+          "superficie": 7,
+          "tamano": 7,
+          "durabilidad": 7,
+          "calidad_precio": 9
+        }
+      }
+    }
+  ]
+}

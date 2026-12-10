@@ -91,6 +91,12 @@ export default defineConfig({
         name: 'functional',
         timeout: 30000,
       },
+      {
+        // Evals de IA: criterios flexibles sobre respuestas reales grabadas del modelo (sin red)
+        files: ['tests/evals/**/*.spec.{ts,js}'],
+        name: 'evals',
+        timeout: 10000,
+      },
     ],
     forceExit: false,
   },

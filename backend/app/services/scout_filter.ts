@@ -14,7 +14,7 @@ type Complete = ProviderSearchResult & { priceUsd: number; rating: number; revie
  */
 export function filterSearchResults(
   results: ProviderSearchResult[],
-  options: { maxPriceUsd?: number | null; existingAsins: Set<string> }
+  options: { maxPriceUsd?: number | null; existingAsins: Set<string>; limit?: number }
 ): Complete[] {
   const seenVariants = new Set<string>()
 
@@ -33,7 +33,7 @@ export function filterSearchResults(
       return true
     })
     .sort((a, b) => weight(b) - weight(a))
-    .slice(0, MAX_CANDIDATES)
+    .slice(0, options.limit ?? MAX_CANDIDATES)
 }
 
 function weight(r: Complete) {

@@ -41,10 +41,17 @@ export default class ClaudeLlmClient extends LlmClient {
         notFor: { type: 'string', description: 'No es para ti si…, una frase' },
         pros: { type: 'array', items: { type: 'string' }, description: 'De 1 a 5 pros' },
         cons: { type: 'array', items: { type: 'string' }, description: 'De 1 a 5 contras' },
+        // La salida estructurada solo admite additionalProperties: false, así que las
+        // especificaciones llegan como pares y se convierten en objeto al leer la respuesta.
         keySpecs: {
-          type: 'object',
-          description: 'Hasta 5 especificaciones clave en español, "nombre": "valor"',
-          additionalProperties: { type: 'string' },
+          type: 'array',
+          description: 'Hasta 5 especificaciones clave en español',
+          items: {
+            type: 'object',
+            additionalProperties: false,
+            required: ['name', 'value'],
+            properties: { name: { type: 'string' }, value: { type: 'string' } },
+          },
         },
         scores: {
           type: 'object',
@@ -106,7 +113,10 @@ Redacta el borrador de la ficha de este producto.`,
         throw new LlmClientError('Límite de la API de Claude alcanzado')
       }
       if (error instanceof Anthropic.APIError) {
-        throw new LlmClientError(`Error de la API de Claude (${error.status ?? 'red'})`)
+        // El mensaje de la API describe la petición rechazada; nunca incluye la clave.
+        throw new LlmClientError(
+          `Error de la API de Claude (${error.status ?? 'red'}): ${error.message}`
+        )
       }
       throw error
     }
@@ -122,10 +132,22 @@ Redacta el borrador de la ficha de este producto.`,
       .filter((block: { type: string }) => block.type === 'text')
       .map((block: { type: string; text?: string }) => block.text ?? '')
       .join('')
+    let parsed: unknown
     try {
-      return JSON.parse(text)
+      parsed = JSON.parse(text)
     } catch {
       throw new LlmClientError('La respuesta del modelo no es JSON')
     }
+    return keySpecsToRecord(parsed)
   }
+}
+
+/** Convierte keySpecs de pares a objeto; lo que no tenga la forma esperada se deja para el validador. */
+export function keySpecsToRecord(draft: unknown): unknown {
+  if (!draft || typeof draft !== 'object' || !Array.isArray((draft as any).keySpecs)) return draft
+  const record: Record<string, unknown> = {}
+  for (const pair of (draft as any).keySpecs) {
+    if (pair && typeof pair.name === 'string') record[pair.name] = pair.value
+  }
+  return { ...(draft as object), keySpecs: record }
 }
