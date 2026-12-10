@@ -23,10 +23,16 @@ interface Recording {
 const files = CATEGORY_FIXTURES.map(
   (c) => new URL(`../../database/fixtures/claude/drafts-${c.slug}.json`, import.meta.url)
 )
-const recorded = files.every((file) => existsSync(file))
 
 test.group('Eval del agente: borradores reales de Claude', () => {
   test('cumple los umbrales de reglas duras y de calidad', async ({ assert }) => {
+    // Las grabaciones van en el repositorio: si falta una, la eval falla en vez de saltarse en silencio.
+    const missing = files.filter((file) => !existsSync(file)).map((file) => file.pathname)
+    assert.isEmpty(
+      missing,
+      `Faltan grabaciones: ejecuta \`node ace agent:record-drafts\` con ANTHROPIC_API_KEY`
+    )
+
     const results: DraftResult[] = []
     const models = new Set<string>()
     for (const file of files) {
@@ -57,12 +63,7 @@ test.group('Eval del agente: borradores reales de Claude', () => {
     assert.isAbove(summary.cases, 0)
     assert.isAtLeast(summary.hardRate, HARD_THRESHOLD)
     assert.isAtLeast(summary.qualityRate, QUALITY_THRESHOLD)
-  })
-    .skip(
-      !recorded,
-      'Sin grabaciones: ejecuta `node ace agent:record-drafts` con ANTHROPIC_API_KEY'
-    )
-    .timeout(10_000)
+  }).timeout(10_000)
 })
 
 function pct(rate: number) {

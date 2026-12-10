@@ -82,6 +82,18 @@ test.group('Eval de borradores del agente', () => {
     assert.include(failed(await evaluateDraft(english, input)), 'espanol')
   })
 
+  test('no cuenta la preposición "a" como inglés', async ({ assert }) => {
+    const spanish = {
+      ...good(),
+      summary: 'Sube a 15 cm y va a mano a todos lados.',
+      idealFor: 'Uso a diario.',
+      notFor: 'Quien va a cambiar a menudo.',
+      pros: ['Rígido a tope', 'Ligero a mano'],
+      cons: ['Altura fija a 15 cm'],
+    }
+    assert.notInclude(failed(await evaluateDraft(spanish, input)), 'espanol')
+  })
+
   test('detecta contras de relleno', async ({ assert }) => {
     const filler = { ...good(), cons: ['Ninguno'] }
     assert.include(failed(await evaluateDraft(filler, input)), 'contras_reales')

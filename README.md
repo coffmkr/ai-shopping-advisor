@@ -440,7 +440,9 @@ de las historias de usuario se convierte en al menos un test):
   - **Reglas duras (umbral 100 %):** la respuesta tiene el formato de la ficha, el ASIN es el del producto
     recibido y las notas son exactamente los criterios de la rúbrica, de 0 a 10.
   - **Calidad (umbral 90 %):** palabras propias (ninguna secuencia de 6 palabras copiada del título o de las
-    viñetas), texto en español, contras reales (no "ninguno") y notas que distinguen (no todas iguales).
+    viñetas), texto en español, contras reales (no "ninguno") y notas que distinguen (no todas iguales). Las
+    palabras propias solo detectan copias literales del texto en inglés (deuda técnica n.º 2, en
+    `docs/deuda-tecnica.md`).
   - **Cómo se ejecuta:** `node ace agent:record-drafts` graba los borradores con la API real (necesita
     `ANTHROPIC_API_KEY`; `--category=<slug>` graba una sola categoría y `--force` repite una existente).
     `node ace test --suites=evals` los puntúa sin red y también corre dentro de `make test`. El evaluador tiene
@@ -450,10 +452,8 @@ de las historias de usuario se convierte en al menos un test):
     adaptador de Claude de T5 nunca había funcionado con una clave real: la API rechazaba el esquema de
     `keySpecs`, y los tests no podían verlo porque usaban respuestas simuladas. Al grabar con el detalle
     completo, 2 de 40 borradores superaban los límites de la ficha (6 pros, un contra de 132 caracteres), y el
-    agente descartaba esos productos. Se arregló diciéndole los límites al modelo en sus instrucciones. Ver T8
-    en 6.3.
-  - **Mejora pendiente:** hoy un borrador que solo excede un límite de tamaño descarta el producto entero. Sería
-    mejor llevarlo al panel con un aviso para que el administrador lo recorte (cambio de spec, vía OpenSpec).
+    agente descartaba esos productos. Se arregló diciéndole los límites al modelo en sus instrucciones; que ese
+    caso descarte el producto en vez de llevarlo al panel queda como deuda técnica n.º 1. Ver T8 en 6.3.
   - "Sin patrocinados" y "precio respetado" son reglas deterministas del filtro previo al LLM, así que las
     cubren tests unitarios, no la eval.
   - **Ampliación, chat:** 15 preguntas (solo productos aprobados, 1 a 3 resultados, pregunta fuera del tema →
@@ -1154,6 +1154,8 @@ sección 1.2. Cada ticket dice **qué** se construye y cómo se acepta. El **có
 descompone al trabajarlo: en los tickets que van por OpenSpec, en su change (`proposal.md`, `spec.md`,
 `design.md` y `tasks.md`); en los de delegación directa, en el plan que se revisa antes de ejecutar. El detalle
 técnico elaborado durante el diseño está en `docs/detalle-tecnico-tickets.md` como insumo para esos changes.
+La deuda técnica conocida está en `docs/deuda-tecnica.md`: una lista viva de la que salen tickets cuando se
+decide trabajar un punto.
 
 **Criterio de camino** (también en `CLAUDE.md`): OpenSpec si el cambio perdura, toca varias capas o necesita
 trazabilidad del porqué; delegación directa si es acotado, un bug fix obvio o un prototipo desechable.

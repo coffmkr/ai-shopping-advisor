@@ -146,9 +146,11 @@ Redacta el borrador de la ficha de este producto.`,
 /** Convierte keySpecs de pares a objeto; lo que no tenga la forma esperada se deja para el validador. */
 export function keySpecsToRecord(draft: unknown): unknown {
   if (!draft || typeof draft !== 'object' || !Array.isArray((draft as any).keySpecs)) return draft
-  const record: Record<string, unknown> = {}
-  for (const pair of (draft as any).keySpecs) {
-    if (pair && typeof pair.name === 'string') record[pair.name] = pair.value
-  }
+  // Object.fromEntries crea propiedades propias: un nombre como "__proto__" no toca el prototipo.
+  const record = Object.fromEntries(
+    ((draft as any).keySpecs as any[])
+      .filter((pair) => pair && typeof pair.name === 'string')
+      .map((pair) => [pair.name, pair.value])
+  )
   return { ...(draft as object), keySpecs: record }
 }

@@ -37,9 +37,7 @@ const SPANISH = new Set(
   )
 )
 const ENGLISH = new Set(
-  'the and of to with for is are it its this that your you on in an a be or as at by from'.split(
-    ' '
-  )
+  'the and of to with for is are it its this that your you on in an be or as at by from'.split(' ')
 )
 const FILLER_CONS = /^(ninguno|ninguna|nada|n\/a|no aplica|sin contras|completar)\b/i
 

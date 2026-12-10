@@ -33,6 +33,18 @@ test.group('Adaptador de Claude: conversión de keySpecs', () => {
     assert.deepEqual(keySpecsToRecord(draft), { keySpecs: { Material: 'Aluminio' } })
   })
 
+  test('trata "__proto__" como un nombre más, sin cambiar el prototipo del objeto', ({
+    assert,
+  }) => {
+    const draft = { keySpecs: [{ name: '__proto__', value: { contaminado: true } }] }
+
+    const { keySpecs } = keySpecsToRecord(draft) as { keySpecs: Record<string, unknown> }
+
+    assert.strictEqual(Object.getPrototypeOf(keySpecs), Object.prototype)
+    assert.isUndefined((keySpecs as { contaminado?: boolean }).contaminado)
+    assert.deepEqual(Object.keys(keySpecs), ['__proto__'])
+  })
+
   test('deja intacto lo que no trae keySpecs como lista, para que lo rechace el validador', ({
     assert,
   }) => {
