@@ -369,7 +369,7 @@ se aborda al cerrar el núcleo del MVP.
 flowchart LR
   DEV[Desarrollo local<br/>Claude Code + OpenSpec] -->|pull request o push a main| GH[GitHub]
   GH --> CI[GitHub Actions<br/>workflow de CI]
-  CI --> L[lint + typecheck<br/>backend y frontend]
+  CI --> L[lint del backend<br/>typecheck de backend y frontend]
   CI --> T[tests Japa unitarios y funcionales<br/>Postgres + pgvector como servicio]
   CI --> FT[tests de componentes Nuxt]
   CI --> S[escaneo de secretos<br/>gitleaks]
@@ -378,9 +378,10 @@ flowchart LR
 
 - **Local:** Docker Compose con PostgreSQL 16 + pgvector (base de desarrollo y base de pruebas separadas);
   `make start` levanta AdonisJS, el worker de pg-boss y Nuxt; `make test` y `make test-e2e` corren todas las pruebas.
-- **CI:** un solo workflow de GitHub Actions que se ejecuta en cada pull request y en cada push a `main`: lint,
-  typecheck, tests unitarios y funcionales del backend, tests de componentes del frontend y escaneo de secretos.
-  Cada pull request muestra si el CI pasó o falló.
+- **CI:** un solo workflow de GitHub Actions que se ejecuta en cada pull request y en cada push a `main`: lint
+  del backend, typecheck de backend y frontend, tests unitarios y funcionales del backend, tests de componentes
+  del frontend y escaneo de secretos. Cada pull request muestra si el CI pasó o falló. El frontend aún no tiene
+  lint (deuda técnica n.º 3, en `docs/deuda-tecnica.md`).
 - **E2E:** se ejecuta en local con `make test-e2e` y, en GitHub, de forma manual (botón "Run workflow"), para no
   levantar toda la aplicación en cada cambio.
 - **Despliegue (previsto):** cuatro procesos (Nuxt, API AdonisJS, worker de pg-boss y PostgreSQL), con la

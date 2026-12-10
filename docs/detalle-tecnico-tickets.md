@@ -1,5 +1,8 @@
 # Detalle técnico de los tickets (insumo para OpenSpec)
 
+> **Documento histórico:** es el diseño inicial, previo a OpenSpec, y no se mantiene. Las reglas vigentes están
+> en `openspec/specs/` y el detalle de cada ticket en su change de `openspec/changes/archive/`.
+
 Detalle técnico redactado durante el diseño y su revisión. El backlog vigente está en el
 README, sección 6. Este documento no es el backlog: es material de entrada para el `/opsx:propose` de cada
 ticket que va por OpenSpec, de donde salen su `design.md` y su `tasks.md`.
