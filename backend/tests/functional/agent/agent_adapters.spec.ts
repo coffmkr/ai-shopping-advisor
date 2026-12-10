@@ -1,5 +1,6 @@
 import { test } from '@japa/runner'
 import app from '@adonisjs/core/services/app'
+import { Secret } from '@adonisjs/core/helpers'
 import env from '#start/env'
 import { CatalogProvider } from '#ports/catalog_provider'
 import { LlmClient } from '#ports/llm_client'
@@ -21,7 +22,13 @@ test.group('Adaptadores del agente', (group) => {
     }
   })
 
-  test('por defecto usa Canopy real', async ({ assert }) => {
+  test('por defecto usa Canopy real', async ({ assert, cleanup }) => {
+    // Crear el adaptador real exige una clave; el CI no tiene ninguna. Este test solo comprueba qué
+    // adaptador se elige, no llama a Canopy, así que basta con una clave ficticia mientras dura.
+    const originalKey = env.get('CANOPY_API_KEY')
+    env.set('CANOPY_API_KEY', new Secret('clave-ficticia-de-test'))
+    cleanup(() => env.set('CANOPY_API_KEY', originalKey as Secret<string>))
+
     env.set('AGENT_ADAPTERS', 'live')
     assert.instanceOf(await app.container.make(CatalogProvider), CanopyCatalogProvider)
   })
